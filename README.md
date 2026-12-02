@@ -75,11 +75,26 @@ The core benchmark suite contains **110 authored questions** across three task f
 
 The inner ring shows the three categories; the outer ring shows table task types and answerability statuses. Chart interpretation is shown at category level. Values are question counts.
 
-### 📈 FinChartRead Real: align the series before comparing
-
-**30 real-chart questions from 17 published datasets** test whether a solver aligns the year, series, axis, and unit before drawing a conclusion. The charts are authored from stored published financial figures. Label answers use exact matching; numerical estimates allow chart-reading tolerances.
-
+### 📈 FinChartRead: read the chart, bind the series, then compute
+ 
+**30 real-chart questions from 17 published datasets** test whether a solver aligns the year, series, axis, and unit before drawing a conclusion. The charts are authored from stored published financial figures. Each question has a chart image with no printed values, a PDF excerpt, and a CSV table; the solver returns `answer`, `unit`, and `reasoning`.
+ 
+| Question type                 | Questions | Required operation                                                |
+| :---------------------------- | --------: | :---------------------------------------------------------------- |
+| Value reading (R)             |     **8** | Read a value off the chart with the right series and unit.        |
+| Comparison / trend (C)        |     **6** | Compare series or periods; find the largest, fastest, or a count. |
+| Chart-derived computation (D) |    **12** | Read values, then compute a change, ratio, or growth rate.        |
+| Misleading-chart traps (T)    |     **4** | Handle truncated, dual, log, or unit-scaled axes.                 |
+ 
+Gold answers are computed from stored data and recomputed by an independent verifier. Label answers use exact matching; numerical estimates allow chart-reading tolerances derived from reading error.
+ 
 For example, identifying the quarter with the largest year-on-year increase in IPO funds raised requires comparing changes: **Q3 increased by HK$35.5 billion (42.2 − 6.7)**. Selecting the highest absolute level would answer a different question.
+ 
+<details>
+<summary><strong>🧪 Development history: the synthetic version (not part of the 110-question suite)</strong></summary>
+Before the real-data set, FinChartRead was developed as three synthetic versions of 30 questions each, built from invented data. The first gave only a chart image and a question. The later versions added a PDF excerpt, a CSV table, report corrections on page 2, and distractor panels, and then harder items needing counting, colour decoding, legend matching, and regrouping into financial years. These versions shaped the question types and scoring rules above, but the final suite uses only the real-data version.
+ 
+</details>
 
 ### 🧾 FinTableReason: full reports, complete row coverage
 
