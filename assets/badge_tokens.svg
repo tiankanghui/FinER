@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="28" viewBox="0 0 174 28" role="img" aria-labelledby="title desc">
+  <title id="title">Token Usage: −62.63%</title>
+  <desc id="desc">Generated-token reduction versus matched three-call QA in the separate 245-item, three-seed experiment.</desc>
+  <rect width="174" height="28" rx="6" fill="#334155"/>
+  <path d="M94 0h74q6 0 6 6v16q0 6-6 6H94Z" fill="#B53D3D"/>
+  <g font-family="Calibri, Arial, Helvetica, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle">
+    <text x="47" y="19">Token Usage</text>
+    <text x="134" y="19" font-weight="700">−62.63%</text>
+  </g>
+</svg>

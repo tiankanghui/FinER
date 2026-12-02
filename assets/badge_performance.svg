@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="28" viewBox="0 0 174 28" role="img" aria-labelledby="title desc">
+  <title id="title">Performance: +48.18pp</title>
+  <desc id="desc">Qwen3.5-4B accuracy improves by 48.18 percentage points versus Raw QA on the complete 110-item benchmark suite.</desc>
+  <rect width="174" height="28" rx="6" fill="#334155"/>
+  <path d="M96 0h72q6 0 6 6v16q0 6-6 6H96Z" fill="#1F5FA8"/>
+  <g font-family="Calibri, Arial, Helvetica, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle">
+    <text x="48" y="19">Performance</text>
+    <text x="135" y="19" font-weight="700">+48.18pp</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="111" height="28" viewBox="0 0 111 28" role="img" aria-labelledby="title desc">
+<title id="title">Python: 3.10+</title>
+<desc id="desc">FinER financial reasoning benchmark, Fudan University. Blue, teal, and coral palette based on the final presentation.</desc>
+<rect width="111" height="28" rx="20" fill="#FFFFFF"/>
+<g font-family="Calibri, Arial, Helvetica, sans-serif"><rect width="111" height="28" rx="6" fill="#334155"/>
+<path d="M56 0h49q6 0 6 6v16q0 6-6 6h-49Z" fill="#1F5FA8"/>
+<text x="28.0" y="19" text-anchor="middle" font-size="12" fill="#FFFFFF">Python</text>
+<text x="83.5" y="19" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">3.10+</text></g>
+</svg>

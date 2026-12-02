@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request access to FinER's financial reasoning benchmarks: chart interpretation, report-table reasoning, and answerability assessment.">
+  <meta name="theme-color" content="#1f5fa8">
+  <title>FinER · Data access</title>
+  <link rel="icon" href="assets/fudan_emblem.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#application" data-i18n="skip">Skip to application</a>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="FinER home">
+      <img src="assets/fudan_emblem.png" width="44" height="44" alt="Fudan University">
+      <span>FinER<span class="brand-caption" data-i18n="brandCaption">Financial reasoning benchmark</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="repository-link" href="https://github.com/tiankanghui/FinER" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <button class="language-button" id="language-toggle" type="button" aria-label="切换到中文" lang="zh-CN">中文</button>
+    </nav>
+  </header>
+
+  <main class="page-layout">
+    <section class="introduction" aria-labelledby="intro-title">
+      <p class="institution" data-i18n="institution">Fudan University</p>
+      <h1 id="intro-title" data-i18n="title">Better financial reasoning starts with better evidence.</h1>
+      <p class="intro-copy" data-i18n="intro">Explore the evidence behind a financial answer. Request the FinER benchmark materials for chart interpretation, report-table reasoning, and answerability assessment.</p>
+      <a class="mobile-apply" href="#application" data-i18n="applyNow">Fill in the application</a>
+
+      <figure class="benchmark-figure">
+        <img src="assets/benchmark_composition.png" width="2800" height="1800" alt="The core benchmark contains 110 questions: 30 chart interpretation, 30 table reasoning, and 50 answerability assessment questions." data-i18n-alt="chartAlt">
+        <figcaption data-i18n="chartCaption">110 authored questions. Three complementary financial reasoning tasks.</figcaption>
+      </figure>
+
+      <div class="dataset-list" aria-label="Available datasets">
+        <article class="dataset-row chart-dataset">
+          <span class="dataset-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4v16h16M7 15l4-5 4 2 5-7"/></svg></span>
+          <div><h2>FinChartRead Real <span>30</span></h2><p data-i18n="chartDescription">Align the year, series, axis, and unit across charts based on published financial figures.</p></div>
+        </article>
+        <article class="dataset-row table-dataset">
+          <span class="dataset-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M10 4v16"/></svg></span>
+          <div><h2>FinTableReason <span>30</span></h2><p data-i18n="tableDescription">Select complete report-table evidence, aggregate rows, and calculate financial quantities.</p></div>
+        </article>
+        <article class="dataset-row answer-dataset">
+          <span class="dataset-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v17M6 21h12M4 7h16M6 7l-4 7h8L6 7ZM18 7l-4 7h8l-4-7Z"/></svg></span>
+          <div><h2>FinAnswerability <span>50</span></h2><p data-i18n="answerDescription">Check what the evidence supports with 25 matched pairs and four response statuses.</p></div>
+        </article>
+      </div>
+
+      <section class="process" aria-labelledby="process-title">
+        <h2 id="process-title" data-i18n="processTitle">How access works</h2>
+        <ol>
+          <li><strong data-i18n="stepOneTitle">Send your request</strong><span data-i18n="stepOneDescription">Tell us which materials you need and how you plan to use them.</span></li>
+          <li><strong data-i18n="stepTwoTitle">We review it</strong><span data-i18n="stepTwoDescription">The project team reviews your request manually.</span></li>
+          <li><strong data-i18n="stepThreeTitle">Hear back by email</strong><span data-i18n="stepThreeDescription">We will contact you about access or any further details needed.</span></li>
+        </ol>
+      </section>
+    </section>
+
+    <section class="application-panel" id="application" aria-labelledby="application-title">
+      <div class="form-heading">
+        <span class="form-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 10h6M9 14h6M9 18h3"/></svg></span>
+        <h2 id="application-title" data-i18n="applicationTitle">Request data access</h2>
+        <p data-i18n="applicationIntro">A short introduction helps us understand your request. All marked fields are required.</p>
+      </div>
+
+      <form id="request-form" action="https://formsubmit.co/lawrence.suis.liu@gmail.com" method="POST" accept-charset="UTF-8">
+        <input type="hidden" name="_subject" value="FinER benchmark access request">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" id="next-page" name="_next" value="https://tiankanghui.github.io/FinER/thank-you.html">
+        <input type="hidden" id="submission-language" name="language" value="English">
+        <div class="honeypot" aria-hidden="true"><label>Leave this field empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="name"><span data-i18n="nameLabel">Full name</span> <span class="required" aria-hidden="true">*</span></label>
+            <input id="name" name="name" autocomplete="name" maxlength="120" required>
+          </div>
+          <div class="field">
+            <label for="email"><span data-i18n="emailLabel">Email address</span> <span class="required" aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="email-hint" required>
+          </div>
+        </div>
+        <p class="field-hint email-hint" id="email-hint" data-i18n="emailHint">We will reply to this address.</p>
+
+        <div class="field">
+          <label for="affiliation"><span data-i18n="affiliationLabel">University / organization</span> <span class="required" aria-hidden="true">*</span></label>
+          <input id="affiliation" name="affiliation" autocomplete="organization" maxlength="200" aria-describedby="affiliation-hint" required>
+          <p class="field-hint" id="affiliation-hint" data-i18n="affiliationHint">Independent researchers are welcome; enter “Independent” if applicable.</p>
+        </div>
+
+        <fieldset class="dataset-options" aria-describedby="dataset-hint dataset-error">
+          <legend><span data-i18n="datasetsLabel">Which benchmarks would you like?</span> <span class="required" aria-hidden="true">*</span></legend>
+          <p class="field-hint" id="dataset-hint" data-i18n="datasetsHint">Select at least one. You can request all three.</p>
+          <label class="dataset-option"><input type="checkbox" name="datasets[]" value="FinChartRead Real"><span><strong>FinChartRead Real</strong><small data-i18n="chartOption">Chart interpretation · 30 questions</small></span><span class="option-count chart-count" aria-hidden="true">30</span></label>
+          <label class="dataset-option"><input type="checkbox" name="datasets[]" value="FinTableReason"><span><strong>FinTableReason</strong><small data-i18n="tableOption">Report-table reasoning · 30 questions</small></span><span class="option-count table-count" aria-hidden="true">30</span></label>
+          <label class="dataset-option"><input type="checkbox" name="datasets[]" value="FinAnswerability"><span><strong>FinAnswerability</strong><small data-i18n="answerOption">Answerability assessment · 50 questions</small></span><span class="option-count answer-count" aria-hidden="true">50</span></label>
+          <p class="field-error" id="dataset-error" aria-live="polite" hidden></p>
+        </fieldset>
+
+        <div class="field purpose-field">
+          <label for="purpose"><span data-i18n="purposeLabel">Intended use</span> <span class="required" aria-hidden="true">*</span></label>
+          <textarea id="purpose" name="intended_use" rows="5" maxlength="3000" aria-describedby="purpose-hint" required></textarea>
+          <p class="field-hint" id="purpose-hint" data-i18n="purposeHint">Briefly describe your project, evaluation, or research question.</p>
+        </div>
+
+        <div class="field">
+          <label for="project-url"><span data-i18n="urlLabel">Project or profile URL</span> <span class="optional" data-i18n="optional">optional</span></label>
+          <input id="project-url" name="project_url" type="url" inputmode="url" autocomplete="url" maxlength="1000" placeholder="https://" aria-describedby="url-hint">
+          <p class="field-hint" id="url-hint" data-i18n="urlHint">A lab page, project repository, or personal website.</p>
+        </div>
+
+        <label class="consent"><input id="license-consent" name="license_acceptance" type="checkbox" value="MIT License and applicable third-party source terms accepted" required><span><span data-i18n="licenseConsent">I have read and accept the </span><a id="license-link" href="license.html" target="_blank" rel="noopener noreferrer" data-i18n="licenseName">MIT License</a><span data-i18n="licenseTerms"> and the applicable third-party source terms.</span></span></label>
+        <label class="consent"><input id="consent" name="contact_consent" type="checkbox" value="Agreed" required><span data-i18n="consent">I agree that the FinER project team may use these details to review my request and contact me about data access.</span></label>
+
+        <button class="submit-button" id="submit-button" type="submit" data-i18n="submit">Submit request</button>
+        <p class="submit-note" data-i18n="submitNote">You may be asked to complete a verification step. Submitting a request does not automatically grant access.</p>
+        <noscript><p class="noscript-note">JavaScript is off. Select at least one benchmark before submitting. The form can still be sent through FormSubmit.</p></noscript>
+      </form>
+
+      <details class="privacy-note" id="privacy">
+        <summary data-i18n="privacyTitle">How your application is handled</summary>
+        <p><span data-i18n="privacyCopy">This form is processed by FormSubmit and forwarded to the FinER project mailbox. The project team uses your submitted information to review your request and reply by email.</span> <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer" data-i18n="privacyLink">FormSubmit privacy policy</a></p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>FinER</strong><span data-i18n="footerProject">A financial reasoning benchmark proposed by our team at Fudan University.</span></p>
+    <a href="license.html" data-i18n="licenseName">MIT License</a>
+  </footer>
+</body>
+</html>

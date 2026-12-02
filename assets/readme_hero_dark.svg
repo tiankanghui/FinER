@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">FinER: Financial Reasoning Evaluation and Reliability Improvement through Structured Refinement</title>
+<desc id="desc">FinER is a financial reasoning benchmark proposed by our team at Fudan University. Fin stands for Financial, E for Evaluation, and R for Refinement; matching red, orange, and blue letters show the abbreviation.</desc>
+<rect width="1200" height="280" rx="20" fill="#161F2B"/>
+<g font-family="Calibri, Arial, Helvetica, sans-serif">
+<g fill="none" stroke="#8AB9F0" stroke-width="2" opacity=".3">
+  <path d="M46 222V114h106M52 192l27-31 24 12 39-53"/>
+  <circle cx="79" cy="161" r="5" fill="#8AB9F0"/><circle cx="103" cy="173" r="5" fill="#8AB9F0"/>
+  <rect x="1040" y="116" width="112" height="100" rx="12"/>
+  <path d="M1058 140h76m-76 25h76m-76 25h46"/>
+</g>
+<text x="600" y="112" font-size="88" font-weight="700" text-anchor="middle"><tspan fill="#FF9197">Fin</tspan><tspan fill="#F9BB6C">E</tspan><tspan fill="#8AB9F0">R</tspan></text>
+<text x="600" y="163" font-size="25" font-weight="700" text-anchor="middle" fill="#F0F6FC"><tspan fill="#FF9197">Fin</tspan>ancial Reasoning <tspan fill="#F9BB6C">E</tspan>valuation and Reliability Improvement</text>
+<text x="600" y="199" font-size="27" font-weight="700" text-anchor="middle" fill="#F0F6FC">through Structured <tspan fill="#8AB9F0">R</tspan>efinement</text>
+<text x="600" y="238" font-size="19" text-anchor="middle" fill="#A8B8CB">From benchmark design to harness optimization</text>
+</g>
+</svg>

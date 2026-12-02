@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="210" viewBox="0 0 388 210" role="img" aria-labelledby="title desc">
+<title id="title">Qwen3.6-35B-A3B: 39.09% Raw QA to 81.82% FinER on the complete benchmark suite</title>
+<desc id="desc">FinER financial reasoning benchmark, Fudan University. Blue, teal, and coral palette based on the final presentation.</desc>
+<rect width="388" height="210" rx="20" fill="#FFFFFF"/>
+<g font-family="Calibri, Arial, Helvetica, sans-serif"><ns0:g xmlns:ns0="http://www.w3.org/2000/svg"><ns0:rect width="388" height="210" rx="16" fill="#EDF6F2" />
+<ns0:text x="26" y="37" font-size="20" font-weight="700" fill="#2A7E70">Qwen3.6-35B-A3B</ns0:text>
+<ns0:text x="26" y="99" font-size="52" font-weight="700" fill="#2A7E70">81.82%</ns0:text>
+<ns0:text x="26" y="133" font-size="17" fill="#46566A">Raw QA 39.09% baseline</ns0:text>
+<ns0:text x="26" y="176" font-size="18" font-weight="700" fill="#2A7E70">+42.73 percentage points</ns0:text></ns0:g></g>
+</svg>

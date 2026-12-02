@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="210" viewBox="0 0 388 210" role="img" aria-labelledby="title desc">
+<title id="title">FinTableReason: 30 out of 30 correct for both backbones using source parsing and calculation</title>
+<desc id="desc">FinER financial reasoning benchmark, Fudan University. Blue, teal, and coral palette based on the final presentation.</desc>
+<rect width="388" height="210" rx="20" fill="#FFFFFF"/>
+<g font-family="Calibri, Arial, Helvetica, sans-serif"><ns0:g xmlns:ns0="http://www.w3.org/2000/svg"><ns0:rect width="388" height="210" rx="16" fill="#FBEEEE" />
+<ns0:text x="26" y="37" font-size="20" font-weight="700" fill="#B53D3D">FinTableReason</ns0:text>
+<ns0:text x="26" y="99" font-size="52" font-weight="700" fill="#B53D3D">30 / 30</ns0:text>
+<ns0:text x="26" y="133" font-size="17" fill="#46566A">Both backbones · full table suite</ns0:text>
+<ns0:text x="26" y="176" font-size="18" font-weight="700" fill="#B53D3D">Source parsing + calculation</ns0:text></ns0:g></g>
+</svg>
