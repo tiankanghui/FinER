@@ -1,0 +1,10 @@
+dataset,development_questions_or_turns,validation_questions_or_turns,holdout_questions_or_turns,excluded_peer_regression_questions,total_prepared_questions_or_turns,partition_is_project_defined
+bizfinbench,40,100,360,0,500,True
+convfinqa,29,49,1490,0,1568,True
+financebench,12,30,63,45,150,True
+finanswerability_v3_1,10,10,30,0,50,True
+finchartread_real,8,11,11,0,30,True
+finqa,16,40,1147,0,1203,True
+fintablereason_v3,7,7,16,0,30,True
+tat_dqa,16,40,1663,0,1719,True
+tat_qa,16,40,1663,0,1719,True

@@ -1,0 +1,2122 @@
+Stock Code: 2800/82800
+Website: www.trahk.com.hk
+
+ANNUAL REPORT         2024
+1st January 2024 to 31st December 2024
+
+                                         Issued by Hang Seng Investment Management Limited
+                                                  (A wholly-owned subsidiary of Hang Seng Bank)
+
+                                        TRACKER FUND OF HONG KONG            ANNUAL REPORT 2024          1
+
+                                                                             Contents
+
+                          Statement of Responsibilities of the Manager and the Trustee              2
+
+               Report of the Trustee to the Unitholders of Tracker Fund of Hong Kong                3
+
+                                                              Independent Auditor’s Report          4
+
+                                                                    Statement of Net Assets        10
+
+                                                      Statement of Comprehensive Income            11
+
+Statement of Changes in Net Assets Attributable to Unitholders of Redeemable Units                 12
+
+                                                                    Statement of Cash Flows        13
+
+                                                         Notes to the Financial Statements         14
+
+                                                          Investment Portfolio (Unaudited)         40
+
+                          Statement of Movements in Investment Portfolio (Unaudited)               44
+
+                                                          Performance Record (Unaudited)           48
+
+                                                   Portfolio Carbon Footprint (Unaudited)          49
+
+                                                          Administration and Management            50
+
+Note: All figures marked “-” in this Financial Statement, including the Notes to Financial Statements,
+      represent 0 (zero) in value or amount.
+
+2   TRACKER FUND OF HONG KONG        ANNUAL REPORT 2024
+
+    STATEMENT OF RESPONSIBILITIES OF THE MANAGER AND THE TRUSTEE
+    Manager’s responsibilities
+    The Manager of Tracker Fund of Hong Kong (the “Fund”) is required by the Code on Unit
+    Trusts and Mutual Funds established by the Securities and Futures Commission of Hong
+    Kong (the “SFC Code”) and the Trust Deed relating to the Fund originally made on 23rd
+    October 1999, as amended and restated by a First Amended and Restated Deed dated 24th
+    December 2019, a Second Amended and Restated Deed dated 19th September 2022 and a
+    Third Amended and Restated Deed dated 23rd September 2024 (as the same is amended
+    and supplemented from time to time, the “Trust Deed”), to prepare financial statements for
+    each annual accounting year which give a true and fair view of the financial position of the
+    Fund at the end of that year and of the transactions for the year then ended. In respect of
+    these financial statements the Manager is required to:
+
+    •   select suitable accounting policies and then apply them consistently;
+
+    •   make judgments and estimates that are prudent and reasonable; and
+
+    •   prepare or arrange for the preparation of the financial statements on the basis that the
+        Fund will continue in operation unless it is inappropriate to presume this.
+
+    The Manager is also required to manage the Fund in accordance with the Trust Deed and
+    take reasonable steps for the prevention and detection of fraud and other irregularities.
+
+    Trustee’s responsibilities
+    The Trustee of the Fund is required to:
+
+    •   take reasonable care to ensure that the Fund is managed by the Manager in accordance
+        with the Trust Deed and that the investment and borrowing powers are complied with;
+
+    •   satisfy itself that accounting and other related records have been maintained;
+
+    •   safeguard the assets of the Fund; and
+
+    •   report to the Unitholders for each annual accounting year on the conduct of the Manager
+        in the management of the Fund.
+
+                                    TRACKER FUND OF HONG KONG       ANNUAL REPORT 2024       3
+
+REPORT OF THE TRUSTEE TO THE UNITHOLDERS OF TRACKER FUND OF
+HONG KONG
+We hereby confirm that, in our opinion, the Manager has, in all material respects, managed
+the Fund in accordance with the provisions of the Trust Deed for the year ended 31st
+December 2024.
+
+For and on behalf of
+State Street Bank and Trust Company, the Trustee
+
+(authorized signature(s))
+17th April 2025
+
+4   TRACKER FUND OF HONG KONG         ANNUAL REPORT 2024
+
+    INDEPENDENT AUDITOR’S REPORT
+    To the Unitholders of Tracker Fund of Hong Kong
+
+    Report on the Audit of Financial Statements
+    Opinion
+    We have audited the financial statements of Tracker Fund of Hong Kong (“the Fund”) set out
+    on pages 10 to 39, which comprise the statement of net assets as at 31st December 2024,
+    the statement of comprehensive income, the statement of changes in net assets attributable
+    to unitholders of redeemable units and the statement of cash flows for the year then ended
+    and notes to the financial statements, including a summary of material accounting policy
+    information and other explanatory information.
+
+    In our opinion, the financial statements give a true and fair view of the financial position of
+    the Fund as at 31st December 2024 and of its financial transactions and its cash flows for the
+    year then ended in accordance with Hong Kong Financial Reporting Standards (“HKFRSs”)
+    issued by the Hong Kong Institute of Certified Public Accountants (“HKICPA”).
+
+    Basis for Opinion
+    We conducted our audit in accordance with Hong Kong Standards on Auditing (“HKSAs”)
+    issued by the HKICPA. Our responsibilities under those standards are further described
+    in the Auditor’s Responsibilities for the Audit of the Financial Statements section of our
+    report. We are independent of the Fund in accordance with the HKICPA’s Code of Ethics for
+    Professional Accountants (the “Code”), and we have fulfilled our other ethical responsibilities
+    in accordance with the Code. We believe that the audit evidence we have obtained is
+    sufficient and appropriate to provide a basis for our opinion.
+
+                                    TRACKER FUND OF HONG KONG       ANNUAL REPORT 2024        5
+
+INDEPENDENT AUDITOR’S REPORT
+To the Unitholders of Tracker Fund of Hong Kong (Continued)
+
+Key Audit Matters
+Key audit matters are those matters that, in our professional judgment, were of most
+significance in our audit of the financial statements of the current period. These matters
+were addressed in the context of our audit of the financial statements as a whole, and in
+forming our opinion thereon, and we do not provide a separate opinion on these matters.
+
+Existence and valuation of investments
+
+Refer to note 13 to the financial statements and the accounting policies in note 2(c) on
+page 16.
+
+                                              How the matter was addressed
+ The Key Audit Matter                         in our audit
+
+ As at 31 December 2024, the investment       Our audit procedures to assess the
+ portfolio represented 99.73% of total        existence and valuation of investments
+ assets and is the key driver of the Fund’s   included the following:
+ investment return.
+                                              •   developing an understanding of the
+ We identified the existence and valuation        control objectives and related controls
+ of investments as a key audit matter             relevant to our audit of the Fund by
+ because of its significance in the context       obtaining the service organisation
+ of the Fund’s financial statements and           internal control report provided by the
+ because the value of the investment              trustee and custodian setting out the
+ portfolio at the year end date is a key          controls in place, and the independent
+ performance indicator of the Fund.               service auditor’s assurance report over
+                                                  the design and operating effectiveness
+                                                  of those controls; and
+
+                                              •   evaluating the tests undertaken by
+                                                  the service auditor, the results of tests
+                                                  undertaken and opinions formed by
+                                                  the service auditor on the design and
+                                                  operating effectiveness of the controls,
+                                                  to the extent relevant to our audit of
+                                                  the Fund; and
+
+6   TRACKER FUND OF HONG KONG        ANNUAL REPORT 2024
+
+    INDEPENDENT AUDITOR’S REPORT
+    To the Unitholders of Tracker Fund of Hong Kong (Continued)
+
+    Key Audit Matters (Continued)
+                                                   How the matter was addressed
+     The Key Audit Matter                          in our audit
+
+                                                   •   obtaining an independent confirmation
+                                                       from the custodian of the investment
+                                                       portfolio held at 31 December 2024,
+                                                       and agreeing the Fund’s holdings of
+                                                       investments to the confirmation; and
+
+                                                   •   assessing the valuations of all assets in
+                                                       the investment portfolio at the year end
+                                                       date by comparing the prices adopted
+                                                       by the Fund with prices obtained from
+                                                       independent pricing sources.
+
+    Information Other than the Financial Statements and Auditor’s Report Thereon
+    The Manager of the Fund is responsible for the other information, except the report of
+    the Trustee to Unitholders of Tracker Fund of Hong Kong, which the Trustee of the Fund is
+    responsible to issue. The other information comprises all of the information included in the
+    annual report other than the financial statements and our auditor’s report thereon.
+
+    Our opinion on the financial statements does not cover the other information and we do
+    not express any form of assurance conclusion thereon.
+
+    In connection with our audit of the financial statements, our responsibility is to read the
+    other information and, in doing so, consider whether the other information is materially
+    inconsistent with the financial statements or our knowledge obtained in the audit, or
+    otherwise appears to be materially misstated.
+
+    If, based on the work we have performed, we conclude that there is a material misstatement
+    of this other information, we are required to report that fact. We have nothing to report in
+    this regard.
+
+                                      TRACKER FUND OF HONG KONG          ANNUAL REPORT 2024        7
+
+INDEPENDENT AUDITOR’S REPORT
+To the Unitholders of Tracker Fund of Hong Kong (Continued)
+
+Responsibilities of the Manager of the Fund for the Financial Statements
+The Manager of the Fund is responsible for the preparation of the financial statements
+that give a true and fair view in accordance with HKFRSs issued by the HKICPA, and for
+such internal control as the Manager determines is necessary to enable the preparation of
+financial statements that are free from material misstatement, whether due to fraud or error.
+
+In preparing the financial statements, the Manager of the Fund is responsible for assessing
+the Fund’s ability to continue as a going concern, disclosing, as applicable, matters related
+to going concern and using the going concern basis of accounting unless the Manager
+either intends to liquidate the Fund or to cease operations, or has no realistic alternative
+but to do so.
+
+In addition, the Manager of the Fund is required to ensure that the financial statements have
+been properly prepared in accordance with the relevant disclosure provisions of the Trust
+Deed relating to the Fund originally made on 23rd October 1999, as amended and restated
+by a First Amended and Restated Deed dated 24th December 2019, a Second Amended
+and Restated Deed dated 19th September 2022 and a Third Amended and Restated Deed
+dated 23rd September 2024 (as the same is amended and supplemented from time to time,
+the “Trust Deed”), and the relevant disclosure provisions of Appendix E of the Code on Unit
+Trusts and Mutual Funds issued by the Hong Kong Securities and Futures Commission (the
+“SFC Code”).
+
+Auditor’s Responsibilities for the Audit of the Financial Statements
+Our objectives are to obtain reasonable assurance about whether the financial statements
+as a whole are free from material misstatement, whether due to fraud or error, and to issue
+an auditor’s report that includes our opinion. This report is made solely to you, as a body,
+and for no other purpose. We do not assume responsibility towards or accept liability to
+any other person for the contents of this report.
+
+Reasonable assurance is a high level of assurance but is not a guarantee that an audit
+conducted in accordance with HKSAs will always detect a material misstatement when it
+exists. Misstatements can arise from fraud or error and are considered material if, individually
+or in the aggregate, they could reasonably be expected to influence the economic decisions
+of users taken on the basis of these financial statements. In addition, we are required to
+assess whether the financial statements of the Fund have been properly prepared, in all
+material respects, in accordance with the relevant provisions of the Trust Deed and the
+relevant disclosure provisions of Appendix E of the SFC Code.
+
+As part of an audit in accordance with HKSAs, we exercise professional judgment and
+maintain professional scepticism throughout the audit. We also:
+
+•   Identify and assess the risks of material misstatement of the financial statements, whether
+    due to fraud or error, design and perform audit procedures responsive to those risks,
+    and obtain audit evidence that is sufficient and appropriate to provide a basis for our
+    opinion. The risk of not detecting a material misstatement resulting from fraud is higher
+    than for one resulting from error, as fraud may involve collusion, forgery, intentional
+    omissions, misrepresentations or the override of internal control.
+
+8   TRACKER FUND OF HONG KONG         ANNUAL REPORT 2024
+
+    INDEPENDENT AUDITOR’S REPORT
+    To the Unitholders of Tracker Fund of Hong Kong (Continued)
+
+    Auditor’s Responsibilities for the Audit of the Financial Statements (Continued)
+    •   Obtain an understanding of internal control relevant to the audit in order to design
+        audit procedures that are appropriate in the circumstances but not for the purpose of
+        expressing an opinion on the effectiveness of the Fund’s internal control.
+
+    •   Evaluate the appropriateness of accounting policies used and the reasonableness of
+        accounting estimates and related disclosures made by the Manager.
+
+    •   Conclude on the appropriateness of the Manager’s use of the going concern basis of
+        accounting and, based on the audit evidence obtained, whether a material uncertainty
+        exists related to events or conditions that may cast significant doubt on the Fund’s ability
+        to continue as a going concern. If we conclude that a material uncertainty exists, we
+        are required to draw attention in our auditor’s report to the related disclosures in the
+        financial statements or, if such disclosures are inadequate, to modify our opinion. Our
+        conclusions are based on the audit evidence obtained up to the date of our auditor’s
+        report. However, future events or conditions may cause the Fund to cease to continue
+        as a going concern.
+
+    •   Evaluate the overall presentation, structure and content of the financial statements,
+        including the disclosures, and whether the financial statements represent the underlying
+        transactions and events in a manner that achieves fair presentation.
+
+    We communicate with the Manager regarding, among other matters, the planned scope
+    and timing of the audit and significant audit findings, including any significant deficiencies
+    in internal control that we identify during our audit.
+
+    We also provide the Manager with a statement that we have complied with relevant ethical
+    requirements regarding independence and communicate with them all relationships and
+    other matters that may reasonably be thought to bear on our independence and, where
+    applicable, actions taken to eliminate threats or safeguards applied.
+
+    From the matters communicated with the Manager, we determine those matters that were
+    of most significance in the audit of the financial statements of the current period and are
+    therefore the key audit matters. We describe these matters in our auditor’s report unless
+    law or regulation precludes public disclosure about the matter or when, in extremely rare
+    circumstances, we determine that a matter should not be communicated in our report
+    because the adverse consequences of doing so would reasonably be expected to outweigh
+    the public interest benefits of such communication.
+
+                                      TRACKER FUND OF HONG KONG         ANNUAL REPORT 2024        9
+
+INDEPENDENT AUDITOR’S REPORT
+To the Unitholders of Tracker Fund of Hong Kong (Continued)
+
+Report on matters under the relevant provisions of the Trust Deed and the relevant
+disclosure provisions of Appendix E to the SFC Code
+In our opinion, the financial statements have been properly prepared, in all material respects,
+in accordance with the relevant provisions of the Trust Deed and the relevant disclosure
+provisions of Appendix E of the SFC Code.
+
+The engagement partner on the audit resulting in this independent auditor’s report is Yiu
+Tsz Yeung, Arion.
+
+Certified Public Accountants
+8th Floor, Prince’s Building
+10 Chater Road
+Central, Hong Kong
+17th April 2025
+
+10   TRACKER FUND OF HONG KONG           ANNUAL REPORT 2024
+
+     STATEMENT OF NET ASSETS
+     AS AT 31ST DECEMBER 2024
+
+                                                                   31.12.2024        31.12.2023
+                                                   Notes                 HK$               HK$
+
+     Assets
+     Current assets
+       Investments                             13(b), (h)     138,387,232,998   128,776,439,835
+       Dividend receivable                                                  –       167,425,606
+       Amounts receivable on creation of units                      3,659,860         5,724,935
+       Interest receivable                                                  –               276
+       Other receivable                                               150,000            45,000
+       Bank balances                             13(d)            407,170,052       454,528,577
+
+     Total assets                                             138,798,212,910   129,404,164,229
+
+     Liabilities
+     Current liabilities
+       Management fee payable                      7(d)             7,496,137         6,592,862
+       Trustee fee payable                         7(e)             7,496,137         6,592,862
+       Index license fee payable                   7(i)             5,441,291         9,478,928
+       Registrar fee payable                                          326,055           179,349
+       Professional fee payable                                       178,500           119,000
+       Amounts payable on redemption
+         of units                                                   6,878,678         4,863,473
+       Other accounts payable and accruals                          9,245,422         7,800,798
+
+     Liabilities (excluding net assets
+       attributable to unitholders of
+       redeemable units)                                           37,062,220        35,627,272
+
+     Net assets attributable to unitholders
+      of redeemable units                            5        138,761,150,690   129,368,536,957
+
+                                                For and on behalf of
+                                                Hang Seng Investment Management Limited,
+                                                the Manager
+
+                                                (authorized signature(s)) 17th April 2025
+
+     The notes on pages 14 to 39 form part of these financial statements.
+
+                                         TRACKER FUND OF HONG KONG        ANNUAL REPORT 2024           11
+
+STATEMENT OF COMPREHENSIVE INCOME
+FOR THE YEAR ENDED 31ST DECEMBER 2024
+
+                                                           For the year ended    For the year ended
+                                                                   31.12.2024            31.12.2023
+                                                   Notes                  HK$                   HK$
+
+Income
+  Dividend income                                              5,721,785,241          4,921,454,874
+  Bank interest income                             4(c)           66,399,607             51,292,258
+  Net transaction fee income                       4(a)            3,234,000              2,367,000
+  Other income                                     4(b)            2,967,486              3,047,034
+  Net gain/(loss) on investments                    3         23,360,436,527        (18,361,496,977)
+
+Total investment income/(loss)                                29,154,822,861        (13,383,335,811)
+
+Expenses
+  Management fee                                   7(d)           28,962,505            27,221,748
+  Trustee fee                                      7(e)           28,962,505            27,235,029
+  Index license fee                                7(i)           19,698,616            18,995,848
+  Transaction costs on investments                  8             22,212,184            38,960,492
+  Registrar fee                                                    1,883,712             1,842,113
+  Publication and printing expenses                                3,215,499             2,766,169
+  Audit fee                                                          508,700               727,900
+  Bank charges                                                     1,179,037               940,671
+  Legal and other professional fees                                  834,021               714,000
+  Other operating expenses                                         3,901,426             3,332,149
+
+Total operating expenses                                         111,358,205           122,736,119
+
+Operating profit/(loss)                                       29,043,464,656        (13,506,071,930)
+
+Finance costs
+  Distributions to unitholders of redeemable
+    units                                           15         (5,563,134,225)       (4,437,145,125)
+
+Profit/(loss) after distributions and before tax              23,480,330,431        (17,943,217,055)
+  Withholding tax                                    6          (259,824,787)          (226,868,750)
+
+Increase/(decrease) in net assets attributable
+  to unitholders of redeemable units from
+  operations                                                  23,220,505,644        (18,170,085,805)
+
+The notes on pages 14 to 39 form part of these financial statements.
+
+12   TRACKER FUND OF HONG KONG                     ANNUAL REPORT 2024
+
+     STATEMENT OF CHANGES IN NET ASSETS ATTRIBUTABLE TO UNITHOLDERS
+     OF REDEEMABLE UNITS
+     FOR THE YEAR ENDED 31ST DECEMBER 2024
+
+                                                 For the year ended    For the year ended    For the year ended    For the year ended
+                                                         31.12.2024            31.12.2024            31.12.2023            31.12.2023
+                                         Notes                 Units                  HK$                  Units                  HK$
+
+     Net assets attributable to
+      unitholders of redeemable
+      units at 1st January                            7,519,992,500      129,368,536,957          6,567,992,500      130,770,766,462
+
+     Issue of units
+       – In-kind                         5, 10      14,347,000,000       263,057,041,001        10,638,000,000       201,557,555,106
+       – Cash component                   10                     –         3,895,333,088                     –         2,120,950,894
+
+                                                    14,347,000,000       266,952,374,089        10,638,000,000       203,678,506,000
+
+     Redemption of units
+       – In-kind                         5, 10      (15,000,000,000)    (276,896,766,376)        (9,686,000,000)    (184,913,325,117)
+       – Cash component                   10                      –       (3,883,499,624)                     –       (1,997,324,583)
+
+                                                    (15,000,000,000)    (280,780,266,000)        (9,686,000,000)    (186,910,649,700)
+
+     Net (redemption)/issue of units                   (653,000,000)      (13,827,891,911)         952,000,000        16,767,856,300
+
+     Increase/(decrease) in net assets
+       attributable to unitholders
+       of redeemable units from
+       operations                                                 –       23,220,505,644                      –      (18,170,085,805)
+
+     Net assets attributable to
+       unitholders of redeemable
+      units at 31st December                          6,866,992,500      138,761,150,690          7,519,992,500      129,368,536,957
+
+     The notes on pages 14 to 39 form part of these financial statements.
+
+                                           TRACKER FUND OF HONG KONG        ANNUAL REPORT 2024         13
+
+STATEMENT OF CASH FLOWS
+FOR THE YEAR ENDED 31ST DECEMBER 2024
+
+                                                           For the year ended    For the year ended
+                                                                   31.12.2024            31.12.2023
+                                                Notes                     HK$                   HK$
+
+Cash flows from operating activities
+  Proceeds from sale of investments                             9,303,960,293        13,606,713,174
+  Payments for purchase of investments                         (9,343,743,165)      (13,600,541,902)
+  Dividends received                                            5,579,086,921         4,501,724,712
+  Bank interest received                                           66,399,883            51,292,992
+  Transaction fee received                                         16,065,000            11,790,000
+  Management fee paid                                             (28,059,230)          (26,898,733)
+  Trustee fee paid                                                (28,059,230)          (35,523,794)
+  Index license fee paid                                          (23,736,253)          (13,836,066)
+  Registrar fee paid                                               (1,737,006)           (1,847,509)
+  Publication and printing expenses paid                           (2,708,623)           (3,065,631)
+  Transaction costs on investments paid                           (22,212,184)          (38,960,492)
+  Conversion agent fee paid                                       (12,900,000)           (9,540,000)
+  Bank charges paid                                                (1,179,037)             (940,671)
+  Legal and other professional fees paid                             (774,521)             (714,000)
+  Other operating expenses paid                                    (3,508,378)           (3,484,279)
+
+Net cash generated from operating activities                   5,496,894,470         4,436,167,801
+
+Cash flows from financing activities
+  Cash component received on issue of units       10            3,897,398,163         2,123,158,494
+  Cash component paid on redemption of units      10           (3,881,484,419)       (1,993,003,252)
+  Interim distribution paid                     4(b), 15       (1,118,113,685)         (653,284,781)
+  Final distribution paid                       4(b), 15       (4,442,053,054)       (3,780,808,321)
+
+Net cash used in financing activities                          (5,544,252,995)       (4,303,937,860)
+
+Net (decrease)/increase in cash and
+ cash equivalents                                                 (47,358,525)         132,229,941
+ Cash and cash equivalents at the beginning
+    of the year                                                  454,528,577           322,298,636
+
+Cash and cash equivalents at the end of
+  the year                                                       407,170,052           454,528,577
+
+Analysis of balances of cash and
+ cash equivalents:
+ Bank balances                                    7(f)           407,170,052           454,528,577
+
+Please refer to note 10 for details of major non-cash transactions.
+
+The notes on pages 14 to 39 form part of these financial statements.
+
+14   TRACKER FUND OF HONG KONG            ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS
+     1   General Information
+
+         Tracker Fund of Hong Kong (the “Fund”) is a unit trust which is governed by its Trust Deed relating
+         to the Fund originally made on 23rd October 1999, as amended and restated by a First Amended
+         and Restated Deed dated 24th December 2019, a Second Amended and Restated Deed dated 19th
+         September 2022 and a Third Amended and Restated Deed dated 23rd September 2024 (as the same
+         is amended and supplemented from time to time, the “Trust Deed”). The Fund is authorized by the
+         Securities and Futures Commission of Hong Kong under Section 104(1) of the Hong Kong Securities
+         and Futures Ordinance. The Fund is also listed on The Stock Exchange of Hong Kong Limited (a
+         subsidiary of the Hong Kong Exchanges and Clearing Limited).
+
+         The manager and the trustee of the Fund are Hang Seng Investment Management Limited (the
+         “Manager”) and State Street Bank and Trust Company (the “Trustee”) respectively.
+
+         The Fund’s objective is to provide investment results that closely correspond to the performance of
+         the Hang Seng Index (the “Index”).
+
+     2   Summary of material accounting policies
+
+         The principal accounting policies applied in the preparation of these financial statements are set out
+         below. These policies have been consistently applied to all the years presented, unless otherwise
+         stated.
+
+         (a) Basis of preparation
+
+             The financial statements have been prepared in accordance with Hong Kong Financial Reporting
+             Standards (“HKFRS”) issued by the Hong Kong Institute of Certified Public Accountants (“HKICPA”).
+             The financial statements have been prepared under the historical cost convention, as modified
+             by the revaluation of financial assets held at fair value through profit or loss.
+
+             The preparation of financial statements in conformity with HKFRS requires the Manager to make
+             judgments, estimates and assumptions that affect the application of accounting policies and the
+             reported amounts of assets and liabilities, income and expense. The estimates and associated
+             assumptions are based on historical experience and various other factors that are believed to be
+             reasonable under the circumstances, the results of which form the basis of making the judgments
+             about carrying values of assets and liabilities that are not readily apparent from other sources.
+             Actual results may differ from these estimates.
+
+             All references to net assets throughout the financial statements refer to net assets attributable
+             to unitholders of redeemable units unless otherwise stated.
+
+                                         TRACKER FUND OF HONG KONG              ANNUAL REPORT 2024          15
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+2   Summary of material accounting policies (Continued)
+
+    (a) Basis of preparation (Continued)
+
+        Standards and amendments to existing standards effective 1st January 2024
+
+        There are no standards, amendments to standards or interpretations that are effective for annual
+        periods beginning on 1st January 2024 that have a material effect on the financial statements
+        of the Fund.
+
+        New standards, amendments and interpretations effective after 1st January 2024 and have
+        not been early adopted
+
+        A number of new standards, amendments to standards and interpretations are effective for
+        annual periods beginning after 1st January 2024, and have not been early adopted in preparing
+        these financial statements. None of these are expected to have a material effect on the financial
+        statements of the Fund.
+
+        •   Amendments to HKAS 21, The effects of changes in foreign exchange rates – Lack of
+            exchangeability
+
+        •   Amendments to HKFRS 9, Financial instruments and HKFRS 7, Financial instruments:
+            disclosures – Amendments to the classification and measurement of financial instruments
+
+        •   Annual improvements to HKFRS Accounting Standards – Volume 11
+
+        •   HKFRS 18, Presentation and disclosure in financial statements
+
+        •   HKFRS 19, Subsidiaries without public accountability: disclosures
+
+16   TRACKER FUND OF HONG KONG              ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS (Continued)
+     2   Summary of material accounting policies (Continued)
+
+         (b) Investments
+
+             The Fund classifies its investments based on both the Fund’s business model for managing
+             those financial assets and the contractual cash flow characteristics of the financial assets. The
+             portfolio of financial assets is managed and performance is evaluated on a fair value basis. The
+             Fund is primarily focused on fair value information and uses that information to assess the
+             assets’ performance and to make decisions. The Fund has not taken the option to irrevocably
+             designate any equity securities as fair value through other comprehensive income. Consequently,
+             all investments are measured at fair value through profit or loss.
+
+             The Fund’s policy requires the Manager to evaluate the information about these financial assets
+             and liabilities on a fair value basis together with other related financial information.
+
+             Purchases and sales of investments are accounted for on the trade date basis – the date on
+             which the Fund commits to purchase or sell the investments. Investments are initially recognised
+             at fair value, excluding transaction costs which are expensed as incurred, and are subsequently
+             re-measured at fair value. Realized and unrealized gains and losses on investments are included
+             in the Statement of Comprehensive Income in the period in which they arise. Investments are
+             derecognised when the rights to receive cash flows from the investments have expired or the Fund
+             has transferred substantially all risks and rewards of ownership. Transaction costs on investments
+             are related to broker commission fee and local tax.
+
+             Transfers between levels of the fair value hierarchy are deemed to have occurred at the beginning
+             of the reporting period.
+
+             The realised gain from financial instruments at FVTPL represents the difference between the
+             transaction price when it was purchased and the consideration received on disposal.
+
+         (c) Fair value estimation
+
+             Fair value is the price that would be received to sell an asset or paid to transfer a liability in an
+             orderly transaction between market participants at the measurement date. The fair value of
+             financial assets and liabilities traded in active markets (such as publicly traded derivatives and
+             trading securities) are based on quoted market prices at the close of trading on the reporting
+             date. The Fund utilises the last traded market price for both financial assets and financial liabilities
+             where the last traded price falls within the bid-ask spread. In circumstances where the last traded
+             price is not within the bid-ask spread, the Manager will determine the point within the bid-ask
+             spread that is most representative of fair value.
+
+             The fair value of financial assets and liabilities that are not traded in an active market (for
+             example, over-the-counter derivatives) is determined using valuation techniques. The Fund uses
+             a variety of methods and makes assumptions that are based on market conditions existing at
+             each reporting date. Valuation techniques used include the use of comparable recent ordinary
+             transactions between market participants, reference to other instruments that are substantially
+             the same, discounted cash flow analysis, option pricing models and other valuation techniques
+             commonly used by market participants making the maximum use of market inputs and relying
+             as little as possible on entity-specific inputs.
+
+                                              TRACKER FUND OF HONG KONG            ANNUAL REPORT 2024         17
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+2   Summary of material accounting policies (Continued)
+
+    (d) Offsetting financial instruments
+
+        Financial assets and liabilities are offset and the net amount reported in the Statement of
+        Net Assets where the Fund currently has a legally enforceable right to set-off the recognised
+        amounts and there is an intention to settle on a net basis or realize the asset and settle the
+        liability simultaneously. The legally enforceable right must not be contingent on future events
+        and must be enforceable in the normal course of business and in the event of default, insolvency
+        or bankruptcy of the Fund or the counterparty.
+
+    (e) Due from and due to brokers
+
+        Amounts due from and to brokers represent receivables for securities sold and payables for
+        securities purchased that have been contracted for but not yet settled on the Statement of Net
+        Assets date respectively.
+
+        These amounts are recognised initially at fair value and subsequently measured at amortised
+        cost. At each reporting date, the Fund shall measure the loss allowance on amounts due from
+        broker at an amount equal to the lifetime expected credit losses if the credit risk has increased
+        significantly since initial recognition.
+
+        The Fund will also assess whether the amount due from brokers are credit-impaired. It is “credit-
+        impaired” when one or more events that have a detrimental impact on the estimated future
+        cash flows of the financial asset have occurred. Evidence that a financial asset is credit-impaired
+        includes the following observable data:
+
+        i)     significant financial difficulties of the brokers;
+
+        ii)    default in payments; or
+
+        iii)   probability that the broker will enter bankruptcy or financial reorganisation.
+
+18   TRACKER FUND OF HONG KONG               ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS (Continued)
+     2   Summary of material accounting policies (Continued)
+
+         (f)   Income
+
+               Dividend income on equity securities is recorded on the ex-dividend date. Dividend income on
+               equity securities where no ex-dividend date is quoted is accounted for when the Fund’s right to
+               receive payment is established unconditionally.
+
+               Interest income on bank deposit and from bank balances is recognised on a time-proportionate
+               basis using the effective interest method.
+
+               Transaction fee income and other income are accounted for in the Statement of Comprehensive
+               Income when the performance obligation is satisfied. Refer to Note 4.
+
+         (g) Expenses
+
+               Expenses are accounted for in the Statement of Comprehensive Income on an accrual basis.
+
+         (h) Distributions payable to unitholders of redeemable units
+
+               Proposed distributions to unitholders of redeemable units are recognised in the Statement of
+               Comprehensive Income when they are appropriately authorised and no longer at the discretion
+               of the Fund. The distribution to unitholders is recognised in the Statement of Comprehensive
+               Income as finance costs with the corresponding liability into distribution payable.
+
+               On or before each distribution date, the amount of cash required to effect the distribution
+               (“distributable cash”) is transferred to the Distribution Account established by the Trustee in
+               accordance with the Trust Deed. The distribution payable to unitholders of redeemable units
+               (“distribution payable”) and the distributable cash are both derecognised upon the transfer of
+               the distributable cash to the Distribution Account. On and from such time, the distributable
+               cash is held by the Trustee in a separate fixed trust for the benefit of the respective unitholders.
+               Interest income arising from the cash in the Distribution Account is credited back to the Fund in
+               accordance with the Trust Deed. Refer to notes 4(c) and 2(f).
+
+               In formulating the accounting treatment on the timing for when the distribution payable and the
+               distributable cash should be derecognised, the Manager considers several factors including, the
+               Trust Deed, when the Fund legally discharges its obligation to pay the unitholders and when the
+               Fund transfers substantially all risks and rewards of ownership of the distributable cash. Refer
+               to note 15.
+
+         (i)   Cash component
+
+               Cash component represents the amount included in the issue price or redemption proceeds (as
+               the case may be) of the units issued or redeemed, representing the difference between the net
+               asset value per Creation Unit as calculated by the Manager as of that date and the value of the
+               Index Basket (as defined in the prospectus of the Fund and based on the nominal closing price
+               as of that date), including the dividend equivalent amount per Creation Unit.
+
+                                            TRACKER FUND OF HONG KONG               ANNUAL REPORT 2024            19
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+2   Summary of material accounting policies (Continued)
+
+    (j)   Cash and cash equivalents
+
+          Cash and cash equivalents include bank balances, demand deposits, other short-term highly liquid
+          investments with original maturities of three months or less and bank overdrafts.
+
+    (k) Translation of foreign currencies
+
+          Functional and presentation currency
+
+          Items included in the financial statements are measured using the currency of the primary
+          economic environment in which the Fund operates (the “functional currency”). The performance
+          of the Fund is measured and reported to the unitholders of redeemable units in Hong Kong dollar.
+          The Manager considers the Hong Kong dollar as the currency that most faithfully represents the
+          economic effects of the underlying transactions, events and conditions. The financial statements
+          are presented in Hong Kong dollar, which is the Fund’s functional and presentation currency.
+
+          Transactions and balances
+
+          Foreign currency transactions are translated into the functional currency using the exchange
+          rates prevailing at the dates of the transactions. Foreign currency monetary assets and liabilities
+          are translated into the functional currency using the exchange rate prevailing at the year end
+          date. Non-monetary assets and liabilities that are measured at fair value in a foreign currency are
+          translated using the exchange rates at the date when the fair value was determined.
+
+          Foreign exchange gains and losses arising from translation are included in the Statement of
+          Comprehensive Income.
+
+          Foreign exchange gains and losses relating to the financial assets carried at fair value through
+          profit or loss are presented in the Statement of Comprehensive Income within “net loss on
+          investments”.
+
+    (l)   Redeemable units
+
+          The Fund issues redeemable units, which are redeemable at the unitholder’s option and represent
+          puttable financial instruments of the Fund. The Fund classifies its puttable financial instruments as
+          financial liabilities in accordance with HKAS 32 (Amendment), “Financial instruments: Presentation”
+          as those puttable financial instruments do not meet one or more of the following criteria:
+
+          •   the puttable financial instruments entitle the holder to a pro-rata share of net asset value;
+
+          •   the puttable financial instruments are the most subordinated shares in issue and share
+              features are identical;
+
+          •   apart from the contractual obligation to redeem the units, the instrument does not include
+              any contractual obligations to deliver cash or another financial asset to another entity;
+
+20   TRACKER FUND OF HONG KONG              ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS (Continued)
+     2   Summary of material accounting policies (Continued)
+
+         (l)   Redeemable units (Continued)
+
+               •   the total expected cash flows from the puttable financial instrument over its life are based
+                   substantially on the profit or loss of the Fund; and
+
+               •   there are no other financial instrument contracts that have total cash flows based substantially
+                   on the profit or loss, the change in recognised net assets of the Fund and has the effect of
+                   substantially restricting or fixing the residual return to the puttable instrument holders.
+
+               Redeemable unitholder can exercise the right to put the unit back to the Fund and can only be
+               redeemed in-kind equal to a proportionate share of the Fund’s net asset value. In accordance
+               with the Trust Deed, the minimum redemption units are
+               1,000,000 units.
+
+               Redeemable units are issued and redeemed at the unitholder’s option at prices based on the
+               Fund’s net asset value per unit at the time of issue or redemption. The Fund’s net asset value per
+               unit is calculated by dividing the net assets attributable to the unitholders of redeemable units
+               with the total number of outstanding redeemable units. In accordance with the provisions of the
+               Trust Deed, investment positions are valued based on the last traded market price for the purpose
+               of determining the net asset value per unit for creations and redemptions.
+
+         (m) Segmental reporting
+
+               Operating segments are reported in a manner consistent with the internal reporting used by the
+               chief operating decision-maker. The Manager, who is responsible for allocating resources and
+               assessing performance of the operating segments, has been identified as the chief operating
+               decision-maker that makes strategic decisions.
+
+                                         TRACKER FUND OF HONG KONG              ANNUAL REPORT 2024           21
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+3   Net gain/(loss) on investments
+                                                               For the year ended     For the year ended
+                                                                       31.12.2024             31.12.2023
+                                                                              HK$                    HK$
+
+    Change in unrealized gain/(loss) on investments                12,921,390,460        (16,807,061,551)
+    Realized gain/(loss) on sale of investments                    10,439,046,067         (1,554,435,426)
+
+                                                                   23,360,436,527        (18,361,496,977)
+
+4   Income
+
+    (a) Net transaction fee income
+
+        Applications to create or redeem units are only made through brokers or dealers (who itself or
+        its agent is a participant in Central Clearing and Settlement System (“CCASS”) and to whose or
+        whose agent’s account any units are for the time being credited by Hong Kong Securities Clearing
+        Company (“HKSCC”)) (the “Participating Dealers”) which have executed participation agreements
+        with the Manager, the Trustee, HK Conversion Agency Services Limited (the “Conversion Agent”)
+        and HKSCC.
+
+        The Fund is entitled to retain the net transaction fee arising from creation and redemption orders
+        made by Participating Dealers and processed by the Conversion Agent.
+
+    (b) Other income
+
+        Other income represents registrar charges levied on unitholders (other than HKSCC Nominees)
+        who hold units registered in their own names as at each record date for the relevant distribution.
+        Currently, these charges amount to the lower of HK$40 per distribution per unitholder and the
+        unitholder’s actual distribution entitlement. Such charges are deducted on a half-yearly basis
+        from the half-yearly distributions payable to the relevant unitholders.
+
+    (c) Bank interest income
+
+        Under the terms of the Trust Deed, interest income that is earned in the Distribution Account is
+        transferred to the Fund on an annual basis. During the year ended 31st December 2024, the Fund
+        received interest income of HK$3,057,451 (2023: HK$2,521,441) from the Distribution Account.
+
+22   TRACKER FUND OF HONG KONG             ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS (Continued)
+     5   Number of units in issue and net assets attributable to unitholders of redeemable units
+
+         The Fund’s capital is represented by the net assets attributable to unitholders of redeemable units.
+         Units are issued through an in-kind creation of an Index Basket with the remaining balances in cash,
+         and are redeemed in-kind with the remaining balances in cash. Creations and redemptions of units
+         during the year are shown on the Statement of Changes in Net Assets Attributable to Unitholders of
+         Redeemable Units.
+
+         In accordance with the provisions of the Trust Deed, listed investments are stated at the last traded
+         price on the valuation day for the purpose of determining net asset value per unit for creations and
+         redemptions and for various fee calculations.
+
+         Net assets attributable to unitholders of redeemable units at last traded market prices represent a
+         liability in the Statement of Net Assets, carried at the redemption amount that would be payable at
+         the year end date if the unitholders exercised the right to redeem the units in the Fund.
+
+                                                                    For the year ended    For the year ended
+                                                                            31.12.2024            31.12.2023
+                                                                      Number of units       Number of units
+
+         Units in issue at the beginning of the year                     7,519,992,500         6,567,992,500
+         Issue of units                                                 14,347,000,000        10,638,000,000
+         Redemptions of units                                          (15,000,000,000)       (9,686,000,000)
+
+         Units in issue at the end of the year                           6,866,992,500          7,519,992,500
+
+                                                                                   HK$                   HK$
+
+         Net assets attributable to unitholders of redeemable
+          units                                                        138,761,150,690       129,368,536,957
+
+         Net assets attributable to unitholders of redeemable
+          units (per unit)                                                        20.21                 17.20
+
+         Net asset value per Creation Unit
+          (1 Creation Unit is equivalent to 1,000,000 units)                20,206,976             17,203,280
+
+                                           TRACKER FUND OF HONG KONG              ANNUAL REPORT 2024           23
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+6   Taxation
+
+    No provision for Hong Kong profits tax has been made as the Fund was authorized as a collective
+    investment scheme under Section 104 of the Hong Kong Securities and Futures Ordinance and
+    is therefore exempted from profits tax under Section 26A(1A) of the Hong Kong Inland Revenue
+    Ordinance.
+
+    The Fund has investments in shares of companies in People’s Republic of China (“PRC”) listed on the
+    Hong Kong Stock Exchange (“H-shares”) and stocks that are based in mainland China and controlled,
+    either directly or indirectly, by the central, provincial or municipal governments of the PRC but listed
+    in Hong Kong to allow overseas investment (“Red Chips”). Under general taxing provisions of the
+    Corporate Income Tax Law (“CIT Law”), a fund could be technically subject to 10% withholding income
+    tax (“WIT”) on the PRC sourced capital gains, unless exempt or reduced under relevant double tax
+    treaties. However, there may be practical difficulty for the PRC tax authorities to impose and collect
+    WIT on such capital gains. The 10% WIT has not been strictly enforced by local tax bureau on capital
+    gains derived by non-tax resident enterprises of the PRC from the trading of H-Shares and Red Chips.
+    Where capital gains are derived from trading of H-Shares and Red Chips, value added tax (“VAT”) in
+    general is not imposed as the purchase and disposal are often concluded and completed outside
+    the PRC.
+
+    No provision was made for taxation from such gains in the financial statements as the Manager
+    believes that the taxation on capital gains derived from H-Shares and Red Chips is not probable under
+    the current enforcement environment.
+
+    WIT of 10% was charged on dividend income received from H-shares and Red Chips (which had applied
+    to be treated as PRC tax resident enterprises) during the years ended 31st December 2024 and 2023.
+
+7   Transactions with the related parties, Manager, Trustee and their Connected Persons
+
+    Parties are considered to be related if one party has the ability to control the other party or exercise
+    significant influence over the other party in making financial or operational decisions. Related
+    parties of the Fund also include the Manager, investment delegate, Trustee/custodian and their
+    Connected Persons. Connected Persons are those as defined in the Code on Unit Trusts and Mutual
+    Funds established by the Securities and Futures Commission of Hong Kong (the “SFC Code”). All
+    transactions entered into during the year between the Fund and its related parties were entered into
+    in the ordinary course of business and on normal commercial terms. To the best of the Manager’s and
+    the Trustee’s knowledge, the Fund did not have any other transactions with the Manager, its related
+    parties and Connected Persons, or the Trustee, its related parties and Connected Persons except for
+    those disclosed below.
+
+    (a) Manager’s holding in the Fund
+
+        The Manager, and its directors and officers, may transact in the units of the Fund as principal. As
+        at 31st December 2024, the Manager, and its directors and officers together held 67,500 units
+        in the Fund (2023: 67,500 units).
+
+    (b) Group companies of the Manager’s holding in the Fund
+
+        The group companies of the Manager, being Connected Persons to the Manager, may transact in
+        the units of the Fund as principal. As at 31st December 2024, the group companies of the Manager
+        together held 177,389,104 units in the Fund (2023: 221,145,240 units).
+
+24   TRACKER FUND OF HONG KONG            ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS (Continued)
+     7   Transactions with the related parties, Manager, Trustee and their Connected Persons (Continued)
+
+         (c) Trustee’s holding in the Fund
+
+             The Trustee, and its directors and officers and Connected Persons may transact in the units of the
+             Fund as principal. As at 31st December 2024, the Trustee, and its related parties and Connected
+             Persons together held 17,320 units in the Fund (2023: 16,320 units).
+
+         (d) Management fee
+
+             The fee payable to the Manager is calculated at the following annual rates of the net asset value
+             of the Fund on the last dealing day in the relevant quarter:
+
+             For the first HK$15 billion of the net asset value                                        0.045%
+             For the next HK$15 billion of the net asset value                                         0.030%
+             For the next HK$15 billion of the net asset value                                         0.020%
+             Any amount by which the net asset value exceeds HK$45 billion                             0.015%
+
+             The management fee is accrued daily and payable quarterly in arrears.
+
+             Management fee paid to the Manager during the year amounted to HK$28,962,505 (2023:
+             HK$27,221,748). Management fee payable to the Manager as at 31st December 2024 was
+             HK$7,496,137 (2023: HK$6,592,862).
+
+                                            TRACKER FUND OF HONG KONG              ANNUAL REPORT 2024           25
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+7   Transactions with the related parties, Manager, Trustee and their Connected Persons (Continued)
+
+    (e) Trustee fee
+
+          The fee payable to the Trustee is calculated at the following annual rates of the net asset value
+          of the Fund of the last dealing day in the relevant quarter:
+
+          For the first HK$15 billion of the net asset value                                         0.045%
+          For the next HK$15 billion of the net asset value                                          0.030%
+          For the next HK$15 billion of the net asset value                                          0.020%
+          Any amount by which the net asset value exceeds HK$45 billion                              0.015%
+
+          The Trustee fee is paid to State Street Bank and Trust Company for acting as the trustee and the
+          custodian of the Fund and covers all portfolio valuation services, administration of securities
+          trading, acquisition, delivery, holding and disposal of investments, corporate actions, dividend
+          collection and distribution, dividend reinvestment, regulatory filings, tax filings, preparation of
+          semi-annual and annual reports and maintenance of accounting records (but not auditing) and
+          excludes transaction fees, costs and charges and other out-of-pocket expenses.
+
+          The trustee fee is accrued daily and payable quarterly in arrears.
+
+          Trustee fee paid to the Trustee during the year amounted to HK$28,962,505 (2023:
+          HK$27,235,029). Trustee fee payable to the Trustee as at 31st December 2024 was HK$7,496,137
+          (2023: HK$6,592,862).
+
+    (f)   Bank balances
+
+          Bank balance held with the State Street Bank and Trust Company, the Trustee, amounted to
+          HK$10,072,907 as at 31st December 2024 (2023: HK$48,510,659). Such account is interest bearing.
+          Interest income amounting to HK$182,687 was recognised and HK$182,687 was received for the
+          year ended 31st December 2024 with respect to the bank balance held with the Trustee (2023:
+          interest income amounting to HK$191,565 was recognised and HK$191,289 was received).
+
+          Bank balance held with The Hongkong and Shanghai Banking Corporation Limited (“HBAP”),
+          which is the intermediate holding company of the Manager, amounted to HK$22,331 with interest
+          bearing as at 31st December 2024. Interest income amounting to HK$303 was recognised and
+          received for the year ended 31st December 2024 with respect to the bank balance held with HBAP
+          (2023: HK$5,000 is non-interest bearing).
+
+26   TRACKER FUND OF HONG KONG               ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS (Continued)
+     7   Transactions with the related parties, Manager, Trustee and their Connected Persons (Continued)
+
+         (g) Bank charges
+
+               Bank charges amounting to HK$1,179,037 was incurred during the year with respect to the bank
+               balance held with HBAP (2023: HK$940,671).
+
+         (h) Dividend income
+
+               During the year, the fund made investments in the stocks of HSBC Holdings Plc (“HSBC”), the
+               ultimate holding company of the Manager, and Hang Seng Bank Limited, the immediate holding
+               company of the Manager. Details of such investments held as at the year end date are shown in
+               the Investment Portfolio. Dividend income earned from these investments for the years ended
+               31st December 2024 and 31st December 2023 is as follows:
+
+                                                                        For the year ended      For the year ended
+                                                                                31.12.2024              31.12.2023
+                                                                                       HK$                     HK$
+
+               Hang Seng Bank Limited                                            61,504,036             43,452,141
+               HSBC Holdings Plc                                              1,054,476,758            777,917,410
+
+         (i)   Index license fee
+
+               The Fund has been licensed by Hang Seng Indexes Company Limited (“HSIL”), an affiliate
+               of the Manager, to use the Index to create, offer, market and sell the Fund during the year.
+               License fee paid to HSIL for the year ended 31st December 2024 amounted to HK$19,698,616
+               (2023: HK$18,995,848). License fee payable to HSIL at the year end was HK$5,441,291 (2023:
+               HK$9,478,928).
+
+               The index license fee is calculated at the following annual rates of the net asset value of the Fund,
+               subject to a minimum fee of US$10,000:
+
+               For the first HK$100 billion of the net asset value                                          0.015%
+               For the next HK$100 billion of the net asset value                                          0.0135%
+               Any amount by which the net asset value exceeds HK$200 billion                               0.012%
+
+               The index license fee is accrued daily and payable quarterly in arrears.
+
+                                                       TRACKER FUND OF HONG KONG                             ANNUAL REPORT 2024                   27
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+7   Transactions with the related parties, Manager, Trustee and their Connected Persons (Continued)
+
+    (j)   Commission fee
+
+          The Fund uses the services of HBAP to process some investment transactions. The following are
+          the details of the fund’s transactions processed by HBAP for the years ended 31st December
+          2024 and 31st December 2023:
+
+                  Value of transactions          Share of the total value of
+                 executed through HBAP            transactions of the Fund         Commission paid to HBAP         Average commission rate
+
+               For the year      For the year   For the year       For the year   For the year    For the year   For the year      For the year
+                     ended             ended          ended              ended          ended           ended          ended             ended
+                31.12.2024        31.12.2023     31.12.2024         31.12.2023     31.12.2024      31.12.2023     31.12.2024        31.12.2023
+                       HK$               HK$                                              HK$             HK$
+
+             18,545,253,818    13,111,003,085        3.31%               3.15%          4,167          94,257      0.00002%           0.0007%
+
+8   Transaction costs on investments
+
+    Transaction costs are costs incurred to acquire investments. They include fees and commissions paid to
+    agents, advisers, brokers and dealers, and local tax. Transaction costs, when incurred, are immediately
+    recognised in Statement of Comprehensive Income as an expense.
+
+9   Other fees
+
+    (a) Registrar fee
+
+          The fee payable to Computershare Hong Kong Investor Services Limited (the “Registrar”), is
+          calculated based on the number of unitholders on the register on the first business day of the
+          relevant month at the following fee scale, subject to a monthly maximum aggregate registrar
+          fee of HK$1,000,000.
+
+                                                                                                                    HK$ (per month)
+
+          For the first 2,000 Unitholders                                                                                          12,000
+          For every additional 1,000 Unitholders up to 100,000 Unitholders                                                          2,650
+          For every additional 1,000 Unitholders above 100,000 Unitholders                                                          2,250
+
+          The registrar fee is accrued daily and payable monthly in arrears.
+
+          The Registrar is also reimbursed for all of its out-of-pocket expenses incurred in connection with
+          performing its services.
+
+    (b) Conversion agent fee
+
+          The Conversion Agent, HK Conversion Agency Services Limited, received a monthly retainer fee
+          of HK$16,000 plus a transaction fee of HK$12,000 on total aggregate creation and redemption
+          orders per day per Participating Dealer.
+
+          The conversion agent fee is accrued daily and payable monthly in arrears.
+
+28   TRACKER FUND OF HONG KONG             ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS (Continued)
+     10 Major non-cash transactions
+
+         In accordance with the Trust Deed, units are issued through an in-kind creation of an Index Basket
+         with the remaining balances in cash. For each Creation Unit (of 1,000,000 units), the Fund receives an
+         Index Basket consisting of constituent shares as determined by the Manager on a daily basis. During
+         the year ended 31st December 2024, the Fund issued 14,347,000,000 units (2023: 10,638,000,000 units),
+         totaling HK$266,952,374,089 (2023: HK$203,678,506,000) in exchange for Index Baskets consisting
+         of investments valued at HK$263,057,041,001 (2023: HK$201,557,555,106) plus the relevant cash
+         component of HK$3,895,333,088 (2023: HK$2,120,950,894).
+
+         In accordance with the Trust Deed, units are redeemed in-kind with the remaining balances in
+         cash. During the year ended 31st December 2024, the Fund redeemed 15,000,000,000 units (2023:
+         9,686,000,000 units), totaling HK$280,780,266,000 (2023: HK$186,910,649,700) by delivering Index
+         Baskets consisting of investments valued at HK$276,896,766,376 (2023: HK$184,913,325,117) plus
+         the relevant cash component of HK$3,883,499,624 (2023: HK$1,997,324,583).
+
+     11 Soft dollar practices
+
+         The Manager may effect transactions, provided that any such transaction is consistent with standards
+         of “best execution”, by or through the agency of another person for the account of the Fund with
+         whom the Manager or any of its Connected Persons have an arrangement under which that party
+         will from time to time provide to or procure for the Manager or any of its Connected Persons goods,
+         services or other benefits (such as research and advisory services, computer hardware associated
+         with specialized software or research services and performance measures) the nature of which is such
+         that their provision can reasonably be expected to benefit the Fund as a whole and may contribute
+         to an improvement in the performance of the Fund. For the avoidance of doubt, such goods and
+         services may not include travel, accommodation, entertainment, general administrative goods or
+         services, general office equipment or premises, membership fees, employees’ salaries or direct money
+         payments.
+
+         Since the inception of the Fund, the Manager had not participated in any soft dollar arrangements in
+         respect of any transactions for the account of the Fund.
+
+     12 Investment limitations and prohibitions under the SFC Code
+
+         The SFC Code allows the Fund to invest in constituent securities issued by a single issuer for more than
+         10% of the Fund’s net asset value provided that the investment is limited to any constituent securities
+         that each accounts for more than 10% of the weighting of the Index and the Fund’s holding of any
+         such constituent securities may not exceed their respective weightings in the Index (except as a result
+         of changes in the composition of the Index and the excess is transitional and temporary in nature).
+
+         As at 31st December 2024 and 31st December 2023, there were no securities that individually
+         accounted for more than 10% of the net asset value of the Fund.
+
+         During the year ended 31st December 2024, the Hang Seng Index increased by 17.67% (2023:
+         decreased by 13.82%), while the net asset value per unit of the Fund increased by 17.46% (2023:
+         decreased by 13.60%).
+
+                                         TRACKER FUND OF HONG KONG               ANNUAL REPORT 2024           29
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+13 Financial risk management
+
+   (a) Strategy in using financial instruments
+
+       Investment objectives
+
+       The Fund’s investment objective is to provide investment results that closely correspond to
+       the performance of the Index. The Manager will seek to achieve the investment objective by
+       investing all, or substantially all, of the Fund’s assets in shares in the constituent companies of
+       the Index (“Index Shares”) in substantially the same weightings as they appear in the Index. The
+       Manager may also invest in certain other permitted investments in seeking to meet the investment
+       objective. The Manager will rebalance the Fund’s portfolio of investments from time to time to
+       reflect any changes to the composition of, or the weighting of shares in, the Index.
+
+       Investment policies
+
+       The responsibility of the Manager is to reflect changes in the Index, insofar as practicable and
+       subject to the Trust Deed, by replicating changes to the weightings and composition of the
+       constituent shares in the Index in the portfolio of shares which make up the portfolio.
+
+       Since the investment objective is to provide investment results that closely correspond with the
+       performance of the Index, the Manager is required to ensure, insofar as practicable and subject
+       to the Trust Deed, that the assets comprised in the portfolio comprise only, or substantially only,
+       interest in Index Shares and in the relative weightings such Index Shares appear in the Index. Other
+       than cash held for distribution and to meet the fees, expenses and other liabilities, it is unlikely
+       that cash or any other form of securities will form a substantial part of the assets.
+
+       The risks and the respective risk management policies employed by the Fund to manage these
+       risks are discussed below.
+
+   (b) Market price risk
+
+       Market price risk is the risk that the value of a financial instrument will fluctuate as a result of
+       changes in market prices, whether those changes are caused by factors specific to the individual
+       instrument or factors affecting all instruments in the market.
+
+       All securities investments present a risk of loss of capital. The Fund is designated to track the
+       performance of the Index, therefore the exposure to market risk in the Fund will be substantially
+       the same as the tracked index. The Manager manages the Fund’s exposures to market risk by
+       ensuring the key characteristics of the portfolio, are closely aligned with the characteristics of
+       the tracked index. The Manager monitors the investments on a daily basis and rebalances the
+       portfolio of investments from time to time to reflect any changes to the composition of, or the
+       weighting of shares in, the Index.
+
+30   TRACKER FUND OF HONG KONG             ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS (Continued)
+     13 Financial risk management (Continued)
+
+        (b) Market price risk (Continued)
+
+            As at year end, the overall market exposure of the Fund was as follows:
+
+                                                             2024                              2023
+                                                    Fair Value % of net assets        Fair Value % of net assets
+                                                          HK$                               HK$
+
+            Held for trading:
+            Listed investments
+              Equities
+                 – Hong Kong                   137,464,505,504          99.07    127,442,364,098             98.51
+
+                Collective Investment Scheme
+                  – Hong Kong                     922,727,494             0.66     1,334,075,737              1.03
+
+            Total                              138,387,232,998          99.73    128,776,439,835             99.54
+
+            Net market exposures
+
+            The following table shows the net market exposures of the Fund by industry as at year end:
+
+                                                                                    2024                     2023
+                                                                          % of net assets          % of net assets
+
+            By industry
+              – Conglomerates                                                        1.40                    1.55
+              – Consumer Discretionary                                              28.01                   11.18
+              – Consumer Staples                                                     2.08                    2.96
+              – Energy                                                               5.10                    4.62
+              – Financials                                                          32.85                   33.42
+              – Healthcare                                                           2.04                    3.29
+              – Industrials                                                          0.79                    0.97
+              – Information Technology                                              15.53                   27.68
+              – Materials                                                            0.89                    0.81
+              – Properties & Construction*                                           3.88                    5.80
+              – Telecommunications                                                   4.07                    3.93
+              – Utilities                                                            3.09                    3.33
+
+                                                                                    99.73                   99.54
+
+            *     Exposure in Real Estate Investment Trust was included under the industry of Properties &
+                  Construction.
+
+                                         TRACKER FUND OF HONG KONG              ANNUAL REPORT 2024           31
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+13 Financial risk management (Continued)
+
+   (b) Market price risk (Continued)
+
+       Net market exposures (Continued)
+
+       All the Fund’s equity securities and collective investment scheme are listed on the Hong Kong
+       Stock Exchange. As the Fund is a Hang Seng Index tracking fund, movements in the Index would
+       cause substantially the same percentage change in the Fund’s net asset value.
+
+                                                2024                               2023
+                                  Change in index             Impact Change in index              Impact
+                                               %                HK$               %                 HK$
+                                              +/-                +/-             +/-                 +/-
+
+       Hong Kong
+        – Hang Seng Index                  17.67%    24,453,024,071             13.82%    17,796,903,985
+
+       The Manager has used the annual change in the benchmark index to estimate the change for use
+       in the market sensitivity analysis above. Disclosures above are shown in absolute terms, changes
+       and impacts could be positive or negative.
+
+   (c) Interest rate risk
+
+       The majority of the Fund’s financial assets and liabilities are non-interest bearing. As a result,
+       the Fund is not subject to significant amounts of risk due to fluctuations in the prevailing levels
+       of market interest rates.
+
+   (d) Credit and counterparty risk
+
+       Credit and counterparty risk is the risk that an issuer or counterparty will be unable or unwilling
+       to pay amounts in full when due.
+
+       All transactions in securities are settled/paid for upon delivery using brokers approved by the
+       Manager. The risk of default is considered minimal as delivery of securities sold is only made once
+       the broker has received payment. Payment is made on a purchase once the securities have been
+       received by the broker. The trade will fail if either party fails to meet its obligation.
+
+       The Fund’s financial assets which are potentially subject to credit risk consist principally of
+       securities and bank balances. The Manager limits the Fund’s exposure to credit risk by transacting
+       with well-established broker-dealers and banks with high credit ratings.
+
+32   TRACKER FUND OF HONG KONG           ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS (Continued)
+     13 Financial risk management (Continued)
+
+        (d) Credit and counterparty risk (Continued)
+
+            The table below summarises the net exposure to the custodian and bank as at 31st December
+            2024 and 2023 together with their credit ratings issued by Moody’s.
+
+            As at 31st December 2024
+
+                                                                                   HK$           Credit rating
+
+            Investments (held with custodians)
+            State Street Bank and Trust Company                        138,387,232,998                     Aa1
+
+            Bank Balances
+            State Street Bank and Trust Company                             10,072,907                     Aa1
+            United Overseas Bank Limited                                   298,680,981                     Aa1
+            Industrial Bank of Korea                                        98,393,833                     Aa2
+            The Hongkong and Shanghai Banking
+              Corporation Limited                                                22,331                    Aa3
+
+            Total                                                          407,170,052
+
+            As at 31st December 2023
+
+                                                                                   HK$           Credit rating
+
+            Investments (held with custodians)
+            State Street Bank and Trust Company                        128,776,439,835                     Aa1
+
+            Bank Balances
+            State Street Bank and Trust Company                             48,510,659                     Aa1
+            United Overseas Bank Limited                                   304,563,484                     Aa1
+            Industrial Bank of Korea                                            25,234                     Aa2
+            The Hongkong and Shanghai Banking
+              Corporation Limited                                                5,000                     Aa3
+            Australia and New Zealand Banking Group Limited                101,424,200                     Aa3
+
+            Total                                                          454,528,577
+
+            The Fund measures credit risk and expected credit losses using probability of default, exposure
+            at default and loss given default. The Manager considers both historical analysis and forward
+            looking information in determining any expected credit loss. As at 31st December 2024 and 2023,
+            all dividend receivables, due from brokers, other receivables and bank balances are held with
+            counterparties with high credit rating and are due to be settled within 1 month. The Manager
+            considers the probability of default to be close to zero as the counterparties have a strong
+            capacity to meet their contractual obligations in the near term. As a result, no loss allowance has
+            been recognised based on 12-month expected credit losses as any such impairment would be
+            wholly insignificant to the Fund. Accordingly, the Manager considers the Fund has no significant
+            credit risk.
+
+                                             TRACKER FUND OF HONG KONG                ANNUAL REPORT 2024            33
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+13 Financial risk management (Continued)
+
+   (e) Currency risk
+
+         Currency risk is the risk that the value of financial instruments will fluctuate due to changes in
+         foreign exchange rates.
+
+         The Fund has no significant currency risk as substantially all assets and liabilities are denominated
+         in Hong Kong dollars, the Fund’s functional and presentation currency.
+
+   (f)   Liquidity risk
+
+         Liquidity risk is the risk that an entity will encounter difficulty in settling a liability, including a
+         redemption request.
+
+         The Fund invests the majority of its assets in investments that are traded in an active market and
+         can be readily disposed of. The Fund’s securities are considered readily realizable, as they are
+         listed on the Hong Kong Stock Exchange. Furthermore, as stated in Note 5, units are redeemed
+         in-kind and hence the Fund has minimal liquidity risk in respect of redeemable units.
+
+         It is the intent of the Manager to monitor the Fund’s liquidity position on a daily basis.
+
+         The following table gives the contractual undiscounted cash-flow projection of the Fund’s
+         financial liabilities. Balances due within 12 months equal their carrying balances, as the impact
+         of discounting is not significant.
+
+         Maturity analysis
+
+                                                   Less than 1 month           1-3 months                  Total
+                                                                HK$                  HK$                    HK$
+
+         As at 31.12.2024
+
+         Management fee payable                             7,496,137                    –            7,496,137
+         Trustee fee payable                                        –            7,496,137            7,496,137
+         Index license fee payable                                  –            5,441,291            5,441,291
+         Registrar fee payable                                326,055                    –              326,055
+         Professional fee payable                             119,000               59,500              178,500
+         Amounts payable on redemption
+           of units                                         6,878,678                    –            6,878,678
+         Other accounts payable and accruals                        –            9,245,422            9,245,422
+         Net assets attributable to unitholders
+           of redeemable units                      138,761,150,690                       –    138,761,150,690
+
+         Total financial liabilities                138,775,970,560             22,242,350     138,798,212,910
+
+34   TRACKER FUND OF HONG KONG              ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS (Continued)
+     13 Financial risk management (Continued)
+
+        (f)   Liquidity risk (Continued)
+
+              Maturity analysis (Continued)
+
+                                                       Less than 1 month      1-3 months                 Total
+                                                                    HK$             HK$                   HK$
+
+              As at 31.12.2023
+
+              Management fee payable                          6,592,862                 –           6,592,862
+              Trustee fee payable                                     –         6,592,862           6,592,862
+              Index license fee payable                               –         9,478,928           9,478,928
+              Registrar fee payable                             179,349                 –             179,349
+              Professional fee payable                           59,500            59,500             119,000
+              Amounts payable on redemption
+                of units                                      4,863,473                 –           4,863,473
+              Other accounts payable and accruals                     –         7,800,798           7,800,798
+              Net assets attributable to unitholders
+                of redeemable units                     129,368,536,957                  –   129,368,536,957
+
+              Total financial liabilities               129,380,232,141        23,932,088    129,404,164,229
+
+        (g) Capital risk management
+
+              The Fund’s objective is to provide investment results that closely correspond to the performance
+              of the Hang Seng Index. The Manager may:
+
+              •   Redeem and issue new units in accordance with the constitutive documents of the Fund,
+                  which include the ability to amend the Creation Unit and Redemption Unit size upon the
+                  approval of the Trustee and Supervisory Committee;
+
+              •   Exercise discretion when determining the amount of distributions of the Fund to unitholders
+                  of redeemable units; and
+
+              •   Suspend the creation and redemption of units under certain circumstances stipulated in the
+                  prospectus.
+
+              Units are issued through an in-kind creation of an Index Basket with the remaining balances in
+              cash and are not through a cash creation only. Units are redeemed in-kind with the remaining
+              balances in cash and are not redeemable for cash only.
+
+                                           TRACKER FUND OF HONG KONG                  ANNUAL REPORT 2024             35
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+13 Financial risk management (Continued)
+
+   (h) Fair value estimation
+
+       The fair value of financial assets and liabilities traded in active markets (such as publicly traded
+       derivatives and trading securities) are based on quoted market prices at the close of trading on
+       the year end date.
+
+       A financial instrument is regarded as quoted in an active market if quoted prices are readily and
+       regularly available from an exchange, dealer, broker, industry group, pricing service, or regulatory
+       agency, and those prices represent actual and regularly occurring market transactions on an
+       arm’s length basis.
+
+       The carrying value of receivables and payables are assumed to approximate their fair values.
+       The fair value of financial assets and financial liabilities for disclosure purposes is estimated by
+       discounting the future contractual cash flows at the current market interest rate that is available
+       to the Fund for similar financial instruments.
+
+       HKFRS 13 requires the Fund to classify fair value measurements using a fair value hierarchy that
+       reflects the significance of the inputs used in making the measurements. The fair value hierarchy
+       has the following levels:
+
+       •   Quoted prices (unadjusted) in active markets for identical assets or liabilities that the Fund
+           can access at the measurement date (level 1).
+
+       •   Inputs other than quoted prices included within level 1 that are observable for the asset or
+           liability, either directly (that is, as prices) or indirectly (that is, derived from prices) (level 2).
+
+       •   Inputs for the asset or liability that are not based on observable market data (that is,
+           unobservable inputs) (level 3).
+
+       The level in the fair value hierarchy within which the fair value measurement is categorized in its
+       entirety is determined on the basis of the lowest level input that is significant to the fair value
+       measurement in its entirety. For this purpose, the significance of an input is assessed against
+       the fair value measurement in its entirety. If a fair value measurement uses observable inputs
+       that require significant adjustment based on unobservable inputs, that measurement is a level 3
+       measurement. Assessing the significance of a particular input to the fair value measurement in
+       its entirety requires judgment, considering factors specific to the asset or liability.
+
+       The determination of what constitutes “observable” requires significant judgment by the Fund.
+       The Fund considers observable data to be that market data that is readily available, regularly
+       distributed or updated, reliable and verifiable, not proprietary, and provided by independent
+       sources that are actively involved in the relevant market.
+
+36   TRACKER FUND OF HONG KONG               ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS (Continued)
+     13 Financial risk management (Continued)
+
+        (h) Fair value estimation (Continued)
+
+            The following table analyses within the fair value hierarchy the Fund’s investments (by class)
+            measured at fair value as at 31st December 2024 and 2023.
+
+            All fair value measurements disclosed are recurring fair value measurements.
+
+                                                      Level1         Level2            Level3              Total
+                                                        HK$            HK$               HK$                HK$
+
+            As at 31.12.2024
+
+            Assets
+            Financial assets at fair value
+              through profit or loss:
+              – Equity securities            137,464,505,504             –                  –   137,464,505,504
+              – Collective Investment
+                  Scheme                        922,727,494              –                  –       922,727,494
+
+            Total                            138,387,232,998             –                  –   138,387,232,998
+
+                                                      Level1         Level2            Level3              Total
+                                                        HK$            HK$               HK$                HK$
+
+            As at 31.12.2023
+
+            Assets
+            Financial assets at fair value
+              through profit or loss:
+              – Equity securities            127,442,364,098             –                  –   127,442,364,098
+              – Collective Investment
+                  Scheme                       1,334,075,737             –                  –      1,334,075,737
+
+            Total                            128,776,439,835             –                  –   128,776,439,835
+
+            Investments whose values are based on quoted market prices in active markets, and therefore
+            classified within level 1, include active listed equities. The Fund does not adjust the quoted price
+            for these instruments.
+
+            Financial instruments that trade in markets that are not considered to be active but are valued
+            based on quoted market prices, dealer quotations or alternative pricing sources supported by
+            observable inputs are classified within level 2. As at 31st December 2024 and 2023, the Fund did
+            not hold any investments classified in level 2.
+
+                                         TRACKER FUND OF HONG KONG              ANNUAL REPORT 2024          37
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+13 Financial risk management (Continued)
+
+    (h) Fair value estimation (Continued)
+
+        Investments classified within level 3 have significant unobservable inputs, as they trade
+        infrequently. As at 31st December 2024 and 2023, the Fund did not hold any investments
+        classified in level 3.
+
+        During the years ended 31st December 2024 and 2023, there were no transfers of financial
+        instruments between levels.
+
+        The assets and liabilities (excluding net assets attributable to unitholders of redeemable units)
+        included in the Statement of Net Assets except investments are carried at amortised cost; their
+        carrying values are a reasonable approximation of fair value.
+
+14 Involvement with unconsolidated structured entities
+
+    The Fund has concluded that the collective investment schemes in which it invests, but that it does
+    not consolidate, meet the definition of structured entities because:
+
+    •   the voting rights in the collective investment schemes are not dominant rights in deciding who
+        controls them because they relate to administrative tasks only;
+
+    •   each collective investment scheme’s activities are restricted by its prospectus; and
+
+    •   the collective investment schemes have narrow and well-defined objectives to provide investment
+        opportunities to investors.
+
+    The table below describes the types of structured entities that the Fund does not consolidate but in
+    which it holds an interest.
+
+   Type of structured entities      Nature and purpose                      Interest held by the Fund
+
+    Collective investment schemes   To manage assets on behalf of the       Investments in units issued
+                                      investors and earn fees.                by the collective
+                                                                              investment schemes
+                                    These vehicles are financed through
+                                      the issue of units to investors.
+
+38   TRACKER FUND OF HONG KONG           ANNUAL REPORT 2024
+
+     NOTES TO THE FINANCIAL STATEMENTS (Continued)
+     14 Involvement with unconsolidated structured entities (Continued)
+
+         The table below sets out interests held by the Fund in unconsolidated structured entities. The
+         maximum exposure to loss is the carrying amount of the financial assets held.
+
+         As at 31st December 2024
+
+                                         Number of                        Carrying amount             Carrying
+                                           collective     Total market         included in          amount as
+                                         investment      capitalization       investments         a % of total
+                                             scheme              of the              at fair         net assets
+                                            invested        structured     value through       attributable to
+         Structured entities             by the fund             entity      profit or loss       unitholders
+                                                                   HK$                HK$
+
+         Listed real estate
+           investment trust                         1   84,979,019,990        922,727,494               0.66%
+
+         As at 31st December 2023
+
+                                         Number of                        Carrying amount             Carrying
+                                           collective     Total market         included in          amount as
+                                         investment      capitalization       investments         a % of total
+                                             scheme              of the              at fair         net assets
+                                            invested        structured     value through       attributable to
+         Structured entities             by the fund             entity      profit or loss       unitholders
+                                                                   HK$                HK$
+
+         Listed real estate
+           investment trust                         1 113,039,144,030       1,334,075,737               1.03%
+
+         During the year, except for the amounts invested in the unconsolidated structured entity, the Fund
+         did not provide financial support to the unconsolidated structured entity and had no intention of
+         providing financial or other support.
+
+                                           TRACKER FUND OF HONG KONG            ANNUAL REPORT 2024           39
+
+NOTES TO THE FINANCIAL STATEMENTS (Continued)
+15 Distributions
+                                                                             2024                  2023
+                                                                             HK$                   HK$
+
+    Interim distribution
+      – HK$0.10 on 6,547,992,500 units paid on 31st May 2023                    –            654,799,250
+      – HK$0.15 on 7,463,992,500 units paid on 31st May 2024        1,119,598,875                      –
+    Final distribution
+      – HK$0.55 on 6,876,992,500 units paid on 30th November
+          2023                                                                  –          3,782,345,875
+      – HK$0.62 on 7,166,992,500 units paid on 29th November
+          2024                                                      4,443,535,350                       –
+
+    Total distributions                                             5,563,134,225          4,437,145,125
+
+16 Segment information
+
+    The Manager is responsible for the Fund’s entire portfolio and considers the business to have a single
+    operating segment. The objective of the Fund is to track the performance of the Index and invests
+    in substantially all the index constituents with security weight and industry weight that are closely
+    aligned with the characteristics of the tracked index.
+
+    The Fund trades in the constituent shares of the Hang Seng Index with the objective to provide
+    investment results that closely correspond to the performance of the Index.
+
+    The internal reporting provided to the Manager for the Fund’s assets, liabilities and performance is
+    prepared on a consistent basis with the measurement and recognition principles of HKFRS.
+
+    There were no changes in the reportable segment during the years ended 31st December 2024 and
+    2023.
+
+    The Fund is domiciled in Hong Kong. All of the Fund’s income is generated in Hong Kong. Majority
+    of such income is from investments in entities listed in Hong Kong.
+
+    The Fund has no assets classified as non-current assets. The Fund has a portfolio that closely
+    correspond to the security weight and industry weight of the relevant tracked index. As at 31st
+    December 2024 and 31st December 2023, there were no securities that individually accounted for
+    more than 10% of the net asset value of the Fund.
+
+    The Fund also has a diversified unitholder population. However, as at 31st December 2024 and 2023,
+    there was one nominee company that held more than 10% of the Fund’s net assets. The nominee
+    company’s holdings were 95.72% as at 31st December 2024 and 95.87% as at 31st December 2023.
+
+17 Comparative information
+
+    Certain comparative figures have been reclassified to conform to the current year’s presentation.
+
+18 Approval of financial statements
+
+    The financial statements were approved by the Manager on 17th April 2025.
+
+40   TRACKER FUND OF HONG KONG      ANNUAL REPORT 2024
+
+     INVESTMENT PORTFOLIO (UNAUDITED)
+     AS AT 31ST DECEMBER 2024
+
+                                                                                   % of
+                                                 Holdings        Fair value   net assets
+                                                                       HK$
+
+     Hong Kong
+
+     Listed investments (99.73%)
+
+     Equities (99.07%)
+
+     Conglomerates (1.40%)
+     CITIC Ltd.                                79,281,097      730,178,903         0.53
+     CK Hutchison Holdings Ltd.                29,227,366    1,212,935,689         0.87
+
+                                                             1,943,114,592         1.40
+
+     Consumer Discretionary (28.01%)
+     Alibaba Group Holding Ltd.               129,059,839   10,634,530,734         7.66
+     ANTA Sports Products Ltd.                 15,421,313    1,200,549,217         0.87
+     Baidu Inc.                                 7,709,617      637,585,326         0.46
+     BYD Company Ltd.                          11,969,627    3,191,102,558         2.30
+     Chow Tai Fook Jewellery Group Ltd.        21,776,076      146,552,991         0.11
+     Galaxy Entertainment Group Ltd.           23,839,464      786,702,312         0.57
+     Geely Automobile Holdings Ltd.            65,863,395      976,095,514         0.70
+     Haidilao International Holding Ltd.       21,267,244      338,149,180         0.24
+     Haier Smart Home Co. Ltd.                 26,487,985      728,419,587         0.52
+     JD.com Inc.                               19,064,610    2,592,786,960         1.87
+     Kuaishou Technology                       33,079,571    1,367,840,261         0.99
+     Li Auto Inc.                              15,036,591    1,412,687,724         1.02
+     Li Ning Co. Ltd.                          25,357,035      417,376,796         0.30
+     Meituan                                   62,990,176    9,555,609,699         6.89
+     MTR Corporation Ltd.                      20,357,799      551,696,353         0.40
+     New Oriental Education & Technology
+        Group Inc.                              7,399,708     362,215,707          0.26
+     Sands China Ltd.                          26,468,721     553,196,269          0.40
+     Shenzhou International Group Holdings
+        Ltd.                                    9,012,987      558,805,194         0.40
+     Techtronic Industries Co. Ltd.            16,980,614    1,740,512,935         1.25
+     Trip.com Group Ltd.                        1,862,930    1,005,982,200         0.72
+     Zhongsheng Group Holdings Ltd.             7,740,802      108,061,596         0.08
+
+                                                            38,866,459,113        28.01
+
+                                     TRACKER FUND OF HONG KONG        ANNUAL REPORT 2024     41
+
+INVESTMENT PORTFOLIO (UNAUDITED) (Continued)
+AS AT 31ST DECEMBER 2024
+
+                                                                                     % of
+                                                  Holdings         Fair value   net assets
+                                                                         HK$
+
+Consumer Staples (2.08%)
+Budweiser Brewing Co. APAC Ltd.                 21,655,850      162,202,317          0.12
+China Mengniu Dairy Co. Ltd.                    34,320,596      602,669,666          0.43
+China Resources Beer Holdings Co. Ltd.          17,683,137      446,499,209          0.32
+Hengan International Group Co. Ltd.              7,601,536      170,654,483          0.12
+Nongfu Spring Co. Ltd                           21,953,958      745,336,874          0.54
+Tingyi Cayman Islands Holding Corporation       21,499,017      217,570,052          0.16
+WH Group Ltd.                                   90,913,824      546,392,082          0.39
+
+                                                               2,891,324,683         2.08
+
+Energy (5.10%)
+China Petroleum & Chemical Corporation         265,312,719     1,180,641,600         0.85
+China Shenhua Energy Co. Ltd.                   36,819,291     1,237,128,178         0.89
+CNOOC Ltd.                                     169,942,284     3,249,296,470         2.34
+PetroChina Co. Ltd.                            230,007,455     1,405,345,550         1.02
+
+                                                               7,072,411,798         5.10
+
+Financials (32.85%)
+AIA Group Ltd.                                  119,482,186    6,726,847,072         4.85
+Bank of China Ltd.                              911,601,744    3,619,058,924         2.61
+BOC Hong Kong (Holdings) Ltd.                    40,340,233    1,006,488,813         0.72
+China Construction Bank Corporation           1,179,401,398    7,642,521,059         5.51
+China Life Insurance Co. Ltd.                    81,119,103    1,190,828,432         0.86
+China Merchants Bank Co. Ltd.                    42,540,108    1,701,604,320         1.23
+Hang Seng Bank Ltd.                               8,207,640      784,240,002         0.56
+Hong Kong Exchanges and Clearing Ltd.            13,130,068    3,870,744,046         2.79
+HSBC Holdings Plc                               148,286,851   11,240,143,306         8.10
+Industrial and Commercial Bank of China
+  Ltd.                                         851,561,002     4,436,632,820         3.20
+Ping An Insurance (Group) Co. of China Ltd.     73,070,130     3,364,879,486         2.42
+
+                                                              45,583,988,280        32.85
+
+42   TRACKER FUND OF HONG KONG            ANNUAL REPORT 2024
+
+     INVESTMENT PORTFOLIO (UNAUDITED) (Continued)
+     AS AT 31ST DECEMBER 2024
+
+                                                                                          % of
+                                                        Holdings        Fair value   net assets
+                                                                              HK$
+
+     Healthcare (2.04%)
+     Alibaba Health Information Tech Ltd.             70,169,636     232,963,192          0.17
+     CSPC Pharmaceutical Group Ltd.                   89,629,470     428,428,867          0.31
+     Hansoh Pharmaceutical Group Co. Ltd.             12,941,015     223,620,739          0.16
+     JD Health International Inc.                     12,173,257     342,068,522          0.25
+     Sino Biopharmaceutical Ltd.                     112,668,333     360,538,666          0.26
+     Sinopharm Group Co. Ltd.                         14,627,711     311,570,244          0.22
+     WuXi AppTec Co. Ltd.                              3,797,746     214,572,649          0.15
+     WuXi Biologics (Cayman) Inc.                     40,758,079     715,711,867          0.52
+
+                                                                    2,829,474,746         2.04
+
+     Industrials (0.79%)
+     Orient Overseas International Ltd.                1,439,933     165,736,288          0.12
+     Sunny Optical Tech Co. Ltd.                       8,354,389     575,199,683          0.42
+     Xinyi Glass Holdings Ltd.                        23,029,021     181,698,976          0.13
+     Xinyi Solar Holdings Ltd.                        53,434,911     167,785,621          0.12
+
+                                                                    1,090,420,568         0.79
+
+     Information Technology (15.53%)
+     BYD Electronic International Co. Ltd.             8,597,330      361,517,726         0.26
+     Lenovo Group Ltd.                                87,897,738      886,009,199         0.64
+     NetEase Inc.                                      7,533,211    1,042,596,402         0.75
+     Semiconductor Manufacturing International
+       Corporation                                    45,658,005    1,451,924,559         1.05
+     Tencent Holdings Ltd.                            26,951,183   11,238,643,311         8.10
+     Xiaomi Corporation                              190,397,524    6,568,714,578         4.73
+
+                                                                   21,549,405,775        15.53
+
+     Materials (0.89%)
+     China Hongqiao Group Ltd.                        30,989,140     364,432,286          0.26
+     Zijin Mining Group Co. Ltd.                      62,022,816     877,002,618          0.63
+
+                                                                    1,241,434,904         0.89
+
+                                       TRACKER FUND OF HONG KONG    ANNUAL REPORT 2024       43
+
+INVESTMENT PORTFOLIO (UNAUDITED) (Continued)
+AS AT 31ST DECEMBER 2024
+
+                                                                                     % of
+                                                 Holdings          Fair value   net assets
+                                                                         HK$
+
+Properties & Construction (3.22%)
+China Overseas Land & Investment Ltd.           41,759,993       517,823,913         0.37
+China Resources Land Ltd.                       34,981,725       788,837,899         0.57
+China Resources Mixc Lifestyle Services Ltd.     7,464,868       215,734,685         0.16
+CK Asset Holdings Ltd.                          20,983,880       669,385,772         0.48
+Hang Lung Properties Ltd.                       20,860,125       129,958,579         0.10
+Henderson Land Development Co. Ltd.             15,833,226       373,664,134         0.27
+Longfor Group Holdings Ltd.                     22,508,223       225,082,230         0.16
+Sun Hung Kai Properties Ltd.                    15,795,063     1,179,101,453         0.85
+Wharf Real Estate Investment Co. Ltd            18,204,009       361,531,619         0.26
+
+                                                               4,461,120,284         3.22
+
+Telecommunications (4.07%)
+China Mobile Ltd.                               67,263,833     5,152,409,608         3.71
+China Unicom (Hong Kong) Ltd.                   66,713,300       493,011,287         0.36
+
+                                                               5,645,420,895         4.07
+
+Utilities (3.09%)
+China Resources Power Holdings Co. Ltd.         20,976,302       396,032,582         0.28
+CK Infrastructure Holdings Ltd.                  6,866,702       396,552,040         0.28
+CLP Holdings Ltd.                               22,033,824     1,438,808,707         1.04
+ENN Energy Holdings Ltd.                         8,632,495       482,124,846         0.35
+Power Assets Holdings Ltd.                      15,100,964       818,472,249         0.59
+The Hong Kong and China Gas Co. Ltd.           122,051,440       757,939,442         0.55
+
+                                                               4,289,929,866         3.09
+
+Total Listed equities                                        137,464,505,504        99.07
+
+Real Estate Investment Trust (0.66%)
+Link Real Estate Investment Trust               28,089,117      922,727,494          0.66
+
+Total investments, at cost                                   133,637,775,939
+
+44   TRACKER FUND OF HONG KONG             ANNUAL REPORT 2024
+
+     STATEMENT OF MOVEMENTS IN INVESTMENT PORTFOLIO (UNAUDITED)
+     FOR THE YEAR ENDED 31ST DECEMBER 2024
+
+                                                                      (UNAUDITED)
+                                                                        Holdings
+                                                   31.12.2023     Additions      Disposals     31.12.2024
+
+     Hong Kong
+     Listed investments
+     Equities
+
+     Conglomerates
+     CITIC Ltd.                                    86,364,264   171,326,066   (178,409,233)    79,281,097
+     CK Hutchison Holdings Ltd.                    31,838,049    63,158,107    (65,768,790)    29,227,366
+
+     Consumer Discretionary
+     Alibaba Group Holding Ltd.                   141,237,257   270,351,179   (282,528,597)   129,059,839
+     ANTA Sports Products Ltd.                     16,819,170    33,362,535    (34,760,392)    15,421,313
+     Baidu Inc.                                     8,398,170    16,660,600    (17,349,153)     7,709,617
+     BYD Company Ltd.                              12,387,327    24,859,649    (25,277,349)    11,969,627
+     Chow Tai Fook Jewellery Group Ltd.            23,750,513    47,061,365    (49,035,802)    21,776,076
+     Galaxy Entertainment Group Ltd.               25,968,541    51,514,237    (53,643,314)    23,839,464
+     Geely Automobile Holdings Ltd.                71,703,491   142,246,610   (148,086,706)    65,863,395
+     Haidilao International Holding Ltd.           19,858,007    45,221,743    (43,812,506)    21,267,244
+     Haier Smart Home Co. Ltd.                     28,854,117    57,240,695    (59,606,827)    26,487,985
+     JD.com Inc.                                   20,767,594    39,695,263    (41,398,247)    19,064,610
+     Kuaishou Technology                                    –    37,558,373     (4,478,802)    33,079,571
+     Li Auto Inc.                                  16,360,075    32,488,370    (33,811,854)    15,036,591
+     Li Ning Co. Ltd.                              28,173,348    80,944,991    (83,761,304)    25,357,035
+     Meituan                                       70,428,617   138,485,210   (145,923,651)    62,990,176
+     MTR Corporation Ltd.                          22,139,027    43,937,911    (45,719,139)    20,357,799
+     New Oriental Education & Technology
+        Group Inc.                                          –     8,401,746     (1,002,038)     7,399,708
+     Sands China Ltd.                              33,639,018    62,775,013    (69,945,310)    26,468,721
+     Shenzhou International Group Holdings Ltd.     9,818,059    19,477,357    (20,282,429)     9,012,987
+     Techtronic Industries Co. Ltd.                18,520,703    36,708,085    (38,248,174)    16,980,614
+     Trip.com Group Ltd.                            1,623,458     4,310,851     (4,071,379)     1,862,930
+     Zhongsheng Group Holdings Ltd.                 9,938,262    19,484,181    (21,681,641)     7,740,802
+
+     Consumer Staples
+     Budweiser Brewing Co. APAC Ltd.               23,590,355    46,799,364    (48,733,869)    21,655,850
+     China Mengniu Dairy Co. Ltd.                  37,430,542    74,177,056    (77,287,002)    34,320,596
+     China Resources Beer Holdings Co. Ltd.        19,263,416    38,213,069    (39,793,348)    17,683,137
+     Hengan International Group Co. Ltd.            8,280,709    16,424,537    (17,103,710)     7,601,536
+     Nongfu Spring Co. Ltd                         23,915,231    47,441,727    (49,403,000)    21,953,958
+     Tingyi Cayman Islands Holding Corporation     23,418,939    46,455,934    (48,375,856)    21,499,017
+     WH Group Ltd.                                 99,035,374   196,463,855   (204,585,405)    90,913,824
+
+                                          TRACKER FUND OF HONG KONG              ANNUAL REPORT 2024            45
+
+STATEMENT OF MOVEMENTS IN INVESTMENT PORTFOLIO (UNAUDITED)
+(Continued)
+FOR THE YEAR ENDED 31ST DECEMBER 2024
+
+                                                                     (UNAUDITED)
+                                                                       Holdings
+                                               31.12.2023       Additions         Disposals      31.12.2024
+
+Energy
+China Petroleum & Chemical Corporation        293,891,489     575,460,260     (604,039,030)     265,312,719
+China Shenhua Energy Co. Ltd.                  40,108,211      79,564,758      (82,853,678)      36,819,291
+CNOOC Ltd.                                    185,276,651     367,528,015     (382,862,382)     169,942,284
+PetroChina Co. Ltd.                           250,554,643     497,042,556     (517,589,744)     230,007,455
+
+Financials
+AIA Group Ltd.                                 136,774,840     263,891,884     (281,184,538)     119,482,186
+Bank of China Ltd.                             993,034,072   1,969,967,723   (2,051,400,051)     911,601,744
+BOC Hong Kong (Holdings) Ltd.                   43,944,072      87,175,339      (90,779,178)      40,340,233
+China Construction Bank Corporation          1,284,755,204   2,548,685,083   (2,654,038,889)   1,179,401,398
+China Life Insurance Co. Ltd.                   88,365,925     175,298,313     (182,545,135)      81,119,103
+China Merchants Bank Co. Ltd.                   46,340,708      91,928,566      (95,729,166)      42,540,108
+Hang Seng Bank Ltd.                              9,081,400      17,875,123      (18,748,883)       8,207,640
+Hong Kong Exchanges and Clearing Ltd.           14,303,140      28,371,759      (29,544,831)      13,130,068
+HSBC Holdings Plc                              176,043,794     319,168,432     (346,925,375)     148,286,851
+Industrial and Commercial Bank of China Ltd.   876,094,760   1,874,890,663   (1,899,424,421)     851,561,002
+Ping An Insurance (Group) Co. of China Ltd.     79,597,729     157,904,735     (164,432,334)      73,070,130
+
+Healthcare
+Alibaba Health Information Tech Ltd.           64,286,153     161,314,150     (155,430,667)      70,169,636
+CSPC Pharmaceutical Group Ltd.                106,016,836     203,465,735     (219,853,101)      89,629,470
+Hansoh Pharmaceutical Group Co. Ltd.           14,093,703      27,963,517      (29,116,205)      12,941,015
+JD Health International Inc.                   13,218,559      26,294,909      (27,340,211)      12,173,257
+Sino Biopharmaceutical Ltd.                   133,961,709     255,694,060     (276,987,436)     112,668,333
+Sinopharm Group Co. Ltd.                       15,934,628      31,611,883      (32,918,800)      14,627,711
+WuXi AppTec Co. Ltd.                            4,302,100       8,217,850       (8,722,204)       3,797,746
+WuXi Biologics (Cayman) Inc.                   45,431,075      88,794,284      (93,467,280)      40,758,079
+
+46   TRACKER FUND OF HONG KONG             ANNUAL REPORT 2024
+
+     STATEMENT OF MOVEMENTS IN INVESTMENT PORTFOLIO (UNAUDITED)
+     (Continued)
+     FOR THE YEAR ENDED 31ST DECEMBER 2024
+
+                                                                     (UNAUDITED)
+                                                                       Holdings
+                                                  31.12.2023     Additions      Disposals     31.12.2024
+
+     Industrials
+     Orient Overseas International Ltd.            1,568,664     3,112,750     (3,241,481)     1,439,933
+     Sunny Optical Tech Co. Ltd.                   8,466,352    17,914,588    (18,026,551)     8,354,389
+     Xinyi Glass Holdings Ltd.                    24,725,881    51,125,591    (52,822,451)    23,029,021
+     Xinyi Solar Holdings Ltd.                    58,151,774   115,448,793   (120,165,656)    53,434,911
+
+     Information Technology
+     BYD Electronic International Co. Ltd.                 –    20,465,215    (11,867,885)     8,597,330
+     Lenovo Group Ltd.                            93,617,533   190,745,992   (196,465,787)    87,897,738
+     NetEase Inc.                                  8,206,172    16,278,575    (16,951,536)     7,533,211
+     Semiconductor Manufacturing International
+       Corporation                                49,642,742    98,643,516   (102,628,253)    45,658,005
+     Tencent Holdings Ltd.                        32,856,883    63,191,769    (69,097,469)    26,951,183
+     Xiaomi Corporation                          208,039,484   411,907,179   (429,549,139)   190,397,524
+
+     Materials
+     China Hongqiao Group Ltd.                    33,757,707    66,965,762    (69,734,329)    30,989,140
+     Zijin Mining Group Co. Ltd.                  64,721,501   133,394,576   (136,093,261)    62,022,816
+
+                                               TRACKER FUND OF HONG KONG        ANNUAL REPORT 2024         47
+
+STATEMENT OF MOVEMENTS IN INVESTMENT PORTFOLIO (UNAUDITED)
+(Continued)
+FOR THE YEAR ENDED 31ST DECEMBER 2024
+
+                                                                     (UNAUDITED)
+                                                                       Holdings
+                                                  31.12.2023     Additions      Disposals     31.12.2024
+
+Properties & Construction
+China Overseas Land & Investment Ltd.             45,491,095    90,242,716    (93,973,818)    41,759,993
+China Resources Land Ltd.                         38,107,102    75,593,281    (78,718,658)    34,981,725
+China Resources Mixc Lifestyle Services Ltd.       8,131,740    16,132,293    (16,799,165)     7,464,868
+CK Asset Holdings Ltd.                            23,192,271    45,537,527    (47,745,918)    20,983,880
+Country Garden Services Holdings Co. Ltd.         25,804,757    18,282,218    (44,086,975)             –
+Hang Lung Properties Ltd.                         21,372,897    44,688,600    (45,201,372)    20,860,125
+Henderson Land Development Co. Ltd.               17,248,541    34,212,100    (35,627,415)    15,833,226
+Longfor Group Holdings Ltd.                       27,397,432    52,690,328    (57,579,537)    22,508,223
+New World Development Co. Ltd.                    16,437,456    30,606,033    (47,043,489)             –
+Sun Hung Kai Properties Ltd.                      17,206,214    32,864,226    (34,275,377)    15,795,063
+Wharf Real Estate Investment Co. Ltd              19,831,048    39,339,068    (40,966,107)    18,204,009
+
+Telecommunications
+China Mobile Ltd.                                 72,979,295   145,143,803   (150,859,265)    67,263,833
+China Unicom (Hong Kong) Ltd.                     72,673,785   144,164,213   (150,124,698)    66,713,300
+
+Utilities
+China Resources Power Holdings Co. Ltd.           22,850,253    45,326,501    (47,200,452)    20,976,302
+CK Infrastructure Holdings Ltd.                    7,480,532    14,840,107    (15,453,937)     6,866,702
+CLP Holdings Ltd.                                 24,001,924    47,614,169    (49,582,269)    22,033,824
+ENN Energy Holdings Ltd.                           9,403,453    18,652,986    (19,423,944)     8,632,495
+Power Assets Holdings Ltd.                        16,450,058    32,632,250    (33,981,344)    15,100,964
+The Hong Kong and China Gas Co. Ltd.             132,955,010   263,751,706   (274,655,276)   122,051,440
+
+Real Estate Investment Trust
+Link Real Estate Investment Trust                 30,423,620    61,448,311    (63,782,814)    28,089,117
+
+48   TRACKER FUND OF HONG KONG        ANNUAL REPORT 2024
+
+     PERFORMANCE RECORD (UNAUDITED)
+     Net asset values
+
+                                                            Net asset value    Net asset value
+                                                                   per unit       of the Fund
+                                                                       HK$                HK$
+
+     At end of financial year dated
+     31st December 2022                                              19.91    130,770,766,462
+     31st December 2023                                              17.20    129,368,536,957
+     31st December 2024                                              20.21    138,761,150,690
+
+     Highest and lowest net asset value per unit for the past 10 years
+
+                                                          Highest net asset   Lowest net asset
+                                                             value per unit     value per unit
+                                                                       HK$                HK$
+
+     Financial period ended
+     31st December 2015                                              28.83              21.24
+     31st December 2016                                              24.80              18.50
+     31st December 2017                                              30.21              22.30
+     31st December 2018                                              33.38              25.13
+     31st December 2019                                              30.48              25.25
+     31st December 2020                                              29.26              21.97
+     31st December 2021                                              31.27              22.88
+     31st December 2022                                              25.11              14.77
+     31st December 2023                                              22.83              16.33
+     31st December 2024                                              23.84              15.11
+
+     Fund Performance
+
+     During the year ended 31st December 2024, the Hang Seng Index increased by 17.67% (2023:
+     decreased by 13.82%), while the net asset value per unit of the Fund increased by 17.46%
+     (2023: decreased by 13.60%).
+
+                                  TRACKER FUND OF HONG KONG         ANNUAL REPORT 2024   49
+
+PORTFOLIO CARBON FOOTPRINT (UNAUDITED)
+FOR THE YEAR ENDED 31ST DECEMBER 2024
+
+Please visit https://www.hangsenginvestment.com/for more details.
+
+50   TRACKER FUND OF HONG KONG        ANNUAL REPORT 2024
+
+     ADMINISTRATION AND MANAGEMENT
+
+     Directors of the Manager                       Manager
+     Ms. Ka Wai Kathy Cheung                        Hang Seng Investment Management Limited
+     Ms. Wai Man Vivien Chiu                        83 Des Voeux Road Central
+     Ms. Pui Shan Lee                               Hong Kong
+     Ms. Wah Lun Rannie Lee
+     Ms. Say Pin Saw                                Promoter
+     Mr. Wing Fai Wilfred Sit (resigned on
+                                                    Exchange Fund Investment Limited
+      11th December 2024)
+                                                    87th Floor
+     Mr. Stuart Kingsley White (resigned on
+                                                    Two International Finance Centre
+      27th May 2024)
+                                                    8 Finance Street
+     Mr. Dominic Adam Skevington (assigned
+                                                    Central
+      on 27th May 2024)
+                                                    Hong Kong
+
+     Members of the Supervisory Committee
+                                                    Conversion agent
+     Mr. George Hongchoy
+                                                    HK Conversion Agency Services Limited
+     Mr. Blair Pickerell
+                                                    8/F One & Two Exchange Square
+     Mr. Stephen Law
+                                                    8 Connaught Place
+     Prof. Chan Kalok
+                                                    Central
+     Dr. Kam Pok-man
+                                                    Hong Kong
+     Mr. Dean Chisholm (ceased on 26th August
+       2024)
+                                                    Auditor
+     Mr. Wilfred Yiu (ceased on 1st January 2025)
+     Mr. David Russell (appointed on                KPMG
+       2nd December 2024)                           8th Floor
+     Mr. Paul Chow (appointed on                    Prince’s Building
+       1st January 2025)                            10 Chater Road
+                                                    Central
+     Trustee and custodian                          Hong Kong
+
+     State Street Bank and Trust Company
+     68th Floor
+     Two International Finance Centre
+     8 Finance Street
+     Central
+     Hong Kong
+
+     Registrar
+     Computershare Hong Kong
+     Investor Services Limited
+     17M Floor
+     Hopewell Centre
+     183 Queen’s Road East
+     Wan Chai
+     Hong Kong

@@ -1,0 +1,15 @@
+You are given a folder of files for one question, taken from a financial report-style document:
+  chart.png    an image of a chart (values are usually NOT printed on the chart: read them from the axes and gridlines)
+  excerpt.pdf  a short report excerpt with definitions, notes, restatements or other facts
+  table.csv    a supporting table
+Answer the question using only these files plus ordinary financial definitions. Do not browse. Some files contain
+facts that are not needed; some questions need facts from more than one file. If a later page of the excerpt
+contains an update or correction, it takes precedence over earlier text.
+
+Return JSON only: {"answer": ..., "unit": "...", "reasoning": "..."}.
+- For a numeric question, "answer" is a plain number (no thousands separators, no unit text inside the number). Put the unit in "unit".
+- For a counting question, "answer" is an integer.
+- For a question that asks for a year, strike, issuer, segment or similar label, "answer" is that label (a string, or the number for a strike).
+- "reasoning" is one or two sentences saying what you read from which file and how you computed the result.
+
+Scoring (evaluator side): numeric answers are correct if within the item's tolerance of the gold value (tolerances allow for normal chart-reading error); label answers must match exactly (case-insensitive). Reasoning is not scored automatically.

@@ -1,0 +1,7 @@
+You will be given a context taken from a real financial report (a table with accompanying text, or the full text of an annual report) and one question about it.
+
+Answer using only the information in the context. Do not use outside knowledge or browse.
+
+Many questions require you to go through every row of a long table. Do not skip rows or estimate. The question states the unit, scale and sign convention the answer must use; convert from the units used in the context where needed. Do not round intermediate steps.
+
+Return JSON only: {"answer": <number>, "unit": "<unit>", "reasoning": "<one or two sentences on what you used and how you computed it>"}

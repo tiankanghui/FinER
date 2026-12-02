@@ -1,0 +1,1806 @@
+{
+ "version": "real-1.0",
+ "date": "2026-11-16",
+ "read_error_sd_fraction_of_axis": 0.007,
+ "provenance": "Charts and questions authored for this benchmark from real published figures (see sources_verified.json). Each gold answer is computed from the stored data by answer_expr.",
+ "items": [
+  {
+   "id": "Q001",
+   "authoring_id": "C04",
+   "files": [
+    "items/Q001/chart.png",
+    "items/Q001/excerpt.pdf",
+    "items/Q001/table.csv"
+   ],
+   "title": "HKEX: futures and options contracts traded per year (millions)",
+   "question": "In which year was the increase in contracts traded, compared with the previous year, the largest? Answer with the year.",
+   "data": {
+    "years": [
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "vol_m": [
+     282.2252,
+     288.139516,
+     320.589091,
+     331.466384,
+     383.667447
+    ]
+   },
+   "answer_expr": "d['years'][max(range(1, 5), key=lambda i: d['vol_m'][i] - d['vol_m'][i - 1])]",
+   "answer": "2024",
+   "reads": [
+    [
+     "vol_m",
+     400
+    ]
+   ],
+   "doc_heading": "HKEX Annual Market Statistics - Derivatives Market (excerpt)",
+   "doc_paragraphs": [
+    "The chart shows the total volume of futures and options contracts traded on HKEX in each calendar year."
+   ],
+   "doc_notes": [
+    "Source: HKEX Annual Market Statistics 2020, 2022, 2023 and 2024. Retrieved from hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Volume 2024 (contracts)",
+     383667447
+    ],
+    [
+     "Volume 2023 (contracts)",
+     331466384
+    ]
+   ],
+   "rationale": "Increases (millions): 2021 +5.9, 2022 +32.4, 2023 +10.9, 2024 +52.2."
+  },
+  {
+   "id": "Q002",
+   "authoring_id": "C03",
+   "files": [
+    "items/Q002/chart.png",
+    "items/Q002/excerpt.pdf",
+    "items/Q002/table.csv"
+   ],
+   "title": "HKEX: IPO funds raised by quarter (HK$ billion)",
+   "question": "In which quarter was the year-on-year increase in IPO funds raised (2024 minus 2023) the largest? Answer Q1, Q2, Q3 or Q4.",
+   "data": {
+    "q": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "y23": [
+     6.7,
+     11.2,
+     6.7,
+     21.7
+    ],
+    "y24": [
+     4.8,
+     8.6,
+     42.2,
+     32.4
+    ]
+   },
+   "answer_expr": "d['q'][max(range(4), key=lambda i: d['y24'][i] - d['y23'][i])]",
+   "answer": "Q3",
+   "reads": [
+    [
+     "y23",
+     50
+    ],
+    [
+     "y24",
+     50
+    ]
+   ],
+   "doc_heading": "HKEX - IPO Funds Raised (excerpt)",
+   "doc_paragraphs": [
+    "The chart shows IPO funds raised in each quarter of 2023 and 2024 in HK$ billion."
+   ],
+   "doc_notes": [
+    "Source: HKEX 2024 Q4 Results Presentation and 2024 results news release (27 Feb 2025). Retrieved from hkex.com.hk/News/News-Release/2025/250227news."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Listings in 2024",
+     71
+    ],
+    [
+     "IPO funds raised 2024 (HK$ billion)",
+     88.0
+    ]
+   ],
+   "rationale": "Increases: Q1 -1.9, Q2 -2.6, Q3 +35.5, Q4 +10.7, so Q3."
+  },
+  {
+   "id": "Q003",
+   "authoring_id": "C05",
+   "files": [
+    "items/Q003/chart.png",
+    "items/Q003/excerpt.pdf",
+    "items/Q003/table.csv"
+   ],
+   "title": "HKEX: IPO funds and total equity funds raised (HK$ million)",
+   "question": "In how many of the five years were IPO funds raised above HK$200,000 million?",
+   "data": {
+    "years": [
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "ipo": [
+     397528.9,
+     331337.5,
+     104622.4,
+     46321.2,
+     87477.8
+    ],
+    "eq": [
+     743654.5,
+     773272.8,
+     254133.9,
+     155975.4,
+     190319.5
+    ]
+   },
+   "answer_expr": "sum(1 for v in d['ipo'] if v > 200000)",
+   "answer": 2,
+   "reads": [
+    [
+     "ipo",
+     800000
+    ],
+    [
+     "eq",
+     800000
+    ]
+   ],
+   "doc_heading": "HKEX Annual Market Statistics - Funds Raised (excerpt)",
+   "doc_paragraphs": [
+    "Total equity funds raised include IPO funds raised and funds raised through other offerings."
+   ],
+   "doc_notes": [
+    "Figures for earlier years can be revised in later annual statistics; the latest published value is shown.",
+    "Source: HKEX Annual Market Statistics 2020, 2022, 2023 and 2024. Retrieved from hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Unit",
+     "HK$ million"
+    ],
+    [
+     "Threshold in question",
+     200000
+    ]
+   ],
+   "rationale": "IPO funds exceeded 200,000 in 2020 and 2021 only."
+  },
+  {
+   "id": "Q004",
+   "authoring_id": "R05",
+   "files": [
+    "items/Q004/chart.png",
+    "items/Q004/excerpt.pdf",
+    "items/Q004/table.csv"
+   ],
+   "title": "China Mobile: operating revenue by type (RMB million)",
+   "question": "What were China Mobile's sales of products and others in 2023, in RMB million?",
+   "data": {
+    "years": [
+     "2023",
+     "2024"
+    ],
+    "tele": [
+     863514,
+     889468
+    ],
+    "prod": [
+     145795,
+     151291
+    ]
+   },
+   "answer_expr": "d['prod'][0]",
+   "answer": 145795,
+   "reads": [
+    [
+     "tele",
+     1200000
+    ],
+    [
+     "prod",
+     1200000
+    ]
+   ],
+   "doc_heading": "China Mobile - Operating Revenue (excerpt)",
+   "doc_paragraphs": [
+    "Operating revenue consists of telecommunications services revenue and revenue from sales of products and others. The chart stacks the two for 2023 and 2024."
+   ],
+   "doc_notes": [
+    "Source: China Mobile Limited, Annual Report 2024 (Financial Highlights p.5, Financial Review p.36). Retrieved from chinamobileltd.com/en/ir/reports/ar2024.pdf."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value_RMB_million"
+   ],
+   "table_rows": [
+    [
+     "Total operating revenue 2023",
+     1009309
+    ],
+    [
+     "Total operating revenue 2024",
+     1040759
+    ]
+   ],
+   "rationale": "The upper segment of the 2023 bar is RMB145,795 million."
+  },
+  {
+   "id": "Q005",
+   "authoring_id": "D04",
+   "files": [
+    "items/Q005/chart.png",
+    "items/Q005/excerpt.pdf",
+    "items/Q005/table.csv"
+   ],
+   "title": "HKEX: key financials 2023 vs 2024 (HK$ million)",
+   "question": "In 2024, profit attributable to shareholders was what percentage of revenue and other income?",
+   "data": {
+    "labels": [
+     "Revenue and other income",
+     "EBITDA",
+     "Profit attributable to shareholders"
+    ],
+    "y23": [
+     20516,
+     14828,
+     11862
+    ],
+    "y24": [
+     22374,
+     16281,
+     13050
+    ]
+   },
+   "answer_expr": "d['y24'][2] / d['y24'][0] * 100",
+   "answer": 58.326629,
+   "reads": [
+    [
+     "y23",
+     25000
+    ],
+    [
+     "y24",
+     25000
+    ]
+   ],
+   "doc_heading": "HKEX - 2024 Results (excerpt)",
+   "doc_paragraphs": [
+    "The chart compares revenue and other income, EBITDA and profit attributable to shareholders for 2023 and 2024."
+   ],
+   "doc_notes": [
+    "Source: HKEX 2024 Q4 Results Presentation and 2024 results news release (27 Feb 2025). Retrieved from hkex.com.hk/News/News-Release/2025/250227news."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Currency",
+     "HK$ million"
+    ]
+   ],
+   "rationale": "13,050 / 22,374 = 58.3%."
+  },
+  {
+   "id": "Q006",
+   "authoring_id": "D01",
+   "files": [
+    "items/Q006/chart.png",
+    "items/Q006/excerpt.pdf",
+    "items/Q006/table.csv"
+   ],
+   "title": "HKEX: 2024 revenue and other income by segment (HK$ million)",
+   "question": "What percentage of HKEX's total 2024 revenue and other income came from Cash and Derivatives together?",
+   "data": {
+    "seg": [
+     9422,
+     6204,
+     2788,
+     2126,
+     1834
+    ],
+    "labels": [
+     "Cash",
+     "Derivatives",
+     "Commodities",
+     "Data and Connectivity",
+     "Corporate Items"
+    ],
+    "total": 22374
+   },
+   "answer_expr": "(d['seg'][0] + d['seg'][1]) / d['total'] * 100",
+   "answer": 69.839993,
+   "reads": [
+    [
+     "seg",
+     10000
+    ]
+   ],
+   "doc_heading": "HKEX - 2024 Results (excerpt)",
+   "doc_paragraphs": [
+    "Total revenue and other income for 2024 was HK$22,374 million, the sum of the five segments shown in the chart."
+   ],
+   "doc_notes": [
+    "Source: HKEX 2024 Q4 Results Presentation and 2024 results news release (27 Feb 2025). Retrieved from hkex.com.hk/News/News-Release/2025/250227news."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value_HK$_million"
+   ],
+   "table_rows": [
+    [
+     "Group revenue and other income 2024",
+     22374
+    ]
+   ],
+   "rationale": "(9,422 + 6,204) / 22,374 = 69.8%."
+  },
+  {
+   "id": "Q007",
+   "authoring_id": "T01",
+   "files": [
+    "items/Q007/chart.png",
+    "items/Q007/excerpt.pdf",
+    "items/Q007/table.csv"
+   ],
+   "title": "HKEX: average daily volume of derivatives contracts ('000)",
+   "question": "By what percentage did HKEX's average daily volume (ADV) of derivatives contracts rise from 2021 to 2024?",
+   "data": {
+    "years": [
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "adv": [
+     1175,
+     1303,
+     1354,
+     1551
+    ]
+   },
+   "answer_expr": "(d['adv'][3] / d['adv'][0] - 1) * 100",
+   "answer": 32.0,
+   "reads": [
+    [
+     "adv",
+     500
+    ]
+   ],
+   "doc_heading": "HKEX - Derivatives Market Activity (excerpt)",
+   "doc_paragraphs": [
+    "ADV is the average daily volume of futures and options contracts traded on HKEX, in thousand contracts."
+   ],
+   "doc_notes": [
+    "Source: HKEX 2024 Q4 Results Presentation and 2024 results news release (27 Feb 2025). Retrieved from hkex.com.hk/News/News-Release/2025/250227news."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Unit",
+     "thousand contracts per day"
+    ]
+   ],
+   "rationale": "1,551 / 1,175 - 1 = +32.0%. The axis starts at 1,100, so the line looks like it more than triples."
+  },
+  {
+   "id": "Q008",
+   "authoring_id": "C01",
+   "files": [
+    "items/Q008/chart.png",
+    "items/Q008/excerpt.pdf",
+    "items/Q008/table.csv"
+   ],
+   "title": "HKEX: revenue and other income by segment, 2023 vs 2024 (HK$ million)",
+   "question": "Which segment had the largest absolute increase in revenue and other income from 2023 to 2024? Answer with the segment name.",
+   "data": {
+    "labels": [
+     "Cash",
+     "Equity and Financial Derivatives",
+     "Commodities"
+    ],
+    "y23": [
+     8164,
+     6502,
+     2188
+    ],
+    "y24": [
+     9422,
+     6204,
+     2788
+    ]
+   },
+   "answer_expr": "d['labels'][max(range(3), key=lambda i: d['y24'][i] - d['y23'][i])]",
+   "answer": "Cash",
+   "reads": [
+    [
+     "y23",
+     12000
+    ],
+    [
+     "y24",
+     12000
+    ]
+   ],
+   "doc_heading": "HKEX - Segment Revenue (excerpt)",
+   "doc_paragraphs": [
+    "The chart compares the revenue and other income of three business segments in 2023 and 2024. Percentage change is measured from 2023 to 2024."
+   ],
+   "doc_notes": [
+    "Source: HKEX 2024 Q4 Results Presentation and 2024 results news release (27 Feb 2025). Retrieved from hkex.com.hk/News/News-Release/2025/250227news."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Segments shown",
+     "Cash; Equity and Financial Derivatives; Commodities"
+    ]
+   ],
+   "rationale": "Cash rose by 1,258 (8,164 to 9,422); Commodities by 600; Equity and Financial Derivatives fell by 298. Commodities has the largest percentage rise (+27.4%) but not the largest absolute rise."
+  },
+  {
+   "id": "Q009",
+   "authoring_id": "R04",
+   "files": [
+    "items/Q009/chart.png",
+    "items/Q009/excerpt.pdf",
+    "items/Q009/table.csv"
+   ],
+   "title": "CSOP Hang Seng TECH Index ETF: NAV per unit at year-end (HK$, listed class)",
+   "question": "What was the net asset value per unit (listed class) at 31 December 2022, in HK$?",
+   "data": {
+    "years": [
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "nav": [
+     5.6047,
+     4.0682,
+     3.6934
+    ]
+   },
+   "answer_expr": "d['nav'][1]",
+   "answer": 4.0682,
+   "reads": [
+    [
+     "nav",
+     7
+    ]
+   ],
+   "doc_heading": "CSOP Hang Seng TECH Index ETF - Performance Record (excerpt)",
+   "doc_paragraphs": [
+    "The Performance Record lists the net asset value per unit of the listed class at each year-end."
+   ],
+   "doc_notes": [
+    "Source: CSOP Hang Seng TECH Index ETF, Annual Report for the year ended 31 Dec 2023 (Performance Record, Manager's report). Retrieved from hkexnews.hk/listedco/listconews/sehk/2024/0430/2024043000788.pdf."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Fund currency",
+     "HKD"
+    ],
+    [
+     "Classes",
+     "Listed class and Unlisted class A"
+    ]
+   ],
+   "rationale": "The 2022 bar is HK$4.0682."
+  },
+  {
+   "id": "Q010",
+   "authoring_id": "R03",
+   "files": [
+    "items/Q010/chart.png",
+    "items/Q010/excerpt.pdf",
+    "items/Q010/table.csv"
+   ],
+   "title": "HKEX: number of newly listed companies per year",
+   "question": "How many companies newly listed on the Hong Kong stock exchange in 2022 (Main Board and GEM)?",
+   "data": {
+    "years": [
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "n": [
+     154,
+     98,
+     90,
+     73,
+     71
+    ]
+   },
+   "answer_expr": "d['n'][2]",
+   "answer": 90,
+   "reads": [
+    [
+     "n",
+     160
+    ]
+   ],
+   "doc_heading": "HKEX Annual Market Statistics (excerpt)",
+   "doc_paragraphs": [
+    "The statistics count companies newly listed on the Main Board and GEM during each calendar year."
+   ],
+   "doc_notes": [
+    "Source: HKEX Annual Market Statistics 2020, 2022, 2023 and 2024. Retrieved from hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Market",
+     "Main Board and GEM"
+    ],
+    [
+     "Count basis",
+     "calendar year"
+    ]
+   ],
+   "rationale": "The 2022 bar is 90 companies."
+  },
+  {
+   "id": "Q011",
+   "authoring_id": "R02",
+   "files": [
+    "items/Q011/chart.png",
+    "items/Q011/excerpt.pdf",
+    "items/Q011/table.csv"
+   ],
+   "title": "HKEX: key financials 2023 vs 2024 (HK$ million)",
+   "question": "What was HKEX's EBITDA in 2023, in HK$ million?",
+   "data": {
+    "labels": [
+     "Revenue and other income",
+     "EBITDA",
+     "Profit attributable to shareholders"
+    ],
+    "y23": [
+     20516,
+     14828,
+     11862
+    ],
+    "y24": [
+     22374,
+     16281,
+     13050
+    ]
+   },
+   "answer_expr": "d['y23'][1]",
+   "answer": 14828,
+   "reads": [
+    [
+     "y23",
+     25000
+    ],
+    [
+     "y24",
+     25000
+    ]
+   ],
+   "doc_heading": "HKEX - 2024 Results (excerpt)",
+   "doc_paragraphs": [
+    "EBITDA is a non-HKFRS measure. The chart compares revenue and other income, EBITDA and profit attributable to shareholders for 2023 and 2024."
+   ],
+   "doc_notes": [
+    "Source: HKEX 2024 Q4 Results Presentation and 2024 results news release (27 Feb 2025). Retrieved from hkex.com.hk/News/News-Release/2025/250227news."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Basis of EBITDA",
+     "non-HKFRS measure"
+    ],
+    [
+     "Currency",
+     "HK$ million"
+    ]
+   ],
+   "rationale": "EBITDA 2023 is the 2023 bar of the middle group: HK$14,828 million."
+  },
+  {
+   "id": "Q012",
+   "authoring_id": "T02",
+   "files": [
+    "items/Q012/chart.png",
+    "items/Q012/excerpt.pdf",
+    "items/Q012/table.csv"
+   ],
+   "title": "HKEX: market capitalisation at year-end (HK$ billion)",
+   "question": "By what percentage did market capitalisation change from end-2020 to end-2023? Give a negative number for a fall.",
+   "data": {
+    "years": [
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "mcap": [
+     47523.0,
+     42381.1,
+     35666.8,
+     31039.1,
+     35319.5
+    ]
+   },
+   "answer_expr": "(d['mcap'][3] / d['mcap'][0] - 1) * 100",
+   "answer": -34.686152,
+   "reads": [
+    [
+     "mcap",
+     20000
+    ]
+   ],
+   "doc_heading": "HKEX Annual Market Statistics (excerpt)",
+   "doc_paragraphs": [
+    "Market capitalisation covers the Main Board and GEM at the year-end date."
+   ],
+   "doc_notes": [
+    "Source: HKEX Annual Market Statistics 2020, 2022, 2023 and 2024. Retrieved from hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Unit",
+     "HK$ billion"
+    ]
+   ],
+   "rationale": "31,039.1 / 47,523.0 - 1 = -34.7%. The axis starts at 30,000."
+  },
+  {
+   "id": "Q013",
+   "authoring_id": "D11",
+   "files": [
+    "items/Q013/chart.png",
+    "items/Q013/excerpt.pdf",
+    "items/Q013/table.csv"
+   ],
+   "title": "BYD Electronic: 2024 revenue by business line (RMB million)",
+   "question": "What percentage of BYD Electronic's 2024 revenue came from new energy vehicles? Use total revenue from the excerpt.",
+   "data": {
+    "labels": [
+     "Components and parts",
+     "Assembly",
+     "New energy vehicles",
+     "New intelligent products"
+    ],
+    "v": [
+     35658,
+     105575,
+     20513,
+     15560
+    ],
+    "total": 177305.5
+   },
+   "answer_expr": "d['v'][2] / d['total'] * 100",
+   "answer": 11.569297,
+   "reads": [
+    [
+     "v",
+     120000
+    ]
+   ],
+   "doc_heading": "BYD Electronic - 2024 Results (excerpt)",
+   "doc_paragraphs": [
+    "Revenue for 2024 was RMB177,305.5 million (RMB177,305,549 thousand)."
+   ],
+   "doc_notes": [
+    "Source: BYD Electronic (International) Company Limited, annual results announcement for 2024 (24 Mar 2025). Retrieved from hkexnews.hk/listedco/listconews/sehk/2025/0324/2025032400872.pdf."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value_RMB_million"
+   ],
+   "table_rows": [
+    [
+     "Revenue 2024",
+     177305.5
+    ]
+   ],
+   "rationale": "20,513 / 177,305.5 = 11.6%."
+  },
+  {
+   "id": "Q014",
+   "authoring_id": "D06",
+   "files": [
+    "items/Q014/chart.png",
+    "items/Q014/excerpt.pdf",
+    "items/Q014/table.csv"
+   ],
+   "title": "Tencent: revenue by segment, 2023 vs 2024 (RMB million)",
+   "question": "What percentage of Tencent's total 2024 revenues came from VAS?",
+   "data": {
+    "labels": [
+     "VAS",
+     "Marketing Services",
+     "FinTech and Business Services",
+     "Others"
+    ],
+    "y23": [
+     298375,
+     101482,
+     203763,
+     5395
+    ],
+    "y24": [
+     319168,
+     121374,
+     211956,
+     7759
+    ],
+    "total24": 660257
+   },
+   "answer_expr": "d['y24'][0] / d['total24'] * 100",
+   "answer": 48.339965,
+   "reads": [
+    [
+     "y23",
+     350000
+    ],
+    [
+     "y24",
+     350000
+    ]
+   ],
+   "doc_heading": "Tencent - Revenue by Segment (excerpt)",
+   "doc_paragraphs": [
+    "Total revenues were RMB660,257 million in 2024 and RMB609,015 million in 2023."
+   ],
+   "doc_notes": [
+    "Source: Tencent Holdings, 2024 annual results announcement (19 Mar 2025). Retrieved from en.prnasia.com/releases/apac/tencent-announces-2024-annual-and-fourth-quarter-results-482244.shtml."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value_RMB_million"
+   ],
+   "table_rows": [
+    [
+     "Total revenues 2023",
+     609015
+    ],
+    [
+     "Total revenues 2024",
+     660257
+    ]
+   ],
+   "rationale": "319,168 / 660,257 = 48.3%."
+  },
+  {
+   "id": "Q015",
+   "authoring_id": "D08",
+   "files": [
+    "items/Q015/chart.png",
+    "items/Q015/excerpt.pdf",
+    "items/Q015/table.csv"
+   ],
+   "title": "CSOP Hang Seng TECH Index ETF: NAV per unit at year-end (HK$, listed class)",
+   "question": "What was the percentage change in NAV per unit during 2023 (31 Dec 2022 to 31 Dec 2023)? Give a negative number for a fall.",
+   "data": {
+    "years": [
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "nav": [
+     5.6047,
+     4.0682,
+     3.6934
+    ]
+   },
+   "answer_expr": "(d['nav'][2] / d['nav'][1] - 1) * 100",
+   "answer": -9.21292,
+   "reads": [
+    [
+     "nav",
+     7
+    ]
+   ],
+   "doc_heading": "CSOP Hang Seng TECH Index ETF - Performance Record (excerpt)",
+   "doc_paragraphs": [
+    "The Performance Record lists the net asset value per unit of the listed class at each year-end."
+   ],
+   "doc_notes": [
+    "Source: CSOP Hang Seng TECH Index ETF, Annual Report for the year ended 31 Dec 2023 (Performance Record, Manager's report). Retrieved from hkexnews.hk/listedco/listconews/sehk/2024/0430/2024043000788.pdf."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Fund currency",
+     "HKD"
+    ]
+   ],
+   "rationale": "3.6934 / 4.0682 - 1 = -9.21%."
+  },
+  {
+   "id": "Q016",
+   "authoring_id": "R01",
+   "files": [
+    "items/Q016/chart.png",
+    "items/Q016/excerpt.pdf",
+    "items/Q016/table.csv"
+   ],
+   "title": "HKEX: 2024 revenue and other income by segment (HK$ million)",
+   "question": "What was HKEX's Derivatives segment revenue and other income in 2024, in HK$ million?",
+   "data": {
+    "seg": [
+     9422,
+     6204,
+     2788,
+     2126,
+     1834
+    ],
+    "labels": [
+     "Cash",
+     "Derivatives",
+     "Commodities",
+     "Data and Connectivity",
+     "Corporate Items"
+    ],
+    "total": 22374
+   },
+   "answer_expr": "d['seg'][1]",
+   "answer": 6204,
+   "reads": [
+    [
+     "seg",
+     10000
+    ]
+   ],
+   "doc_heading": "HKEX - 2024 Results (excerpt)",
+   "doc_paragraphs": [
+    "HKEX reports revenue and other income by business segment. Total revenue and other income for 2024 was HK$22,374 million (2023: HK$20,516 million)."
+   ],
+   "doc_notes": [
+    "Segment bars in the chart are in HK$ million.",
+    "Source: HKEX 2024 Q4 Results Presentation and 2024 results news release (27 Feb 2025). Retrieved from hkex.com.hk/News/News-Release/2025/250227news."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value_HK$_million"
+   ],
+   "table_rows": [
+    [
+     "Group revenue and other income 2024",
+     22374
+    ],
+    [
+     "Group revenue and other income 2023",
+     20516
+    ]
+   ],
+   "rationale": "The Derivatives bar (second bar) is HK$6,204 million."
+  },
+  {
+   "id": "Q017",
+   "authoring_id": "R08",
+   "files": [
+    "items/Q017/chart.png",
+    "items/Q017/excerpt.pdf",
+    "items/Q017/table.csv"
+   ],
+   "title": "China Mobile: key financials 2023 vs 2024 (RMB million)",
+   "question": "What was China Mobile's EBITDA in 2023, in RMB million?",
+   "data": {
+    "labels": [
+     "Operating revenue",
+     "EBITDA",
+     "Profit attributable to equity shareholders"
+    ],
+    "y23": [
+     1009309,
+     341478,
+     131766
+    ],
+    "y24": [
+     1040759,
+     333691,
+     138373
+    ]
+   },
+   "answer_expr": "d['y23'][1]",
+   "answer": 341478,
+   "reads": [
+    [
+     "y23",
+     1200000
+    ],
+    [
+     "y24",
+     1200000
+    ]
+   ],
+   "doc_heading": "China Mobile - Financial Highlights (excerpt)",
+   "doc_paragraphs": [
+    "The Financial Highlights compare operating revenue, EBITDA and profit attributable to equity shareholders."
+   ],
+   "doc_notes": [
+    "Source: China Mobile Limited, Annual Report 2024 (Financial Highlights p.5, Financial Review p.36). Retrieved from chinamobileltd.com/en/ir/reports/ar2024.pdf."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Currency",
+     "RMB million"
+    ],
+    [
+     "Periods",
+     "2023 and 2024"
+    ]
+   ],
+   "rationale": "EBITDA 2023 is the 2023 bar of the middle group: RMB341,478 million."
+  },
+  {
+   "id": "Q018",
+   "authoring_id": "D05",
+   "files": [
+    "items/Q018/chart.png",
+    "items/Q018/excerpt.pdf",
+    "items/Q018/table.csv"
+   ],
+   "title": "HKEX: IPO funds and total equity funds raised (HK$ million)",
+   "question": "In 2024, what percentage of total equity funds raised came from IPOs?",
+   "data": {
+    "years": [
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "ipo": [
+     397528.9,
+     331337.5,
+     104622.4,
+     46321.2,
+     87477.8
+    ],
+    "eq": [
+     743654.5,
+     773272.8,
+     254133.9,
+     155975.4,
+     190319.5
+    ]
+   },
+   "answer_expr": "d['ipo'][4] / d['eq'][4] * 100",
+   "answer": 45.963656,
+   "reads": [
+    [
+     "ipo",
+     800000
+    ],
+    [
+     "eq",
+     800000
+    ]
+   ],
+   "doc_heading": "HKEX Annual Market Statistics - Funds Raised (excerpt)",
+   "doc_paragraphs": [
+    "Total equity funds raised include IPO funds raised and funds raised through other offerings."
+   ],
+   "doc_notes": [
+    "Source: HKEX Annual Market Statistics 2020, 2022, 2023 and 2024. Retrieved from hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Unit",
+     "HK$ million"
+    ]
+   ],
+   "rationale": "87,477.8 / 190,319.5 = 46.0%."
+  },
+  {
+   "id": "Q019",
+   "authoring_id": "D12",
+   "files": [
+    "items/Q019/chart.png",
+    "items/Q019/excerpt.pdf",
+    "items/Q019/table.csv"
+   ],
+   "title": "HKEX: revenue and other income by segment, 2023 vs 2024 (HK$ million)",
+   "question": "What was the percentage change in the combined revenue and other income of the three segments shown, from 2023 to 2024?",
+   "data": {
+    "labels": [
+     "Cash",
+     "Equity and Financial Derivatives",
+     "Commodities"
+    ],
+    "y23": [
+     8164,
+     6502,
+     2188
+    ],
+    "y24": [
+     9422,
+     6204,
+     2788
+    ]
+   },
+   "answer_expr": "(sum(d['y24']) / sum(d['y23']) - 1) * 100",
+   "answer": 9.255963,
+   "reads": [
+    [
+     "y23",
+     12000
+    ],
+    [
+     "y24",
+     12000
+    ]
+   ],
+   "doc_heading": "HKEX - Segment Revenue (excerpt)",
+   "doc_paragraphs": [
+    "The chart compares the revenue and other income of three business segments in 2023 and 2024."
+   ],
+   "doc_notes": [
+    "Source: HKEX 2024 Q4 Results Presentation and 2024 results news release (27 Feb 2025). Retrieved from hkex.com.hk/News/News-Release/2025/250227news."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Segments shown",
+     "Cash; Equity and Financial Derivatives; Commodities"
+    ]
+   ],
+   "rationale": "18,414 / 16,854 - 1 = +9.3%."
+  },
+  {
+   "id": "Q020",
+   "authoring_id": "T04",
+   "files": [
+    "items/Q020/chart.png",
+    "items/Q020/excerpt.pdf",
+    "items/Q020/table.csv"
+   ],
+   "title": "HKEX: futures and options contracts traded per year (millions)",
+   "question": "How many times larger was the 2024 contract volume than the 2020 volume? Give the ratio.",
+   "data": {
+    "years": [
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "vol_m": [
+     282.2252,
+     288.139516,
+     320.589091,
+     331.466384,
+     383.667447
+    ]
+   },
+   "answer_expr": "d['vol_m'][4] / d['vol_m'][0]",
+   "answer": 1.359437,
+   "reads": [
+    [
+     "vol_m",
+     150
+    ]
+   ],
+   "doc_heading": "HKEX Annual Market Statistics - Derivatives Market (excerpt)",
+   "doc_paragraphs": [
+    "The chart shows the total volume of futures and options contracts traded on HKEX in each calendar year."
+   ],
+   "doc_notes": [
+    "Source: HKEX Annual Market Statistics 2020, 2022, 2023 and 2024. Retrieved from hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Unit",
+     "millions of contracts"
+    ]
+   ],
+   "rationale": "383.67 / 282.23 = 1.36. The axis starts at 250, so the 2024 bar looks about four times the 2020 bar."
+  },
+  {
+   "id": "Q021",
+   "authoring_id": "D03",
+   "files": [
+    "items/Q021/chart.png",
+    "items/Q021/excerpt.pdf",
+    "items/Q021/table.csv"
+   ],
+   "title": "HKEX: IPO funds raised by quarter (HK$ billion)",
+   "question": "What were the total IPO funds raised in 2024, adding the four quarters, in HK$ billion?",
+   "data": {
+    "q": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "y23": [
+     6.7,
+     11.2,
+     6.7,
+     21.7
+    ],
+    "y24": [
+     4.8,
+     8.6,
+     42.2,
+     32.4
+    ]
+   },
+   "answer_expr": "sum(d['y24'])",
+   "answer": 88.0,
+   "reads": [
+    [
+     "y23",
+     50
+    ],
+    [
+     "y24",
+     50
+    ]
+   ],
+   "doc_heading": "HKEX - IPO Funds Raised (excerpt)",
+   "doc_paragraphs": [
+    "The chart shows IPO funds raised in each quarter of 2023 and 2024 in HK$ billion."
+   ],
+   "doc_notes": [
+    "Source: HKEX 2024 Q4 Results Presentation and 2024 results news release (27 Feb 2025). Retrieved from hkex.com.hk/News/News-Release/2025/250227news."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Listings in 2024",
+     71
+    ]
+   ],
+   "rationale": "4.8 + 8.6 + 42.2 + 32.4 = 88.0."
+  },
+  {
+   "id": "Q022",
+   "authoring_id": "D10",
+   "files": [
+    "items/Q022/chart.png",
+    "items/Q022/excerpt.pdf",
+    "items/Q022/table.csv"
+   ],
+   "title": "China Mobile: operating revenue by type (RMB million)",
+   "question": "In 2024, what percentage of China Mobile's operating revenue came from telecommunications services?",
+   "data": {
+    "years": [
+     "2023",
+     "2024"
+    ],
+    "tele": [
+     863514,
+     889468
+    ],
+    "prod": [
+     145795,
+     151291
+    ]
+   },
+   "answer_expr": "d['tele'][1] / (d['tele'][1] + d['prod'][1]) * 100",
+   "answer": 85.463397,
+   "reads": [
+    [
+     "tele",
+     1200000
+    ],
+    [
+     "prod",
+     1200000
+    ]
+   ],
+   "doc_heading": "China Mobile - Operating Revenue (excerpt)",
+   "doc_paragraphs": [
+    "Operating revenue consists of telecommunications services revenue and revenue from sales of products and others. The chart stacks the two for 2023 and 2024."
+   ],
+   "doc_notes": [
+    "Source: China Mobile Limited, Annual Report 2024 (Financial Highlights p.5, Financial Review p.36). Retrieved from chinamobileltd.com/en/ir/reports/ar2024.pdf."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value_RMB_million"
+   ],
+   "table_rows": [
+    [
+     "Total operating revenue 2024",
+     1040759
+    ]
+   ],
+   "rationale": "889,468 / 1,040,759 = 85.5%."
+  },
+  {
+   "id": "Q023",
+   "authoring_id": "R07",
+   "files": [
+    "items/Q023/chart.png",
+    "items/Q023/excerpt.pdf",
+    "items/Q023/table.csv"
+   ],
+   "title": "HKEX: market capitalisation at year-end (HK$ billion)",
+   "question": "What was the total market capitalisation of the Main Board and GEM at the end of 2022, in HK$ billion?",
+   "data": {
+    "years": [
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "mcap": [
+     47523.0,
+     42381.1,
+     35666.8,
+     31039.1,
+     35319.5
+    ]
+   },
+   "answer_expr": "d['mcap'][2]",
+   "answer": 35666.8,
+   "reads": [
+    [
+     "mcap",
+     50000
+    ]
+   ],
+   "doc_heading": "HKEX Annual Market Statistics (excerpt)",
+   "doc_paragraphs": [
+    "Market capitalisation covers the Main Board and GEM at the year-end date."
+   ],
+   "doc_notes": [
+    "Source: HKEX Annual Market Statistics 2020, 2022, 2023 and 2024. Retrieved from hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Unit",
+     "HK$ billion"
+    ],
+    [
+     "Dates",
+     "year-end"
+    ]
+   ],
+   "rationale": "The 2022 point is HK$35,666.8 billion."
+  },
+  {
+   "id": "Q024",
+   "authoring_id": "D02",
+   "files": [
+    "items/Q024/chart.png",
+    "items/Q024/excerpt.pdf",
+    "items/Q024/table.csv"
+   ],
+   "title": "HKEX: quarterly average daily turnover (ADT), HK$ billion",
+   "question": "What is the simple average of the four quarterly ADT figures for 2024, in HK$ billion?",
+   "data": {
+    "q": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "y23": [
+     128,
+     103,
+     98,
+     91
+    ],
+    "y24": [
+     99,
+     122,
+     119,
+     187
+    ]
+   },
+   "answer_expr": "sum(d['y24']) / 4",
+   "answer": 131.75,
+   "reads": [
+    [
+     "y23",
+     200
+    ],
+    [
+     "y24",
+     200
+    ]
+   ],
+   "doc_heading": "HKEX - Securities Market Turnover (excerpt)",
+   "doc_paragraphs": [
+    "ADT is the average daily turnover of the Stock Exchange. The chart shows ADT by quarter for 2023 and 2024."
+   ],
+   "doc_notes": [
+    "Source: HKEX 2024 Q4 Results Presentation and 2024 results news release (27 Feb 2025). Retrieved from hkex.com.hk/News/News-Release/2025/250227news."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value_HK$_billion"
+   ],
+   "table_rows": [
+    [
+     "Headline ADT 2023 (full year)",
+     105.0
+    ],
+    [
+     "Headline ADT 2024 (full year)",
+     131.8
+    ]
+   ],
+   "rationale": "(99 + 122 + 119 + 187) / 4 = 131.75."
+  },
+  {
+   "id": "Q025",
+   "authoring_id": "C02",
+   "files": [
+    "items/Q025/chart.png",
+    "items/Q025/excerpt.pdf",
+    "items/Q025/table.csv"
+   ],
+   "title": "HKEX: quarterly average daily turnover (ADT), HK$ billion",
+   "question": "In how many quarters was HKEX's ADT in 2024 higher than in the same quarter of 2023 by HK$12 billion or more?",
+   "data": {
+    "q": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "y23": [
+     128,
+     103,
+     98,
+     91
+    ],
+    "y24": [
+     99,
+     122,
+     119,
+     187
+    ]
+   },
+   "answer_expr": "sum(1 for i in range(4) if d['y24'][i] - d['y23'][i] >= 12)",
+   "answer": 3,
+   "reads": [
+    [
+     "y23",
+     200
+    ],
+    [
+     "y24",
+     200
+    ]
+   ],
+   "doc_heading": "HKEX - Securities Market Turnover (excerpt)",
+   "doc_paragraphs": [
+    "ADT is the average daily turnover of the Stock Exchange. The chart shows ADT by quarter for 2023 and 2024."
+   ],
+   "doc_notes": [
+    "Source: HKEX 2024 Q4 Results Presentation and 2024 results news release (27 Feb 2025). Retrieved from hkex.com.hk/News/News-Release/2025/250227news."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value_HK$_billion"
+   ],
+   "table_rows": [
+    [
+     "Headline ADT 2023 (full year)",
+     105.0
+    ],
+    [
+     "Headline ADT 2024 (full year)",
+     131.8
+    ]
+   ],
+   "rationale": "Differences: Q1 -29, Q2 +19, Q3 +21, Q4 +96, so three quarters qualify."
+  },
+  {
+   "id": "Q026",
+   "authoring_id": "D07",
+   "files": [
+    "items/Q026/chart.png",
+    "items/Q026/excerpt.pdf",
+    "items/Q026/table.csv"
+   ],
+   "title": "Tencent: profit measures, 2023 vs 2024 (RMB million)",
+   "question": "In 2024, by how much did non-IFRS profit attributable to equity holders exceed IFRS profit attributable to equity holders, in RMB million?",
+   "data": {
+    "labels": [
+     "Profit for the year (IFRS)",
+     "Profit attributable to equity holders (IFRS)",
+     "Profit for the year (non-IFRS)",
+     "Profit attributable to equity holders (non-IFRS)"
+    ],
+    "y23": [
+     118048,
+     115216,
+     161734,
+     157688
+    ],
+    "y24": [
+     196467,
+     194073,
+     227194,
+     222703
+    ]
+   },
+   "answer_expr": "d['y24'][3] - d['y24'][1]",
+   "answer": 28630,
+   "reads": [
+    [
+     "y23",
+     250000
+    ],
+    [
+     "y24",
+     250000
+    ]
+   ],
+   "doc_heading": "Tencent - Profit Measures (excerpt)",
+   "doc_paragraphs": [
+    "Non-IFRS measures exclude certain items; both IFRS and non-IFRS profit are reported for the year and for the part attributable to equity holders."
+   ],
+   "doc_notes": [
+    "Source: Tencent Holdings, 2024 annual results announcement (19 Mar 2025). Retrieved from en.prnasia.com/releases/apac/tencent-announces-2024-annual-and-fourth-quarter-results-482244.shtml."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Measures shown",
+     "IFRS and non-IFRS"
+    ],
+    [
+     "Currency",
+     "RMB million"
+    ]
+   ],
+   "rationale": "222,703 - 194,073 = 28,630."
+  },
+  {
+   "id": "Q027",
+   "authoring_id": "T03",
+   "files": [
+    "items/Q027/chart.png",
+    "items/Q027/excerpt.pdf",
+    "items/Q027/table.csv"
+   ],
+   "title": "HKEX: IPO funds raised (bars) and newly listed companies (line)",
+   "question": "Using the right-hand axis, how many companies newly listed in 2021?",
+   "data": {
+    "years": [
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "ipo": [
+     397528.9,
+     331337.5,
+     104622.4,
+     46321.2,
+     87477.8
+    ],
+    "n": [
+     154,
+     98,
+     90,
+     73,
+     71
+    ]
+   },
+   "answer_expr": "d['n'][1]",
+   "answer": 98,
+   "reads": [
+    [
+     "n",
+     200
+    ]
+   ],
+   "doc_heading": "HKEX Annual Market Statistics (excerpt)",
+   "doc_paragraphs": [
+    "The chart combines IPO funds raised (bars, left axis, HK$ million) with the number of newly listed companies (line, right axis) for each calendar year."
+   ],
+   "doc_notes": [
+    "Source: HKEX Annual Market Statistics 2020, 2022, 2023 and 2024. Retrieved from hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Left axis unit",
+     "HK$ million"
+    ],
+    [
+     "Right axis unit",
+     "companies"
+    ]
+   ],
+   "rationale": "Read the line against the right axis: 98 companies in 2021."
+  },
+  {
+   "id": "Q028",
+   "authoring_id": "D09",
+   "files": [
+    "items/Q028/chart.png",
+    "items/Q028/excerpt.pdf",
+    "items/Q028/table.csv"
+   ],
+   "title": "CSOP Hang Seng TECH Index ETF vs index: annual return (%)",
+   "question": "What was the sub-fund's cumulative return over 2022 and 2023 together (compounding the two annual returns), in %?",
+   "data": {
+    "years": [
+     "2022",
+     "2023"
+    ],
+    "fund": [
+     -27.41,
+     -9.21
+    ],
+    "index": [
+     -26.67,
+     -8.26
+    ]
+   },
+   "answer_expr": "((1 + d['fund'][0] / 100) * (1 + d['fund'][1] / 100) - 1) * 100",
+   "answer": -34.095539,
+   "reads": [
+    [
+     "fund",
+     30
+    ],
+    [
+     "index",
+     30
+    ]
+   ],
+   "doc_heading": "CSOP Hang Seng TECH Index ETF - Performance (excerpt)",
+   "doc_paragraphs": [
+    "The Manager's report gives the sub-fund NAV return and the Hang Seng TECH Index return for each year."
+   ],
+   "doc_notes": [
+    "Returns are annual returns in percent. The 2023 sub-fund gap versus the index was mainly due to dividends, fees and expenses.",
+    "Source: CSOP Hang Seng TECH Index ETF, Annual Report for the year ended 31 Dec 2023 (Performance Record, Manager's report). Retrieved from hkexnews.hk/listedco/listconews/sehk/2024/0430/2024043000788.pdf."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value"
+   ],
+   "table_rows": [
+    [
+     "Series 1",
+     "Sub-Fund NAV return"
+    ],
+    [
+     "Series 2",
+     "Hang Seng TECH Index return"
+    ]
+   ],
+   "rationale": "0.7259 x 0.9079 - 1 = -34.1%."
+  },
+  {
+   "id": "Q029",
+   "authoring_id": "C06",
+   "files": [
+    "items/Q029/chart.png",
+    "items/Q029/excerpt.pdf",
+    "items/Q029/table.csv"
+   ],
+   "title": "Tencent: revenue by segment, 2023 vs 2024 (RMB million)",
+   "question": "Excluding Others, which Tencent segment had the highest percentage revenue growth from 2023 to 2024? Answer with the segment name.",
+   "data": {
+    "labels": [
+     "VAS",
+     "Marketing Services",
+     "FinTech and Business Services",
+     "Others"
+    ],
+    "y23": [
+     298375,
+     101482,
+     203763,
+     5395
+    ],
+    "y24": [
+     319168,
+     121374,
+     211956,
+     7759
+    ]
+   },
+   "answer_expr": "d['labels'][max(range(3), key=lambda i: d['y24'][i] / d['y23'][i])]",
+   "answer": "Marketing Services",
+   "reads": [
+    [
+     "y23",
+     350000
+    ],
+    [
+     "y24",
+     350000
+    ]
+   ],
+   "doc_heading": "Tencent - Revenue by Segment (excerpt)",
+   "doc_paragraphs": [
+    "Tencent reports revenues by segment: VAS, Marketing Services, FinTech and Business Services and Others. Total revenues were RMB660,257 million in 2024 and RMB609,015 million in 2023."
+   ],
+   "doc_notes": [
+    "Source: Tencent Holdings, 2024 annual results announcement (19 Mar 2025). Retrieved from en.prnasia.com/releases/apac/tencent-announces-2024-annual-and-fourth-quarter-results-482244.shtml."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value_RMB_million"
+   ],
+   "table_rows": [
+    [
+     "Total revenues 2023",
+     609015
+    ],
+    [
+     "Total revenues 2024",
+     660257
+    ]
+   ],
+   "rationale": "VAS +7.0%, Marketing Services +19.6%, FinTech and Business Services +4.0%."
+  },
+  {
+   "id": "Q030",
+   "authoring_id": "R06",
+   "files": [
+    "items/Q030/chart.png",
+    "items/Q030/excerpt.pdf",
+    "items/Q030/table.csv"
+   ],
+   "title": "BYD Electronic: 2024 revenue by business line (RMB million)",
+   "question": "What was BYD Electronic's assembly revenue in 2024, in RMB million?",
+   "data": {
+    "labels": [
+     "Components and parts",
+     "Assembly",
+     "New energy vehicles",
+     "New intelligent products"
+    ],
+    "v": [
+     35658,
+     105575,
+     20513,
+     15560
+    ],
+    "total": 177305.5
+   },
+   "answer_expr": "d['v'][1]",
+   "answer": 105575,
+   "reads": [
+    [
+     "v",
+     120000
+    ]
+   ],
+   "doc_heading": "BYD Electronic - 2024 Results (excerpt)",
+   "doc_paragraphs": [
+    "Revenue by business line: consumer electronics includes components and parts and assembly. The chart shows components and parts, assembly, new energy vehicles and new intelligent products."
+   ],
+   "doc_notes": [
+    "Source: BYD Electronic (International) Company Limited, annual results announcement for 2024 (24 Mar 2025). Retrieved from hkexnews.hk/listedco/listconews/sehk/2025/0324/2025032400872.pdf."
+   ],
+   "doc_appendix": [],
+   "table_header": [
+    "item",
+    "value_RMB_million"
+   ],
+   "table_rows": [
+    [
+     "Consumer electronics (components + assembly)",
+     141233
+    ]
+   ],
+   "rationale": "The Assembly bar is RMB105,575 million."
+  }
+ ]
+}

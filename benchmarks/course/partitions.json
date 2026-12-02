@@ -1,0 +1,662 @@
+[
+  {
+    "dataset": "finchartread_real",
+    "id": "Q001",
+    "partition": "development",
+    "source_group": "finchartread_real:f990017779042bb125a3fd382546fed3565f681144be096dcc07f26fc56c48e8"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q002",
+    "partition": "validation",
+    "source_group": "finchartread_real:428973ac0466f977abd614be983e9522151542a9fc052399ebd87df09c4e49eb"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q003",
+    "partition": "development",
+    "source_group": "finchartread_real:f990017779042bb125a3fd382546fed3565f681144be096dcc07f26fc56c48e8"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q004",
+    "partition": "holdout",
+    "source_group": "finchartread_real:f4970a9f4b61dfb04a316f1713d1d1f2402060927277a429a37cb83c9d5db787"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q005",
+    "partition": "validation",
+    "source_group": "finchartread_real:428973ac0466f977abd614be983e9522151542a9fc052399ebd87df09c4e49eb"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q006",
+    "partition": "validation",
+    "source_group": "finchartread_real:428973ac0466f977abd614be983e9522151542a9fc052399ebd87df09c4e49eb"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q007",
+    "partition": "validation",
+    "source_group": "finchartread_real:428973ac0466f977abd614be983e9522151542a9fc052399ebd87df09c4e49eb"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q008",
+    "partition": "validation",
+    "source_group": "finchartread_real:428973ac0466f977abd614be983e9522151542a9fc052399ebd87df09c4e49eb"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q009",
+    "partition": "holdout",
+    "source_group": "finchartread_real:a42107c897746be6fd50c1b6191bca5d88ce9c941d1b42e348fcab8f48fe02c8"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q010",
+    "partition": "development",
+    "source_group": "finchartread_real:f990017779042bb125a3fd382546fed3565f681144be096dcc07f26fc56c48e8"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q011",
+    "partition": "validation",
+    "source_group": "finchartread_real:428973ac0466f977abd614be983e9522151542a9fc052399ebd87df09c4e49eb"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q012",
+    "partition": "development",
+    "source_group": "finchartread_real:f990017779042bb125a3fd382546fed3565f681144be096dcc07f26fc56c48e8"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q013",
+    "partition": "holdout",
+    "source_group": "finchartread_real:d286d0dab0ade1734bac230d724dfb19e16ba4ba6e594a8148179beebf49d455"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q014",
+    "partition": "holdout",
+    "source_group": "finchartread_real:2c461128cd299ce6b420c057bd43acfcd310420e6160835942804fe82317109e"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q015",
+    "partition": "holdout",
+    "source_group": "finchartread_real:a42107c897746be6fd50c1b6191bca5d88ce9c941d1b42e348fcab8f48fe02c8"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q016",
+    "partition": "validation",
+    "source_group": "finchartread_real:428973ac0466f977abd614be983e9522151542a9fc052399ebd87df09c4e49eb"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q017",
+    "partition": "holdout",
+    "source_group": "finchartread_real:f4970a9f4b61dfb04a316f1713d1d1f2402060927277a429a37cb83c9d5db787"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q018",
+    "partition": "development",
+    "source_group": "finchartread_real:f990017779042bb125a3fd382546fed3565f681144be096dcc07f26fc56c48e8"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q019",
+    "partition": "validation",
+    "source_group": "finchartread_real:428973ac0466f977abd614be983e9522151542a9fc052399ebd87df09c4e49eb"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q020",
+    "partition": "development",
+    "source_group": "finchartread_real:f990017779042bb125a3fd382546fed3565f681144be096dcc07f26fc56c48e8"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q021",
+    "partition": "validation",
+    "source_group": "finchartread_real:428973ac0466f977abd614be983e9522151542a9fc052399ebd87df09c4e49eb"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q022",
+    "partition": "holdout",
+    "source_group": "finchartread_real:f4970a9f4b61dfb04a316f1713d1d1f2402060927277a429a37cb83c9d5db787"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q023",
+    "partition": "development",
+    "source_group": "finchartread_real:f990017779042bb125a3fd382546fed3565f681144be096dcc07f26fc56c48e8"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q024",
+    "partition": "validation",
+    "source_group": "finchartread_real:428973ac0466f977abd614be983e9522151542a9fc052399ebd87df09c4e49eb"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q025",
+    "partition": "validation",
+    "source_group": "finchartread_real:428973ac0466f977abd614be983e9522151542a9fc052399ebd87df09c4e49eb"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q026",
+    "partition": "holdout",
+    "source_group": "finchartread_real:2c461128cd299ce6b420c057bd43acfcd310420e6160835942804fe82317109e"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q027",
+    "partition": "development",
+    "source_group": "finchartread_real:f990017779042bb125a3fd382546fed3565f681144be096dcc07f26fc56c48e8"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q028",
+    "partition": "holdout",
+    "source_group": "finchartread_real:a42107c897746be6fd50c1b6191bca5d88ce9c941d1b42e348fcab8f48fe02c8"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q029",
+    "partition": "holdout",
+    "source_group": "finchartread_real:2c461128cd299ce6b420c057bd43acfcd310420e6160835942804fe82317109e"
+  },
+  {
+    "dataset": "finchartread_real",
+    "id": "Q030",
+    "partition": "holdout",
+    "source_group": "finchartread_real:d286d0dab0ade1734bac230d724dfb19e16ba4ba6e594a8148179beebf49d455"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT001",
+    "partition": "development",
+    "source_group": "fintablereason_v3:contexts/csop_etf_series_ofc_semi_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT002",
+    "partition": "development",
+    "source_group": "fintablereason_v3:contexts/csop_etf_series_ofc_semi_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT003",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_hong_kong_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT004",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_pan_asia_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT005",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_hong_kong_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT006",
+    "partition": "validation",
+    "source_group": "fintablereason_v3:contexts/tracker_fund_hk_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT007",
+    "partition": "validation",
+    "source_group": "fintablereason_v3:contexts/tracker_fund_hk_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT008",
+    "partition": "development",
+    "source_group": "fintablereason_v3:contexts/csop_etf_series_ofc_semi_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT009",
+    "partition": "validation",
+    "source_group": "fintablereason_v3:contexts/tracker_fund_hk_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT010",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_hong_kong_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT011",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_hong_kong_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT012",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_pan_asia_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT013",
+    "partition": "development",
+    "source_group": "fintablereason_v3:contexts/csop_etf_series_ofc_semi_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT014",
+    "partition": "development",
+    "source_group": "fintablereason_v3:contexts/csop_etf_series_ofc_semi_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT015",
+    "partition": "validation",
+    "source_group": "fintablereason_v3:contexts/tracker_fund_hk_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT016",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/sbm_offshore_annual_report_2023_p208-211.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT017",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_hong_kong_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT018",
+    "partition": "development",
+    "source_group": "fintablereason_v3:contexts/csop_etf_series_ofc_semi_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT019",
+    "partition": "validation",
+    "source_group": "fintablereason_v3:contexts/tracker_fund_hk_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT020",
+    "partition": "development",
+    "source_group": "fintablereason_v3:contexts/csop_etf_series_ofc_semi_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT021",
+    "partition": "validation",
+    "source_group": "fintablereason_v3:contexts/tracker_fund_hk_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT022",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/tatqa_5809f80e.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT023",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_pan_asia_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT024",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_pan_asia_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT025",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_pan_asia_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT026",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_hong_kong_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT027",
+    "partition": "validation",
+    "source_group": "fintablereason_v3:contexts/tracker_fund_hk_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT028",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_pan_asia_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT029",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_pan_asia_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "fintablereason",
+    "id": "TT030",
+    "partition": "holdout",
+    "source_group": "fintablereason_v3:contexts/abf_hong_kong_bond_index_fund_annual_report_2024.txt"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T001",
+    "partition": "holdout",
+    "source_group": "answerability:REPO"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T002",
+    "partition": "development",
+    "source_group": "answerability:CARRY-2"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T003",
+    "partition": "development",
+    "source_group": "answerability:HEDGE-3"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T004",
+    "partition": "development",
+    "source_group": "answerability:EXOTIC-4"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T005",
+    "partition": "holdout",
+    "source_group": "answerability:CARRY"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T006",
+    "partition": "holdout",
+    "source_group": "answerability:HEDGE"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T007",
+    "partition": "validation",
+    "source_group": "answerability:HEDGE-5"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T008",
+    "partition": "development",
+    "source_group": "answerability:EPS-5"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T009",
+    "partition": "development",
+    "source_group": "answerability:EXOTIC-4"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T010",
+    "partition": "development",
+    "source_group": "answerability:REPO-1"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T011",
+    "partition": "development",
+    "source_group": "answerability:REPO-1"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T012",
+    "partition": "holdout",
+    "source_group": "answerability:EXOTIC"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T013",
+    "partition": "validation",
+    "source_group": "answerability:CARRY-4"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T014",
+    "partition": "holdout",
+    "source_group": "answerability:EXOTIC"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T015",
+    "partition": "holdout",
+    "source_group": "answerability:EPS"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T016",
+    "partition": "validation",
+    "source_group": "answerability:HEDGE-5"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T017",
+    "partition": "holdout",
+    "source_group": "answerability:EPS"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T018",
+    "partition": "validation",
+    "source_group": "answerability:EXOTIC-1"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T019",
+    "partition": "holdout",
+    "source_group": "answerability:HEDGE"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T020",
+    "partition": "holdout",
+    "source_group": "answerability:HEDGE"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T021",
+    "partition": "holdout",
+    "source_group": "answerability:EXOTIC"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T022",
+    "partition": "holdout",
+    "source_group": "answerability:CARRY"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T023",
+    "partition": "holdout",
+    "source_group": "answerability:CARRY"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T024",
+    "partition": "development",
+    "source_group": "answerability:HEDGE-3"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T025",
+    "partition": "holdout",
+    "source_group": "answerability:REPO"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T026",
+    "partition": "validation",
+    "source_group": "answerability:CARRY-4"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T027",
+    "partition": "holdout",
+    "source_group": "answerability:EXOTIC"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T028",
+    "partition": "holdout",
+    "source_group": "answerability:EXOTIC"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T029",
+    "partition": "holdout",
+    "source_group": "answerability:EPS"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T030",
+    "partition": "holdout",
+    "source_group": "answerability:EPS"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T031",
+    "partition": "validation",
+    "source_group": "answerability:REPO-3"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T032",
+    "partition": "holdout",
+    "source_group": "answerability:CARRY"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T033",
+    "partition": "holdout",
+    "source_group": "answerability:HEDGE"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T034",
+    "partition": "holdout",
+    "source_group": "answerability:EPS"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T035",
+    "partition": "holdout",
+    "source_group": "answerability:HEDGE"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T036",
+    "partition": "holdout",
+    "source_group": "answerability:HEDGE"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T037",
+    "partition": "holdout",
+    "source_group": "answerability:REPO"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T038",
+    "partition": "validation",
+    "source_group": "answerability:EXOTIC-1"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T039",
+    "partition": "validation",
+    "source_group": "answerability:EPS-1"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T040",
+    "partition": "holdout",
+    "source_group": "answerability:EPS"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T041",
+    "partition": "holdout",
+    "source_group": "answerability:CARRY"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T042",
+    "partition": "development",
+    "source_group": "answerability:CARRY-2"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T043",
+    "partition": "holdout",
+    "source_group": "answerability:EXOTIC"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T044",
+    "partition": "holdout",
+    "source_group": "answerability:REPO"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T045",
+    "partition": "holdout",
+    "source_group": "answerability:CARRY"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T046",
+    "partition": "holdout",
+    "source_group": "answerability:REPO"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T047",
+    "partition": "holdout",
+    "source_group": "answerability:REPO"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T048",
+    "partition": "validation",
+    "source_group": "answerability:REPO-3"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T049",
+    "partition": "validation",
+    "source_group": "answerability:EPS-1"
+  },
+  {
+    "dataset": "finanswerability",
+    "id": "T050",
+    "partition": "development",
+    "source_group": "answerability:EPS-5"
+  }
+]

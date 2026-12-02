@@ -1,0 +1,13 @@
+{
+  "verification_type": "constructed regression checks; no model calls",
+  "checks": [
+    "wrong label with correct alternatives earns numeric credit",
+    "pending human review stays null",
+    "gross/net return inconsistency fails numeric score",
+    "USD cannot substitute for generic units even at zero",
+    "truncated submission remains separate and fails delivery",
+    "completed manual review enables strict pass",
+    "percent-to-ratio normalization"
+  ],
+  "passed": true
+}

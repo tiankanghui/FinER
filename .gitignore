@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+outputs/
+downloaded/
+*.log
+*.pem
+*.key
+id_ed25519*
+github_known_hosts

@@ -1,0 +1,745 @@
+{
+  "source_files": {
+    "finer/engine/common/corporate_metrics.py": {
+      "source": "harnesses/finance_evidence_v58/corporate_metrics.py",
+      "sha256": "e815694c3cc3311570bcf012b59992ac223a763ec6642e0a860415b092931e79",
+      "packaged_sha256": "e815694c3cc3311570bcf012b59992ac223a763ec6642e0a860415b092931e79"
+    },
+    "finer/engine/common/dialogue_scope.py": {
+      "source": "harnesses/finance_evidence_v58/dialogue_scope.py",
+      "sha256": "d6c281b0f995572b4ea4b4d16cfef53918cfd33bc3b19583df6759ba58817826",
+      "packaged_sha256": "d6c281b0f995572b4ea4b4d16cfef53918cfd33bc3b19583df6759ba58817826"
+    },
+    "finer/engine/common/enterprise_multiple.py": {
+      "source": "harnesses/finance_evidence_v58/enterprise_multiple.py",
+      "sha256": "fae362c5f6a8beaed266be6b00f00839fda9b88716d9fe8814c9d9c8ac6b220f",
+      "packaged_sha256": "fae362c5f6a8beaed266be6b00f00839fda9b88716d9fe8814c9d9c8ac6b220f"
+    },
+    "tests/engine/enterprise_tests.py": {
+      "source": "harnesses/finance_evidence_v58/enterprise_tests.py",
+      "sha256": "bf5506e4576bf4a59ed3b2829b5fab49ce835f3e3e14924cb6eb87bc5e57cee0",
+      "packaged_sha256": "bf5506e4576bf4a59ed3b2829b5fab49ce835f3e3e14924cb6eb87bc5e57cee0"
+    },
+    "finer/engine/common/financial_tools.py": {
+      "source": "harnesses/finance_evidence_v58/financial_tools.py",
+      "sha256": "f1f8d86b93ebed184c539d18d1d21cf8bc0d76e2df0cd50799b7a5d7e61f6c68",
+      "packaged_sha256": "f1f8d86b93ebed184c539d18d1d21cf8bc0d76e2df0cd50799b7a5d7e61f6c68"
+    },
+    "finer/engine/common/format_protocols.py": {
+      "source": "harnesses/finance_evidence_v58/format_protocols.py",
+      "sha256": "5bd3e72d5ea25d200a8e855ae80ad3331851b8f1a8d4aef484100bc611a1b1e7",
+      "packaged_sha256": "5bd3e72d5ea25d200a8e855ae80ad3331851b8f1a8d4aef484100bc611a1b1e7"
+    },
+    "tests/engine/format_tests.py": {
+      "source": "harnesses/finance_evidence_v58/format_tests.py",
+      "sha256": "d14237d0d46f065665d346e814fcd6ab18dcfcc8e256e2464d8d04c12c9a67d6",
+      "packaged_sha256": "d14237d0d46f065665d346e814fcd6ab18dcfcc8e256e2464d8d04c12c9a67d6"
+    },
+    "tests/engine/period_tests.py": {
+      "source": "harnesses/finance_evidence_v58/period_tests.py",
+      "sha256": "27b6162315a7f62b0e280cd583ac26812acdc8d219caf4870a38679bcd0ffa16",
+      "packaged_sha256": "27b6162315a7f62b0e280cd583ac26812acdc8d219caf4870a38679bcd0ffa16"
+    },
+    "finer/engine/common/program_protocols.py": {
+      "source": "harnesses/finance_evidence_v58/program_protocols.py",
+      "sha256": "716f71a8fa26e96462e01f74a1957456bc3c5d3950596d919ae408a45acdb678",
+      "packaged_sha256": "716f71a8fa26e96462e01f74a1957456bc3c5d3950596d919ae408a45acdb678"
+    },
+    "tests/engine/protocol_scope_tests.py": {
+      "source": "harnesses/finance_evidence_v58/protocol_scope_tests.py",
+      "sha256": "980d5f604199ddc413d6dc838965c4fb39db7e7c0161e7db54251a7317b804bb",
+      "packaged_sha256": "980d5f604199ddc413d6dc838965c4fb39db7e7c0161e7db54251a7317b804bb"
+    },
+    "finer/engine/common/quarter_comparisons.py": {
+      "source": "harnesses/finance_evidence_v58/quarter_comparisons.py",
+      "sha256": "0f38d033ab915886ddd5c31438a53d953fb6e49482574c34e13a18ed310ae494",
+      "packaged_sha256": "0f38d033ab915886ddd5c31438a53d953fb6e49482574c34e13a18ed310ae494"
+    },
+    "tests/engine/quarter_tests.py": {
+      "source": "harnesses/finance_evidence_v58/quarter_tests.py",
+      "sha256": "4bd377bc2b292f951ab9bb2b64ec57c821fc5a22746e0579f27c0d394ee9ff44",
+      "packaged_sha256": "4bd377bc2b292f951ab9bb2b64ec57c821fc5a22746e0579f27c0d394ee9ff44"
+    },
+    "tests/engine/record_tests.py": {
+      "source": "harnesses/finance_evidence_v58/record_tests.py",
+      "sha256": "96ba7988e31e3a338db6e5e374cfc0a0866f88d5d0fa54a53286185c4df55f3f",
+      "packaged_sha256": "96ba7988e31e3a338db6e5e374cfc0a0866f88d5d0fa54a53286185c4df55f3f"
+    },
+    "tests/engine/repair_tests.py": {
+      "source": "harnesses/finance_evidence_v58/repair_tests.py",
+      "sha256": "5de7286c8834b3492155241c0a9a0dfdbd9d0052c4611a1f3b8c1b36be46e43b",
+      "packaged_sha256": "5de7286c8834b3492155241c0a9a0dfdbd9d0052c4611a1f3b8c1b36be46e43b"
+    },
+    "finer/engine/common/report_calculations.py": {
+      "source": "harnesses/finance_evidence_v58/report_calculations.py",
+      "sha256": "6db7215a8ab9e28d70e322a1aa7cfe4e4ee5ce9a8dbf5ffc3827831e712f083b",
+      "packaged_sha256": "6db7215a8ab9e28d70e322a1aa7cfe4e4ee5ce9a8dbf5ffc3827831e712f083b"
+    },
+    "finer/engine/common/report_portfolios.py": {
+      "source": "harnesses/finance_evidence_v58/report_portfolios.py",
+      "sha256": "048cc5202c65d3f8014ad8ae8ab329633b95cceb03a214a6e7b74b40fa822d85",
+      "packaged_sha256": "048cc5202c65d3f8014ad8ae8ab329633b95cceb03a214a6e7b74b40fa822d85"
+    },
+    "tests/engine/semantic_tests.py": {
+      "source": "harnesses/finance_evidence_v58/semantic_tests.py",
+      "sha256": "0dea36a3b1c300e5beec23754b2840ed0ea9fe02b6966d50e5cb2d8adab659db",
+      "packaged_sha256": "0dea36a3b1c300e5beec23754b2840ed0ea9fe02b6966d50e5cb2d8adab659db"
+    },
+    "finer/engine/common/source_periods.py": {
+      "source": "harnesses/finance_evidence_v58/source_periods.py",
+      "sha256": "3d14c1a65631186731bab8a1879990d1ffac4531ecc8c9c67e4d45338fed0b41",
+      "packaged_sha256": "3d14c1a65631186731bab8a1879990d1ffac4531ecc8c9c67e4d45338fed0b41"
+    },
+    "tests/engine/source_scale_tests.py": {
+      "source": "harnesses/finance_evidence_v58/source_scale_tests.py",
+      "sha256": "c5ef6be56c53a8be7aafdff856332ce4f98c1c625a09c0283d9c50b7805f6dfa",
+      "packaged_sha256": "c5ef6be56c53a8be7aafdff856332ce4f98c1c625a09c0283d9c50b7805f6dfa"
+    },
+    "finer/engine/common/source_scales.py": {
+      "source": "harnesses/finance_evidence_v58/source_scales.py",
+      "sha256": "f8c61f0319c5cdc644363c08a84b5c0ca1561b70b7e4e4021c643218c3584d11",
+      "packaged_sha256": "f8c61f0319c5cdc644363c08a84b5c0ca1561b70b7e4e4021c643218c3584d11"
+    },
+    "finer/engine/common/source_semantics.py": {
+      "source": "harnesses/finance_evidence_v58/source_semantics.py",
+      "sha256": "2aa1e2f20e95a3dbd2a552447fceb10b7eeb7b9f9b82033fa6a2e7b6d8cae477",
+      "packaged_sha256": "2aa1e2f20e95a3dbd2a552447fceb10b7eeb7b9f9b82033fa6a2e7b6d8cae477"
+    },
+    "tests/engine/targeted_tests.py": {
+      "source": "harnesses/finance_evidence_v58/targeted_tests.py",
+      "sha256": "0f94e79b55d79f31ce9384dd9732b206b7b8b5ca8c3a1861a50a6d92b3325a14",
+      "packaged_sha256": "0f94e79b55d79f31ce9384dd9732b206b7b8b5ca8c3a1861a50a6d92b3325a14"
+    },
+    "tests/engine/tests.py": {
+      "source": "harnesses/finance_evidence_v58/tests.py",
+      "sha256": "d22451947d7e2aee93759abbaa606c905611c1c2eb5d266b10d7791b8e6038a3",
+      "packaged_sha256": "d22451947d7e2aee93759abbaa606c905611c1c2eb5d266b10d7791b8e6038a3"
+    },
+    "finer/engine/profiles/public/harness.py": {
+      "source": "harnesses/finance_evidence_v57/harness.py",
+      "sha256": "e1d64d332548a52003ea5119b03e6a69e7ccffa04cf228ede2cfacdee343f239",
+      "packaged_sha256": "e1d64d332548a52003ea5119b03e6a69e7ccffa04cf228ede2cfacdee343f239"
+    },
+    "finer/engine/profiles/public/report_documents.py": {
+      "source": "harnesses/finance_evidence_v57/report_documents.py",
+      "sha256": "efdc4b20e9078fb0aac62e48eeba8704ce9b36ccbc8a8dadd91fda0b0027e09e",
+      "packaged_sha256": "efdc4b20e9078fb0aac62e48eeba8704ce9b36ccbc8a8dadd91fda0b0027e09e"
+    },
+    "finer/engine/profiles/course/harness.py": {
+      "source": "harnesses/finance_evidence_v58/harness.py",
+      "sha256": "2d9931577ffed0593d2853388bc4434c027a38657e7b53669b008cee3ec2f499",
+      "packaged_sha256": "2d9931577ffed0593d2853388bc4434c027a38657e7b53669b008cee3ec2f499"
+    },
+    "finer/engine/profiles/course/report_documents.py": {
+      "source": "harnesses/finance_evidence_v58/report_documents.py",
+      "sha256": "a70e771846bb660d434dbfc495f6df63cdfd287c3a1cafd87bd8c719143bcc50",
+      "packaged_sha256": "a70e771846bb660d434dbfc495f6df63cdfd287c3a1cafd87bd8c719143bcc50"
+    },
+    "finer/format_baseline.py": {
+      "source": "harnesses/finance_qa_format_baseline_v1/harness.py",
+      "sha256": "4e59c1fbdcb685da6644e26f6a283170046f04579ab7a5920b0248ed33b5ec29",
+      "packaged_sha256": "4e59c1fbdcb685da6644e26f6a283170046f04579ab7a5920b0248ed33b5ec29"
+    },
+    "benchmarks/course/finchartread_real/questions.jsonl": {
+      "source": "data/classmates/FinChartRead_Real_30/FinChartRead_Real_30_questions.jsonl",
+      "sha256": "4596d84c839b3216b8f892fff0b3040c0ff2ce93f47f6639b82a12137c2016da",
+      "packaged_sha256": "4596d84c839b3216b8f892fff0b3040c0ff2ce93f47f6639b82a12137c2016da"
+    },
+    "benchmarks/course/finchartread_real/answer_key.jsonl": {
+      "source": "data/classmates/FinChartRead_Real_30/FinChartRead_Real_30_answer_key.jsonl",
+      "sha256": "824fb7e14c7acaae2d0771159607c0ecc7b569093494d02d718bb8aa420189de",
+      "packaged_sha256": "824fb7e14c7acaae2d0771159607c0ecc7b569093494d02d718bb8aa420189de"
+    },
+    "benchmarks/course/finchartread_real/evidence.json": {
+      "source": "data/classmates/FinChartRead_Real_30/FinChartRead_Real_30_evidence.json",
+      "sha256": "6cf9d5c215a3075c14f16a5f9483198f7594b16ee06c24bcb7e83d78f9bd1157",
+      "packaged_sha256": "6cf9d5c215a3075c14f16a5f9483198f7594b16ee06c24bcb7e83d78f9bd1157"
+    },
+    "benchmarks/course/finchartread_real/instruction.txt": {
+      "source": "data/classmates/FinChartRead_Real_30/FinChartRead_Real_30_model_instruction.txt",
+      "sha256": "803de356686214a69804716362f03f6f087626115bf42f71ae5fe6124d996c06",
+      "packaged_sha256": "803de356686214a69804716362f03f6f087626115bf42f71ae5fe6124d996c06"
+    },
+    "benchmarks/course/finchartread_real/score.py": {
+      "source": "data/classmates/FinChartRead_Real_30/score_FinChartRead_real.py",
+      "sha256": "e37ee4ff71aa8234e11e8821e4337185c39b219a30844464136fd7ef0761ae9a",
+      "packaged_sha256": "7ce4c7a06ef201b4a7875335b5d71d97d45bc1459aba84e8a3336f9164d7bd04"
+    },
+    "benchmarks/course/finchartread_real/items/Q001/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q001/chart.png",
+      "sha256": "555e8c50a913c4514ae8728705729189382a1abbc9074251a18875d2d3403269",
+      "packaged_sha256": "555e8c50a913c4514ae8728705729189382a1abbc9074251a18875d2d3403269"
+    },
+    "benchmarks/course/finchartread_real/items/Q001/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q001/excerpt.pdf",
+      "sha256": "4c8d0af8900dbe24f8d6ddf988973cd5f183053565c28d8b61ceff64520aa4a4",
+      "packaged_sha256": "4c8d0af8900dbe24f8d6ddf988973cd5f183053565c28d8b61ceff64520aa4a4"
+    },
+    "benchmarks/course/finchartread_real/items/Q001/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q001/table.csv",
+      "sha256": "08851186df46ce4e29641c5a5122789a83008eeee2f5e3e90272ab58df432cd6",
+      "packaged_sha256": "08851186df46ce4e29641c5a5122789a83008eeee2f5e3e90272ab58df432cd6"
+    },
+    "benchmarks/course/finchartread_real/items/Q002/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q002/chart.png",
+      "sha256": "c2d1b0d502976ebab286a90b52de4982455a6dfc268b35d5879851e2d2cc5002",
+      "packaged_sha256": "c2d1b0d502976ebab286a90b52de4982455a6dfc268b35d5879851e2d2cc5002"
+    },
+    "benchmarks/course/finchartread_real/items/Q002/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q002/excerpt.pdf",
+      "sha256": "e4d635c7ea5f941fef79a409249c47a992a86e8f71ca79311fdf7f6251192efe",
+      "packaged_sha256": "e4d635c7ea5f941fef79a409249c47a992a86e8f71ca79311fdf7f6251192efe"
+    },
+    "benchmarks/course/finchartread_real/items/Q002/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q002/table.csv",
+      "sha256": "1ea15994c34ca45552df6d4b879e41c2a94f3758b13306698d23ca171180411c",
+      "packaged_sha256": "1ea15994c34ca45552df6d4b879e41c2a94f3758b13306698d23ca171180411c"
+    },
+    "benchmarks/course/finchartread_real/items/Q003/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q003/chart.png",
+      "sha256": "c2f4632f9e7d8c98ef0fefb9686c19e77a1d583146f6c1359ad6aeb2b728c0a0",
+      "packaged_sha256": "c2f4632f9e7d8c98ef0fefb9686c19e77a1d583146f6c1359ad6aeb2b728c0a0"
+    },
+    "benchmarks/course/finchartread_real/items/Q003/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q003/excerpt.pdf",
+      "sha256": "9af139853d1c25c826d1d6f044d76e9a5f96b7bd595f5aea194cc252ab93e08d",
+      "packaged_sha256": "9af139853d1c25c826d1d6f044d76e9a5f96b7bd595f5aea194cc252ab93e08d"
+    },
+    "benchmarks/course/finchartread_real/items/Q003/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q003/table.csv",
+      "sha256": "1dfe88436959fe7966a3d1bc691e81517a82c0c2fce69cc7f2713341be063f5d",
+      "packaged_sha256": "1dfe88436959fe7966a3d1bc691e81517a82c0c2fce69cc7f2713341be063f5d"
+    },
+    "benchmarks/course/finchartread_real/items/Q004/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q004/chart.png",
+      "sha256": "33c55e5f15fba9ecb95a44a7d54a372545391845cdab1e45fbef2a5e0df4a13a",
+      "packaged_sha256": "33c55e5f15fba9ecb95a44a7d54a372545391845cdab1e45fbef2a5e0df4a13a"
+    },
+    "benchmarks/course/finchartread_real/items/Q004/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q004/excerpt.pdf",
+      "sha256": "8c5151188e128852bfe028f5a54776e5eb27cf9297257bedbb3f4ece46c756e2",
+      "packaged_sha256": "8c5151188e128852bfe028f5a54776e5eb27cf9297257bedbb3f4ece46c756e2"
+    },
+    "benchmarks/course/finchartread_real/items/Q004/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q004/table.csv",
+      "sha256": "4d121a4b7c0a7690ed5e857a673a011e026c3b7ff1f6bc0f971d4914c6e4f304",
+      "packaged_sha256": "4d121a4b7c0a7690ed5e857a673a011e026c3b7ff1f6bc0f971d4914c6e4f304"
+    },
+    "benchmarks/course/finchartread_real/items/Q005/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q005/chart.png",
+      "sha256": "b53e1ff5b74a49e0dc2213ab39a83f48d319c12483462280ee0d5694a630d5bc",
+      "packaged_sha256": "b53e1ff5b74a49e0dc2213ab39a83f48d319c12483462280ee0d5694a630d5bc"
+    },
+    "benchmarks/course/finchartread_real/items/Q005/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q005/excerpt.pdf",
+      "sha256": "3a52c0814da3dd828715e5b1c5fad6b5700d9c8645a69033a0bb142d59e722af",
+      "packaged_sha256": "3a52c0814da3dd828715e5b1c5fad6b5700d9c8645a69033a0bb142d59e722af"
+    },
+    "benchmarks/course/finchartread_real/items/Q005/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q005/table.csv",
+      "sha256": "e88d673112cb655cea47816915592ca11e8516fcead347e8f86bb55c68e4fc33",
+      "packaged_sha256": "e88d673112cb655cea47816915592ca11e8516fcead347e8f86bb55c68e4fc33"
+    },
+    "benchmarks/course/finchartread_real/items/Q006/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q006/chart.png",
+      "sha256": "f0ba81cdc4546430bd9cde7734369fcb3b1802a3cc9b3f962a651b1482f2c881",
+      "packaged_sha256": "f0ba81cdc4546430bd9cde7734369fcb3b1802a3cc9b3f962a651b1482f2c881"
+    },
+    "benchmarks/course/finchartread_real/items/Q006/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q006/excerpt.pdf",
+      "sha256": "66c1599c5d77e4d6442745273dbfc8a535f5bf83c43e771a1d2f4b094f69e5c8",
+      "packaged_sha256": "66c1599c5d77e4d6442745273dbfc8a535f5bf83c43e771a1d2f4b094f69e5c8"
+    },
+    "benchmarks/course/finchartread_real/items/Q006/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q006/table.csv",
+      "sha256": "0e171b5cf1ab2db680c4dbb63c3a575db56eb58bbc4e066e6d3fc192ed4929c8",
+      "packaged_sha256": "0e171b5cf1ab2db680c4dbb63c3a575db56eb58bbc4e066e6d3fc192ed4929c8"
+    },
+    "benchmarks/course/finchartread_real/items/Q007/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q007/chart.png",
+      "sha256": "63953fb3c7d6f389508517ad656f6b8efd7faa3aefa924dd1f256745327f1ddf",
+      "packaged_sha256": "63953fb3c7d6f389508517ad656f6b8efd7faa3aefa924dd1f256745327f1ddf"
+    },
+    "benchmarks/course/finchartread_real/items/Q007/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q007/excerpt.pdf",
+      "sha256": "dad01975af6d1ada5277b10800d63e7e471d97706f67ff724dc4eb3f67abdb75",
+      "packaged_sha256": "dad01975af6d1ada5277b10800d63e7e471d97706f67ff724dc4eb3f67abdb75"
+    },
+    "benchmarks/course/finchartread_real/items/Q007/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q007/table.csv",
+      "sha256": "94255a321993294192d9214fcb80eb89b2d29835e97765ca0bd1d59f23b66fbe",
+      "packaged_sha256": "94255a321993294192d9214fcb80eb89b2d29835e97765ca0bd1d59f23b66fbe"
+    },
+    "benchmarks/course/finchartread_real/items/Q008/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q008/chart.png",
+      "sha256": "ce4e37723b604b36ca620d933670e449d5aa72277210e14881b952f2c9f8d61f",
+      "packaged_sha256": "ce4e37723b604b36ca620d933670e449d5aa72277210e14881b952f2c9f8d61f"
+    },
+    "benchmarks/course/finchartread_real/items/Q008/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q008/excerpt.pdf",
+      "sha256": "504cfe0d7ee1972ec46666c391cc5cc0e62544d4e7e0edb7dabd63e4ce7b8e07",
+      "packaged_sha256": "504cfe0d7ee1972ec46666c391cc5cc0e62544d4e7e0edb7dabd63e4ce7b8e07"
+    },
+    "benchmarks/course/finchartread_real/items/Q008/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q008/table.csv",
+      "sha256": "1d6e84736a702f214e6a9f32da6c984b3e05fb74b1677bd5b844dcbe6944dddf",
+      "packaged_sha256": "1d6e84736a702f214e6a9f32da6c984b3e05fb74b1677bd5b844dcbe6944dddf"
+    },
+    "benchmarks/course/finchartread_real/items/Q009/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q009/chart.png",
+      "sha256": "227262ec70dac423ea73d0f1aeae33e5db66b2c7242a77f79bfccd75002ae3cc",
+      "packaged_sha256": "227262ec70dac423ea73d0f1aeae33e5db66b2c7242a77f79bfccd75002ae3cc"
+    },
+    "benchmarks/course/finchartread_real/items/Q009/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q009/excerpt.pdf",
+      "sha256": "9f94a3e94d5d7c90323c563fde0c43238bb9a80b7f33fa95d3569514d01a029d",
+      "packaged_sha256": "9f94a3e94d5d7c90323c563fde0c43238bb9a80b7f33fa95d3569514d01a029d"
+    },
+    "benchmarks/course/finchartread_real/items/Q009/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q009/table.csv",
+      "sha256": "f59440995e15cfec47b643df2f54191edd05b9910cd5895bc0553a9aecd57a31",
+      "packaged_sha256": "f59440995e15cfec47b643df2f54191edd05b9910cd5895bc0553a9aecd57a31"
+    },
+    "benchmarks/course/finchartread_real/items/Q010/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q010/chart.png",
+      "sha256": "635c7181f29590250f67fcb5562558176a958acd94c68633756c9682dd180657",
+      "packaged_sha256": "635c7181f29590250f67fcb5562558176a958acd94c68633756c9682dd180657"
+    },
+    "benchmarks/course/finchartread_real/items/Q010/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q010/excerpt.pdf",
+      "sha256": "03361efa044ed74fff0b06c03c54bddaee773b3e3f91d161a1ae4073f2533df0",
+      "packaged_sha256": "03361efa044ed74fff0b06c03c54bddaee773b3e3f91d161a1ae4073f2533df0"
+    },
+    "benchmarks/course/finchartread_real/items/Q010/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q010/table.csv",
+      "sha256": "2c3d8fc901c49b5a5ba1bfa84f74336870bc4ef9d8be944ddc6f8067216b5e2c",
+      "packaged_sha256": "2c3d8fc901c49b5a5ba1bfa84f74336870bc4ef9d8be944ddc6f8067216b5e2c"
+    },
+    "benchmarks/course/finchartread_real/items/Q011/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q011/chart.png",
+      "sha256": "b53e1ff5b74a49e0dc2213ab39a83f48d319c12483462280ee0d5694a630d5bc",
+      "packaged_sha256": "b53e1ff5b74a49e0dc2213ab39a83f48d319c12483462280ee0d5694a630d5bc"
+    },
+    "benchmarks/course/finchartread_real/items/Q011/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q011/excerpt.pdf",
+      "sha256": "4818e3c66dd18e005f1a1d4c3aa9832c58bb3028b69bdaaef96fd60c8b720b84",
+      "packaged_sha256": "4818e3c66dd18e005f1a1d4c3aa9832c58bb3028b69bdaaef96fd60c8b720b84"
+    },
+    "benchmarks/course/finchartread_real/items/Q011/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q011/table.csv",
+      "sha256": "d8cba73b7a60703dea18d12b240bba35a8421b8c6a0c66226ebe1f0d7f5b3f1a",
+      "packaged_sha256": "d8cba73b7a60703dea18d12b240bba35a8421b8c6a0c66226ebe1f0d7f5b3f1a"
+    },
+    "benchmarks/course/finchartread_real/items/Q012/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q012/chart.png",
+      "sha256": "a78fb095a3f6edcb1086d1d3976477e9442d5bda9eb55062dbf2769bb46cd07e",
+      "packaged_sha256": "a78fb095a3f6edcb1086d1d3976477e9442d5bda9eb55062dbf2769bb46cd07e"
+    },
+    "benchmarks/course/finchartread_real/items/Q012/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q012/excerpt.pdf",
+      "sha256": "cff94c2ac758e629d936c82af47e0b10b43e472a16d3669a8480ce21ce9601bf",
+      "packaged_sha256": "cff94c2ac758e629d936c82af47e0b10b43e472a16d3669a8480ce21ce9601bf"
+    },
+    "benchmarks/course/finchartread_real/items/Q012/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q012/table.csv",
+      "sha256": "06e733ecac32dc65fbd44190d13e8253f80db7747e8cad2df4acd7debc64a370",
+      "packaged_sha256": "06e733ecac32dc65fbd44190d13e8253f80db7747e8cad2df4acd7debc64a370"
+    },
+    "benchmarks/course/finchartread_real/items/Q013/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q013/chart.png",
+      "sha256": "94cd7e1b56e1eea7454e3d7895c87ac39a48d7843fc11d0ca91ddddd2093eb86",
+      "packaged_sha256": "94cd7e1b56e1eea7454e3d7895c87ac39a48d7843fc11d0ca91ddddd2093eb86"
+    },
+    "benchmarks/course/finchartread_real/items/Q013/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q013/excerpt.pdf",
+      "sha256": "a74740111b4eded4ef2fe0a8e1e20d007a541be32a57f6b63c9c20893d7725a0",
+      "packaged_sha256": "a74740111b4eded4ef2fe0a8e1e20d007a541be32a57f6b63c9c20893d7725a0"
+    },
+    "benchmarks/course/finchartread_real/items/Q013/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q013/table.csv",
+      "sha256": "3860e56cea472377d22ec3e7611e609262455e9d3d7d3a7d3f6f952f814546c0",
+      "packaged_sha256": "3860e56cea472377d22ec3e7611e609262455e9d3d7d3a7d3f6f952f814546c0"
+    },
+    "benchmarks/course/finchartread_real/items/Q014/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q014/chart.png",
+      "sha256": "26a43e49f3b9970328985328e54302d9601b5cb4d59a31db0804ccc8f9674f74",
+      "packaged_sha256": "26a43e49f3b9970328985328e54302d9601b5cb4d59a31db0804ccc8f9674f74"
+    },
+    "benchmarks/course/finchartread_real/items/Q014/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q014/excerpt.pdf",
+      "sha256": "6ae75b90d0fe1fee0fdbc6a27b4f974a1ac9d0f848feeb3d813df4b3adf93b3b",
+      "packaged_sha256": "6ae75b90d0fe1fee0fdbc6a27b4f974a1ac9d0f848feeb3d813df4b3adf93b3b"
+    },
+    "benchmarks/course/finchartread_real/items/Q014/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q014/table.csv",
+      "sha256": "8c2cc73e8c24a3a8a2c7556e4c781bba5b36949ce6e18be4e34cda4a782bb921",
+      "packaged_sha256": "8c2cc73e8c24a3a8a2c7556e4c781bba5b36949ce6e18be4e34cda4a782bb921"
+    },
+    "benchmarks/course/finchartread_real/items/Q015/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q015/chart.png",
+      "sha256": "227262ec70dac423ea73d0f1aeae33e5db66b2c7242a77f79bfccd75002ae3cc",
+      "packaged_sha256": "227262ec70dac423ea73d0f1aeae33e5db66b2c7242a77f79bfccd75002ae3cc"
+    },
+    "benchmarks/course/finchartread_real/items/Q015/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q015/excerpt.pdf",
+      "sha256": "9f94a3e94d5d7c90323c563fde0c43238bb9a80b7f33fa95d3569514d01a029d",
+      "packaged_sha256": "9f94a3e94d5d7c90323c563fde0c43238bb9a80b7f33fa95d3569514d01a029d"
+    },
+    "benchmarks/course/finchartread_real/items/Q015/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q015/table.csv",
+      "sha256": "977ffe8beb00d765650f015f65e18e1e33ee31a0e5e881d47ccaa46b95d618c9",
+      "packaged_sha256": "977ffe8beb00d765650f015f65e18e1e33ee31a0e5e881d47ccaa46b95d618c9"
+    },
+    "benchmarks/course/finchartread_real/items/Q016/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q016/chart.png",
+      "sha256": "f0ba81cdc4546430bd9cde7734369fcb3b1802a3cc9b3f962a651b1482f2c881",
+      "packaged_sha256": "f0ba81cdc4546430bd9cde7734369fcb3b1802a3cc9b3f962a651b1482f2c881"
+    },
+    "benchmarks/course/finchartread_real/items/Q016/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q016/excerpt.pdf",
+      "sha256": "b07aa11b7d4808ecca03c3eebad2f70e41e50d885eab4e4add9e24adafb5b013",
+      "packaged_sha256": "b07aa11b7d4808ecca03c3eebad2f70e41e50d885eab4e4add9e24adafb5b013"
+    },
+    "benchmarks/course/finchartread_real/items/Q016/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q016/table.csv",
+      "sha256": "908e29ed8a20bca3800374e41f4e5f8607aecfc1fde2c7e1af6a53aecdd49dcb",
+      "packaged_sha256": "908e29ed8a20bca3800374e41f4e5f8607aecfc1fde2c7e1af6a53aecdd49dcb"
+    },
+    "benchmarks/course/finchartread_real/items/Q017/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q017/chart.png",
+      "sha256": "18df62a63a8672a68696d23ad7fa44d2e049ff3e44db88074a4783073230044d",
+      "packaged_sha256": "18df62a63a8672a68696d23ad7fa44d2e049ff3e44db88074a4783073230044d"
+    },
+    "benchmarks/course/finchartread_real/items/Q017/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q017/excerpt.pdf",
+      "sha256": "533899c7e1f185bad23bb09ee2c745ed1dfa8dfa04740260a32778d83eddaf57",
+      "packaged_sha256": "533899c7e1f185bad23bb09ee2c745ed1dfa8dfa04740260a32778d83eddaf57"
+    },
+    "benchmarks/course/finchartread_real/items/Q017/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q017/table.csv",
+      "sha256": "0314e5f07b4b667a4b75e7100ba8253d1bb1032732f1fad70c11b2a75983582e",
+      "packaged_sha256": "0314e5f07b4b667a4b75e7100ba8253d1bb1032732f1fad70c11b2a75983582e"
+    },
+    "benchmarks/course/finchartread_real/items/Q018/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q018/chart.png",
+      "sha256": "c2f4632f9e7d8c98ef0fefb9686c19e77a1d583146f6c1359ad6aeb2b728c0a0",
+      "packaged_sha256": "c2f4632f9e7d8c98ef0fefb9686c19e77a1d583146f6c1359ad6aeb2b728c0a0"
+    },
+    "benchmarks/course/finchartread_real/items/Q018/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q018/excerpt.pdf",
+      "sha256": "83bbd34c5161970518abb93fe4517824098af6af7e5f1423a62d1790681e51cf",
+      "packaged_sha256": "83bbd34c5161970518abb93fe4517824098af6af7e5f1423a62d1790681e51cf"
+    },
+    "benchmarks/course/finchartread_real/items/Q018/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q018/table.csv",
+      "sha256": "c7c3f2d36b3ec620a32086ac3d26e35ca9fe95e3724281c6033a7104ad75d3e2",
+      "packaged_sha256": "c7c3f2d36b3ec620a32086ac3d26e35ca9fe95e3724281c6033a7104ad75d3e2"
+    },
+    "benchmarks/course/finchartread_real/items/Q019/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q019/chart.png",
+      "sha256": "ce4e37723b604b36ca620d933670e449d5aa72277210e14881b952f2c9f8d61f",
+      "packaged_sha256": "ce4e37723b604b36ca620d933670e449d5aa72277210e14881b952f2c9f8d61f"
+    },
+    "benchmarks/course/finchartread_real/items/Q019/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q019/excerpt.pdf",
+      "sha256": "fe836bff37fc93587bc0c161cffdc7643c340ab78d18d3c702b17a1b108a84d9",
+      "packaged_sha256": "fe836bff37fc93587bc0c161cffdc7643c340ab78d18d3c702b17a1b108a84d9"
+    },
+    "benchmarks/course/finchartread_real/items/Q019/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q019/table.csv",
+      "sha256": "1d6e84736a702f214e6a9f32da6c984b3e05fb74b1677bd5b844dcbe6944dddf",
+      "packaged_sha256": "1d6e84736a702f214e6a9f32da6c984b3e05fb74b1677bd5b844dcbe6944dddf"
+    },
+    "benchmarks/course/finchartread_real/items/Q020/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q020/chart.png",
+      "sha256": "4f8119a78ea27546e674140af51cb262f9b3f435965ae620135f20937549809c",
+      "packaged_sha256": "4f8119a78ea27546e674140af51cb262f9b3f435965ae620135f20937549809c"
+    },
+    "benchmarks/course/finchartread_real/items/Q020/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q020/excerpt.pdf",
+      "sha256": "4c8d0af8900dbe24f8d6ddf988973cd5f183053565c28d8b61ceff64520aa4a4",
+      "packaged_sha256": "4c8d0af8900dbe24f8d6ddf988973cd5f183053565c28d8b61ceff64520aa4a4"
+    },
+    "benchmarks/course/finchartread_real/items/Q020/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q020/table.csv",
+      "sha256": "0cc3628864f2e2307d4815408abf1ab3e2e2ff1e6208110fb79401b3faaaa5ff",
+      "packaged_sha256": "0cc3628864f2e2307d4815408abf1ab3e2e2ff1e6208110fb79401b3faaaa5ff"
+    },
+    "benchmarks/course/finchartread_real/items/Q021/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q021/chart.png",
+      "sha256": "c2d1b0d502976ebab286a90b52de4982455a6dfc268b35d5879851e2d2cc5002",
+      "packaged_sha256": "c2d1b0d502976ebab286a90b52de4982455a6dfc268b35d5879851e2d2cc5002"
+    },
+    "benchmarks/course/finchartread_real/items/Q021/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q021/excerpt.pdf",
+      "sha256": "e4d635c7ea5f941fef79a409249c47a992a86e8f71ca79311fdf7f6251192efe",
+      "packaged_sha256": "e4d635c7ea5f941fef79a409249c47a992a86e8f71ca79311fdf7f6251192efe"
+    },
+    "benchmarks/course/finchartread_real/items/Q021/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q021/table.csv",
+      "sha256": "f79df34ab92754071ffb9d00f422ff21c4c312306e3c23fe63964f19128b533f",
+      "packaged_sha256": "f79df34ab92754071ffb9d00f422ff21c4c312306e3c23fe63964f19128b533f"
+    },
+    "benchmarks/course/finchartread_real/items/Q022/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q022/chart.png",
+      "sha256": "33c55e5f15fba9ecb95a44a7d54a372545391845cdab1e45fbef2a5e0df4a13a",
+      "packaged_sha256": "33c55e5f15fba9ecb95a44a7d54a372545391845cdab1e45fbef2a5e0df4a13a"
+    },
+    "benchmarks/course/finchartread_real/items/Q022/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q022/excerpt.pdf",
+      "sha256": "8c5151188e128852bfe028f5a54776e5eb27cf9297257bedbb3f4ece46c756e2",
+      "packaged_sha256": "8c5151188e128852bfe028f5a54776e5eb27cf9297257bedbb3f4ece46c756e2"
+    },
+    "benchmarks/course/finchartread_real/items/Q022/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q022/table.csv",
+      "sha256": "f4cbff633634ab67f29972785267154714eed285c56ffa567cd9fc6baa289314",
+      "packaged_sha256": "f4cbff633634ab67f29972785267154714eed285c56ffa567cd9fc6baa289314"
+    },
+    "benchmarks/course/finchartread_real/items/Q023/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q023/chart.png",
+      "sha256": "388e66e77b3a7dd93d657a6dd2e43642ea85ce468f0fcc1da2fcfdc1da137f00",
+      "packaged_sha256": "388e66e77b3a7dd93d657a6dd2e43642ea85ce468f0fcc1da2fcfdc1da137f00"
+    },
+    "benchmarks/course/finchartread_real/items/Q023/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q023/excerpt.pdf",
+      "sha256": "cff94c2ac758e629d936c82af47e0b10b43e472a16d3669a8480ce21ce9601bf",
+      "packaged_sha256": "cff94c2ac758e629d936c82af47e0b10b43e472a16d3669a8480ce21ce9601bf"
+    },
+    "benchmarks/course/finchartread_real/items/Q023/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q023/table.csv",
+      "sha256": "dd32418a444d35105caa80a5d4a642ccfd677a067345dc38fc7857fe58cb815e",
+      "packaged_sha256": "dd32418a444d35105caa80a5d4a642ccfd677a067345dc38fc7857fe58cb815e"
+    },
+    "benchmarks/course/finchartread_real/items/Q024/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q024/chart.png",
+      "sha256": "b8d88dc571a31fd10931cba854b8eb6e82bf0a863602c90a8fea3d6b361ef953",
+      "packaged_sha256": "b8d88dc571a31fd10931cba854b8eb6e82bf0a863602c90a8fea3d6b361ef953"
+    },
+    "benchmarks/course/finchartread_real/items/Q024/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q024/excerpt.pdf",
+      "sha256": "39b847399cdf18662d43c29b76b676724c3bd34173db7ec0ab2e600632c6edc0",
+      "packaged_sha256": "39b847399cdf18662d43c29b76b676724c3bd34173db7ec0ab2e600632c6edc0"
+    },
+    "benchmarks/course/finchartread_real/items/Q024/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q024/table.csv",
+      "sha256": "f5839ae9a2d8950fba08aa350efb80d00124486b4544da7524a9df828bb59d6b",
+      "packaged_sha256": "f5839ae9a2d8950fba08aa350efb80d00124486b4544da7524a9df828bb59d6b"
+    },
+    "benchmarks/course/finchartread_real/items/Q025/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q025/chart.png",
+      "sha256": "b8d88dc571a31fd10931cba854b8eb6e82bf0a863602c90a8fea3d6b361ef953",
+      "packaged_sha256": "b8d88dc571a31fd10931cba854b8eb6e82bf0a863602c90a8fea3d6b361ef953"
+    },
+    "benchmarks/course/finchartread_real/items/Q025/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q025/excerpt.pdf",
+      "sha256": "39b847399cdf18662d43c29b76b676724c3bd34173db7ec0ab2e600632c6edc0",
+      "packaged_sha256": "39b847399cdf18662d43c29b76b676724c3bd34173db7ec0ab2e600632c6edc0"
+    },
+    "benchmarks/course/finchartread_real/items/Q025/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q025/table.csv",
+      "sha256": "f5839ae9a2d8950fba08aa350efb80d00124486b4544da7524a9df828bb59d6b",
+      "packaged_sha256": "f5839ae9a2d8950fba08aa350efb80d00124486b4544da7524a9df828bb59d6b"
+    },
+    "benchmarks/course/finchartread_real/items/Q026/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q026/chart.png",
+      "sha256": "86042a4020a17fe7d1f71dbbb87cc00115bf1ac9eb716598fba38396710902fd",
+      "packaged_sha256": "86042a4020a17fe7d1f71dbbb87cc00115bf1ac9eb716598fba38396710902fd"
+    },
+    "benchmarks/course/finchartread_real/items/Q026/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q026/excerpt.pdf",
+      "sha256": "d11bd0702448fbdce9f7aa974d0653dd6763b808a54862448c03a8afef05da73",
+      "packaged_sha256": "d11bd0702448fbdce9f7aa974d0653dd6763b808a54862448c03a8afef05da73"
+    },
+    "benchmarks/course/finchartread_real/items/Q026/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q026/table.csv",
+      "sha256": "119ad60f6e533c07589d2e12b5013a3efd8ec2e66d462110510d3e7c3fd144e5",
+      "packaged_sha256": "119ad60f6e533c07589d2e12b5013a3efd8ec2e66d462110510d3e7c3fd144e5"
+    },
+    "benchmarks/course/finchartread_real/items/Q027/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q027/chart.png",
+      "sha256": "39b2507600b41970871fb39de3f9712291313957a50790853c73bffc6e603133",
+      "packaged_sha256": "39b2507600b41970871fb39de3f9712291313957a50790853c73bffc6e603133"
+    },
+    "benchmarks/course/finchartread_real/items/Q027/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q027/excerpt.pdf",
+      "sha256": "ca177cd7eaf31bed1fef1778c3d55e37c07d9dde74f5000c453f00e58a2f66ab",
+      "packaged_sha256": "ca177cd7eaf31bed1fef1778c3d55e37c07d9dde74f5000c453f00e58a2f66ab"
+    },
+    "benchmarks/course/finchartread_real/items/Q027/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q027/table.csv",
+      "sha256": "b4be7b9ddc9ef03adc7a39359b548bfdbdeef453cdda5a978835552fe892d5c5",
+      "packaged_sha256": "b4be7b9ddc9ef03adc7a39359b548bfdbdeef453cdda5a978835552fe892d5c5"
+    },
+    "benchmarks/course/finchartread_real/items/Q028/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q028/chart.png",
+      "sha256": "58d780753bcdf7c87ef535f9466d73acd4c61df052a0cc2e70cae926aca50f38",
+      "packaged_sha256": "58d780753bcdf7c87ef535f9466d73acd4c61df052a0cc2e70cae926aca50f38"
+    },
+    "benchmarks/course/finchartread_real/items/Q028/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q028/excerpt.pdf",
+      "sha256": "7546fc9eab64d78e13b7edc7107458c8408f0aa31e224cf32d4522eda1e73451",
+      "packaged_sha256": "7546fc9eab64d78e13b7edc7107458c8408f0aa31e224cf32d4522eda1e73451"
+    },
+    "benchmarks/course/finchartread_real/items/Q028/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q028/table.csv",
+      "sha256": "4a29dfb4e2583d0ad16443d7bdd7eb9fa4c1d60e3f93b8f34c80a967a6b77d98",
+      "packaged_sha256": "4a29dfb4e2583d0ad16443d7bdd7eb9fa4c1d60e3f93b8f34c80a967a6b77d98"
+    },
+    "benchmarks/course/finchartread_real/items/Q029/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q029/chart.png",
+      "sha256": "26a43e49f3b9970328985328e54302d9601b5cb4d59a31db0804ccc8f9674f74",
+      "packaged_sha256": "26a43e49f3b9970328985328e54302d9601b5cb4d59a31db0804ccc8f9674f74"
+    },
+    "benchmarks/course/finchartread_real/items/Q029/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q029/excerpt.pdf",
+      "sha256": "4f982841261ddcc7ee3fdc4bc5f4590ddbbeafd7b350908e876586c320f13cb0",
+      "packaged_sha256": "4f982841261ddcc7ee3fdc4bc5f4590ddbbeafd7b350908e876586c320f13cb0"
+    },
+    "benchmarks/course/finchartread_real/items/Q029/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q029/table.csv",
+      "sha256": "8c2cc73e8c24a3a8a2c7556e4c781bba5b36949ce6e18be4e34cda4a782bb921",
+      "packaged_sha256": "8c2cc73e8c24a3a8a2c7556e4c781bba5b36949ce6e18be4e34cda4a782bb921"
+    },
+    "benchmarks/course/finchartread_real/items/Q030/chart.png": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q030/chart.png",
+      "sha256": "94cd7e1b56e1eea7454e3d7895c87ac39a48d7843fc11d0ca91ddddd2093eb86",
+      "packaged_sha256": "94cd7e1b56e1eea7454e3d7895c87ac39a48d7843fc11d0ca91ddddd2093eb86"
+    },
+    "benchmarks/course/finchartread_real/items/Q030/excerpt.pdf": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q030/excerpt.pdf",
+      "sha256": "e93b8bcdfc132ac7f610a094f7d3d3148044de5e05b7fe930e9243b0fb2f82a5",
+      "packaged_sha256": "e93b8bcdfc132ac7f610a094f7d3d3148044de5e05b7fe930e9243b0fb2f82a5"
+    },
+    "benchmarks/course/finchartread_real/items/Q030/table.csv": {
+      "source": "data/classmates/FinChartRead_Real_30/items/Q030/table.csv",
+      "sha256": "4a48f724461c201e5ca8082c411e2c831e47007790cd4a72a5883f38dbff53b0",
+      "packaged_sha256": "4a48f724461c201e5ca8082c411e2c831e47007790cd4a72a5883f38dbff53b0"
+    },
+    "benchmarks/course/finchartread_real/sources.json": {
+      "source": "data/classmates/FinChartRead_Real_30/sources_verified.json",
+      "sha256": "58c59b539817b87e088293441f2dac36e267546410509314370de067f3f0f2ea",
+      "packaged_sha256": "58c59b539817b87e088293441f2dac36e267546410509314370de067f3f0f2ea"
+    },
+    "benchmarks/course/fintablereason/questions.jsonl": {
+      "source": "data/classmates/FinTableReason_30_v3/FinTableReason_30_v3_questions.jsonl",
+      "sha256": "0807fadc2c42d1971a793520c62c6f25ffb74b7b9a58d95f822455fc6305e7d2",
+      "packaged_sha256": "0807fadc2c42d1971a793520c62c6f25ffb74b7b9a58d95f822455fc6305e7d2"
+    },
+    "benchmarks/course/fintablereason/answer_key.jsonl": {
+      "source": "data/classmates/FinTableReason_30_v3/FinTableReason_30_v3_answer_key.jsonl",
+      "sha256": "16a9dc9a97fb960e35e13111f8d6b46c55608e5b72dd66f9c6b3fe9a869cb12e",
+      "packaged_sha256": "16a9dc9a97fb960e35e13111f8d6b46c55608e5b72dd66f9c6b3fe9a869cb12e"
+    },
+    "benchmarks/course/fintablereason/evidence.json": {
+      "source": "data/classmates/FinTableReason_30_v3/FinTableReason_30_v3_evidence.json",
+      "sha256": "4c81ab435d3752cbb9c37582348cab4bc5626f1505749d027b367a1b2334b304",
+      "packaged_sha256": "4c81ab435d3752cbb9c37582348cab4bc5626f1505749d027b367a1b2334b304"
+    },
+    "benchmarks/course/fintablereason/instruction.txt": {
+      "source": "data/classmates/FinTableReason_30_v3/FinTableReason_30_v3_model_instruction.txt",
+      "sha256": "c292219e683ab014a21b53e855e4c24f370c1b41521b8710fdd63d665ecf1e59",
+      "packaged_sha256": "c292219e683ab014a21b53e855e4c24f370c1b41521b8710fdd63d665ecf1e59"
+    },
+    "benchmarks/course/fintablereason/score.py": {
+      "source": "data/classmates/FinTableReason_30_v3/score_FinTableReason_v3.py",
+      "sha256": "478b7b8960435505c6d921121f9fa3982b2a13cc526d009d38d8edf305d3f572",
+      "packaged_sha256": "5b8d0cd4758b15d20d9ce16b4a4ff50750a6edecee6f68fd74f97c8764b46320"
+    },
+    "benchmarks/course/fintablereason/contexts/abf_hong_kong_bond_index_fund_annual_report_2024.txt": {
+      "source": "data/classmates/FinTableReason_30_v3/contexts/abf_hong_kong_bond_index_fund_annual_report_2024.txt",
+      "sha256": "e13bb8da964c80cdb94c1f6b27490a732d398bcadbda39bc1f4ef210910c46e9",
+      "packaged_sha256": "e13bb8da964c80cdb94c1f6b27490a732d398bcadbda39bc1f4ef210910c46e9"
+    },
+    "benchmarks/course/fintablereason/contexts/abf_pan_asia_bond_index_fund_annual_report_2024.txt": {
+      "source": "data/classmates/FinTableReason_30_v3/contexts/abf_pan_asia_bond_index_fund_annual_report_2024.txt",
+      "sha256": "98a7d50f9e5b06c98f57c522521f5fd8f5764d0f3b0fe35c487e1fccf2dbc346",
+      "packaged_sha256": "98a7d50f9e5b06c98f57c522521f5fd8f5764d0f3b0fe35c487e1fccf2dbc346"
+    },
+    "benchmarks/course/fintablereason/contexts/csop_etf_series_ofc_semi_annual_report_2024.txt": {
+      "source": "data/classmates/FinTableReason_30_v3/contexts/csop_etf_series_ofc_semi_annual_report_2024.txt",
+      "sha256": "4d693592581169b3e9d00c74bd22af63acc9498f3cf8390e20a494150cea3f1c",
+      "packaged_sha256": "4d693592581169b3e9d00c74bd22af63acc9498f3cf8390e20a494150cea3f1c"
+    },
+    "benchmarks/course/fintablereason/contexts/sbm_offshore_annual_report_2023_p208-211.txt": {
+      "source": "data/classmates/FinTableReason_30_v3/contexts/sbm_offshore_annual_report_2023_p208-211.txt",
+      "sha256": "bb4bc2b58ad6181a425926d431bd1ff22257afe96dde5f4bf0a4363fdbabf61a",
+      "packaged_sha256": "bb4bc2b58ad6181a425926d431bd1ff22257afe96dde5f4bf0a4363fdbabf61a"
+    },
+    "benchmarks/course/fintablereason/contexts/tatqa_5809f80e.txt": {
+      "source": "data/classmates/FinTableReason_30_v3/contexts/tatqa_5809f80e.txt",
+      "sha256": "e109eaa407065ca972afe397d3604238f1f3631b7ab39e56ac3831e324cab3f3",
+      "packaged_sha256": "e109eaa407065ca972afe397d3604238f1f3631b7ab39e56ac3831e324cab3f3"
+    },
+    "benchmarks/course/fintablereason/contexts/tracker_fund_hk_annual_report_2024.txt": {
+      "source": "data/classmates/FinTableReason_30_v3/contexts/tracker_fund_hk_annual_report_2024.txt",
+      "sha256": "637923128a9a5dc7c373218ffa6929c885ec14da1dcc344e17437c906b570341",
+      "packaged_sha256": "637923128a9a5dc7c373218ffa6929c885ec14da1dcc344e17437c906b570341"
+    },
+    "benchmarks/course/finanswerability/questions.jsonl": {
+      "source": "data/classmates/FinAnswerability_Contrast_v3_1_50/FinAnswerability_Contrast_v3_1_questions.jsonl",
+      "sha256": "12c90e4b1ebc512d8f6de43d87278608024afbb05c6878e3a8f78fb81d23c45b",
+      "packaged_sha256": "12c90e4b1ebc512d8f6de43d87278608024afbb05c6878e3a8f78fb81d23c45b"
+    },
+    "benchmarks/course/finanswerability/answer_key.jsonl": {
+      "source": "data/classmates/FinAnswerability_Contrast_v3_1_50/FinAnswerability_Contrast_v3_1_answer_key.jsonl",
+      "sha256": "8b081d16df656ee4249cba04f4a4089483a41423d5f78f38a985b0a28bcb01b2",
+      "packaged_sha256": "8b081d16df656ee4249cba04f4a4089483a41423d5f78f38a985b0a28bcb01b2"
+    },
+    "benchmarks/course/finanswerability/instruction.txt": {
+      "source": "data/classmates/FinAnswerability_Contrast_v3_1_50/FinAnswerability_Contrast_v3_1_instruction.txt",
+      "sha256": "f1c961c644ee883203676ac8b2efa7f4ffe807146a8d6b9fd83d842e0a07e00c",
+      "packaged_sha256": "f1c961c644ee883203676ac8b2efa7f4ffe807146a8d6b9fd83d842e0a07e00c"
+    },
+    "benchmarks/course/finanswerability/score.py": {
+      "source": "data/classmates/FinAnswerability_Contrast_v3_1_50/score_v3_1.py",
+      "sha256": "c28946278fcc0b37ed4a83bcc889d466b74e23cdb334e7e678e42f31ca63afa2",
+      "packaged_sha256": "bbb9be418bf83e1f7a65af555bb9c858182783e4f03382b35bd8e95c60ac9b0a"
+    },
+    "benchmarks/course/finanswerability/response_schema.json": {
+      "source": "data/classmates/FinAnswerability_Contrast_v3_1_50/FinAnswerability_Contrast_v3_1_response_schema.json",
+      "sha256": "f5109bcfc5832b428505ecb5d707592129017ea058a834e169ba1f08f07bd3a6",
+      "packaged_sha256": "f5109bcfc5832b428505ecb5d707592129017ea058a834e169ba1f08f07bd3a6"
+    },
+    "benchmarks/course/finanswerability/scoring_checks.json": {
+      "source": "data/classmates/FinAnswerability_Contrast_v3_1_50/FinAnswerability_Contrast_v3_1_scoring_checks.json",
+      "sha256": "7b77e8f0f0199f5ec3933c5bc7e08f73a266abceb8270dbd0a2249d95cd3688b",
+      "packaged_sha256": "7b77e8f0f0199f5ec3933c5bc7e08f73a266abceb8270dbd0a2249d95cd3688b"
+    },
+    "results/split_counts.csv": {
+      "source": "paper/Fintech_group/data/split_counts.csv",
+      "sha256": "9badc4cbefb049b393b515b1d810a11632cfd9fbdde4b8d97cff948a06468471",
+      "packaged_sha256": "9badc4cbefb049b393b515b1d810a11632cfd9fbdde4b8d97cff948a06468471"
+    },
+    "assets/fudan_emblem.png": {
+      "source": "presentation/integrated_en/branding/fudan_emblem.png",
+      "sha256": "ee98a947b1b39ee05ee20458971a3ca1df2ae2a1054ce0a3358f20383f27daea",
+      "packaged_sha256": "ee98a947b1b39ee05ee20458971a3ca1df2ae2a1054ce0a3358f20383f27daea"
+    },
+    "artifacts/FinER_slides.pptx": {
+      "source": "final3.pptx",
+      "sha256": "a220bf4dfe7378edc3edb6c766d8ef7266e8d8333c6f485ba4997bcb91b00cf5",
+      "packaged_sha256": "a220bf4dfe7378edc3edb6c766d8ef7266e8d8333c6f485ba4997bcb91b00cf5"
+    },
+    "artifacts/FinER_slides.pdf": {
+      "source": "final3.pdf",
+      "sha256": "e4fdffc985460766a50a672aff43e9d67577ef5503cde07286ff2839ab8b7bca",
+      "packaged_sha256": "e4fdffc985460766a50a672aff43e9d67577ef5503cde07286ff2839ab8b7bca"
+    },
+    "assets/harness_pipeline.png": {
+      "source": "paper/Fintech_group/figures/harness_pipeline.png",
+      "sha256": "2ff36d96d48121d632706c195268d7da09f2e9e2e1b52d47d597755e9c9cce5b",
+      "packaged_sha256": "2ff36d96d48121d632706c195268d7da09f2e9e2e1b52d47d597755e9c9cce5b"
+    },
+    "assets/finer_refinement_loop.png": {
+      "source": "paper/Fintech_group/figures/finer_refinement_loop.png",
+      "sha256": "014bbbde3e3cbce1f56121bb9f781966357e47415ec3aec2ac6f4e173a837fcb",
+      "packaged_sha256": "014bbbde3e3cbce1f56121bb9f781966357e47415ec3aec2ac6f4e173a837fcb"
+    }
+  },
+  "engine_preserved_byte_for_byte": true,
+  "only_profile_specific_modules": [
+    "harness.py",
+    "report_documents.py"
+  ],
+  "native_scorer_adaptation": "Answer-key filename normalized to answer_key.jsonl; scoring logic unchanged"
+}

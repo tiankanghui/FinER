@@ -1,0 +1,462 @@
+[
+ {
+  "id": "HKEX_rev_seg_2024",
+  "org": "HKEX",
+  "doc": "HKEX 2024 Q4 Results Presentation (slide 23) and 2024 results news release",
+  "url": "https://www.hkex.com.hk/News/News-Release/2025/250227news?sc_lang=en",
+  "unit": "HK$ million",
+  "labels": [
+   "Cash",
+   "Derivatives",
+   "Commodities",
+   "Data and Connectivity",
+   "Corporate Items"
+  ],
+  "series": {
+   "FY2024": [
+    9422,
+    6204,
+    2788,
+    2126,
+    1834
+   ]
+  },
+  "printed_total": 22374,
+  "check": "segments sum to printed total; cash/derivatives/commodities confirmed in two documents"
+ },
+ {
+  "id": "HKEX_seg3_2023_2024",
+  "org": "HKEX",
+  "doc": "HKEX 2024 results news release",
+  "url": "https://www.hkex.com.hk/News/News-Release/2025/250227news?sc_lang=en",
+  "unit": "HK$ million",
+  "labels": [
+   "Cash",
+   "Equity and Financial Derivatives",
+   "Commodities"
+  ],
+  "series": {
+   "2023": [
+    8164,
+    6502,
+    2188
+   ],
+   "2024": [
+    9422,
+    6204,
+    2788
+   ]
+  },
+  "check": "2024 values match slide 23 of presentation"
+ },
+ {
+  "id": "HKEX_adv_2021_2024",
+  "org": "HKEX",
+  "doc": "HKEX 2024 Q4 Results Presentation slide 14",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/News-Release/2025/250227news/2024-Q4-Results-Presentation_media_epdf.pdf",
+  "unit": "'000 contracts",
+  "labels": [
+   "2021",
+   "2022",
+   "2023",
+   "2024"
+  ],
+  "series": {
+   "ADV": [
+    1175,
+    1303,
+    1354,
+    1551
+   ]
+  },
+  "check": "2024 matches 1,550,593 in news release"
+ },
+ {
+  "id": "HKEX_adt_q",
+  "org": "HKEX",
+  "doc": "HKEX 2024 Q4 Results Presentation slide 13",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/News-Release/2025/250227news/2024-Q4-Results-Presentation_media_epdf.pdf",
+  "unit": "HK$ billion",
+  "labels": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4"
+  ],
+  "series": {
+   "2023": [
+    128,
+    103,
+    98,
+    91
+   ],
+   "2024": [
+    99,
+    122,
+    119,
+    187
+   ]
+  },
+  "check": "annual ADT 105.0 and 131.8 reported separately (approx. quarter averages)"
+ },
+ {
+  "id": "HKEX_ipo_q",
+  "org": "HKEX",
+  "doc": "HKEX 2024 Q4 Results Presentation slide 24",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/News-Release/2025/250227news/2024-Q4-Results-Presentation_media_epdf.pdf",
+  "unit": "HK$ billion",
+  "labels": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4"
+  ],
+  "series": {
+   "2023": [
+    6.7,
+    11.2,
+    6.7,
+    21.7
+   ],
+   "2024": [
+    4.8,
+    8.6,
+    42.2,
+    32.4
+   ]
+  },
+  "check": "2023 sums 46.3 = Main Board IPO funds 46.3; 2024 sums 88.0 = 88.0 reported"
+ },
+ {
+  "id": "HKEX_profit",
+  "org": "HKEX",
+  "doc": "HKEX 2024 results news release / presentation slide 23",
+  "url": "https://www.hkex.com.hk/News/News-Release/2025/250227news?sc_lang=en",
+  "unit": "HK$ million",
+  "labels": [
+   "Revenue and other income",
+   "EBITDA",
+   "Profit attributable to shareholders"
+  ],
+  "series": {
+   "2023": [
+    20516,
+    14828,
+    11862
+   ],
+   "2024": [
+    22374,
+    16281,
+    13050
+   ]
+  },
+  "check": "two fetches agree"
+ },
+ {
+  "id": "TENCENT_seg_2024",
+  "org": "Tencent",
+  "doc": "Tencent 2024 annual results release",
+  "url": "https://en.prnasia.com/releases/apac/tencent-announces-2024-annual-and-fourth-quarter-results-482244.shtml",
+  "unit": "RMB million",
+  "labels": [
+   "VAS",
+   "Marketing Services",
+   "FinTech and Business Services",
+   "Others"
+  ],
+  "series": {
+   "2023": [
+    298375,
+    101482,
+    203763,
+    5395
+   ],
+   "2024": [
+    319168,
+    121374,
+    211956,
+    7759
+   ]
+  },
+  "printed_total": {
+   "2023": 609015,
+   "2024": 660257
+  },
+  "check": "segments sum to printed totals for both years"
+ },
+ {
+  "id": "TENCENT_profit",
+  "org": "Tencent",
+  "doc": "Tencent 2024 annual results release",
+  "url": "https://en.prnasia.com/releases/apac/tencent-announces-2024-annual-and-fourth-quarter-results-482244.shtml",
+  "unit": "RMB million",
+  "labels": [
+   "Profit for the year (IFRS)",
+   "Profit attributable to equity holders (IFRS)",
+   "Profit for the year (non-IFRS)",
+   "Profit attributable to equity holders (non-IFRS)"
+  ],
+  "series": {
+   "2023": [
+    118048,
+    115216,
+    161734,
+    157688
+   ],
+   "2024": [
+    196467,
+    194073,
+    227194,
+    222703
+   ]
+  },
+  "check": "IFRS profit +66% matches 196.5/118.0"
+ },
+ {
+  "id": "CSOP_HSTECH_nav",
+  "org": "CSOP Hang Seng TECH Index ETF",
+  "doc": "Annual report year ended 31 Dec 2023, Performance Record",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0430/2024043000788.pdf",
+  "unit": "HK$ per unit (listed class)",
+  "labels": [
+   "2021",
+   "2022",
+   "2023"
+  ],
+  "series": {
+   "NAV per unit": [
+    5.6047,
+    4.0682,
+    3.6934
+   ]
+  },
+  "check": "single fetch; return -27.41% 2022 matches 4.0682/5.6047-1=-27.41%"
+ },
+ {
+  "id": "CSOP_HSTECH_ret",
+  "org": "CSOP Hang Seng TECH Index ETF",
+  "doc": "Annual report 2023 manager's report",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0430/2024043000788.pdf",
+  "unit": "%",
+  "labels": [
+   "2022",
+   "2023"
+  ],
+  "series": {
+   "Sub-Fund": [
+    -27.41,
+    -9.21
+   ],
+   "Hang Seng TECH Index": [
+    -26.67,
+    -8.26
+   ]
+  },
+  "check": "2023 return matches 3.6934/4.0682-1=-9.21%"
+ },
+ {
+  "id": "HKEX_secs_2023_2024",
+  "org": "HKEX",
+  "doc": "2024 Annual Market Statistics",
+  "url": "https://www.hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics/2024-Annual-Market-Statistics?sc_lang=en",
+  "unit": "as stated",
+  "labels": [
+   "Market capitalisation (HK$ bn)",
+   "Total equity funds raised (HK$ mn)",
+   "IPO funds raised (HK$ mn)",
+   "Newly listed companies"
+  ],
+  "series": {
+   "2023": [
+    31039.1,
+    155975.4,
+    46321.2,
+    73
+   ],
+   "2024": [
+    35319.5,
+    190319.5,
+    87477.8,
+    71
+   ]
+  },
+  "check": "IPO 87,477.8 vs 87.8bn Main Board; only 2 points"
+ },
+ {
+  "id": "HKEX_mcap_2020_2024",
+  "org": "HKEX",
+  "doc": "HKEX Annual Market Statistics 2020, 2022, 2023, 2024",
+  "url": "https://www.hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics/2024-Annual-Market-Statistics?sc_lang=en",
+  "unit": "HK$ billion (year end, Main Board + GEM)",
+  "labels": [
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024"
+  ],
+  "series": {
+   "Market capitalisation": [
+    47523.0,
+    42381.1,
+    35666.8,
+    31039.1,
+    35319.5
+   ]
+  },
+  "check": "2021,2022,2023 each appear on two consecutive annual pages with identical values"
+ },
+ {
+  "id": "HKEX_ipo_2020_2024",
+  "org": "HKEX",
+  "doc": "HKEX Annual Market Statistics (latest figure reported for each year)",
+  "url": "https://www.hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics/2024-Annual-Market-Statistics?sc_lang=en",
+  "unit": "HK$ million",
+  "labels": [
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024"
+  ],
+  "series": {
+   "IPO funds raised": [
+    397528.9,
+    331337.5,
+    104622.4,
+    46321.2,
+    87477.8
+   ],
+   "Total equity funds raised": [
+    743654.5,
+    773272.8,
+    254133.9,
+    155975.4,
+    190319.5
+   ]
+  },
+  "check": "2022 and 2023 IPO figures were revised on the next annual page (104,570.3->104,622.4; 46,294.9->46,321.2); latest used; 2021 331,337.5 appears on 2022 page only"
+ },
+ {
+  "id": "HKEX_listings_2020_2024",
+  "org": "HKEX",
+  "doc": "HKEX Annual Market Statistics",
+  "url": "https://www.hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics/2024-Annual-Market-Statistics?sc_lang=en",
+  "unit": "number of newly listed companies",
+  "labels": [
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024"
+  ],
+  "series": {
+   "New listings": [
+    154,
+    98,
+    90,
+    73,
+    71
+   ]
+  },
+  "check": "2022 and 2023 values repeated on consecutive pages"
+ },
+ {
+  "id": "HKEX_contracts_2020_2024",
+  "org": "HKEX",
+  "doc": "HKEX Annual Market Statistics, Futures and Options volume",
+  "url": "https://www.hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Annual-Market-Statistics/2024-Annual-Market-Statistics?sc_lang=en",
+  "unit": "contracts traded in the year",
+  "labels": [
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024"
+  ],
+  "series": {
+   "Futures and Options": [
+    282225200,
+    288139516,
+    320589091,
+    331466384,
+    383667447
+   ]
+  },
+  "check": "2021, 2022, 2023 values repeated on consecutive pages"
+ },
+ {
+  "id": "CMCC_rev_2024",
+  "org": "China Mobile",
+  "doc": "Annual Report 2024 p.5, p.36",
+  "url": "https://chinamobileltd.com/en/ir/reports/ar2024.pdf",
+  "unit": "RMB million",
+  "labels": [
+   "Telecommunications services",
+   "Sales of products and others"
+  ],
+  "series": {
+   "2023": [
+    863514,
+    145795
+   ],
+   "2024": [
+    889468,
+    151291
+   ]
+  },
+  "printed_total": {
+   "2023": 1009309,
+   "2024": 1040759
+  },
+  "check": "sums equal printed totals"
+ },
+ {
+  "id": "CMCC_highlights",
+  "org": "China Mobile",
+  "doc": "Annual Report 2024 Financial Highlights p.5",
+  "url": "https://chinamobileltd.com/en/ir/reports/ar2024.pdf",
+  "unit": "RMB million",
+  "labels": [
+   "Operating revenue",
+   "EBITDA",
+   "Profit attributable to equity shareholders"
+  ],
+  "series": {
+   "2023": [
+    1009309,
+    341478,
+    131766
+   ],
+   "2024": [
+    1040759,
+    333691,
+    138373
+   ]
+  },
+  "check": "revenue matches breakdown sum"
+ },
+ {
+  "id": "BYDE_lines_2024",
+  "org": "BYD Electronic (International)",
+  "doc": "2024 annual results announcement, MD&A",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0324/2025032400872.pdf",
+  "unit": "RMB million",
+  "labels": [
+   "Components and parts",
+   "Assembly",
+   "New energy vehicles",
+   "New intelligent products"
+  ],
+  "series": {
+   "2024": [
+    35658,
+    105575,
+    20513,
+    15560
+   ]
+  },
+  "printed_total": 177305.5,
+  "check": "parts sum 177,306 vs revenue 177,305.549 (rounding); consumer electronics 141,233 = 35,658+105,575"
+ }
+]

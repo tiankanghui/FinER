@@ -1,0 +1,46 @@
+[
+  {
+    "model": "qwen35-4b",
+    "arm": "raw",
+    "questions": "63",
+    "correct": "29",
+    "incorrect": "29",
+    "uncertain": "5",
+    "confirmed_correct_fraction": "0.4603174603174603",
+    "sensitivity_lower": "0.4603174603174603",
+    "sensitivity_upper": "0.5396825396825397"
+  },
+  {
+    "model": "qwen35-4b",
+    "arm": "v57",
+    "questions": "63",
+    "correct": "33",
+    "incorrect": "25",
+    "uncertain": "5",
+    "confirmed_correct_fraction": "0.5238095238095238",
+    "sensitivity_lower": "0.5238095238095238",
+    "sensitivity_upper": "0.6031746031746031"
+  },
+  {
+    "model": "qwen36-35b-a3b",
+    "arm": "raw",
+    "questions": "63",
+    "correct": "38",
+    "incorrect": "20",
+    "uncertain": "5",
+    "confirmed_correct_fraction": "0.6031746031746031",
+    "sensitivity_lower": "0.6031746031746031",
+    "sensitivity_upper": "0.6825396825396826"
+  },
+  {
+    "model": "qwen36-35b-a3b",
+    "arm": "v57",
+    "questions": "63",
+    "correct": "37",
+    "incorrect": "21",
+    "uncertain": "5",
+    "confirmed_correct_fraction": "0.5873015873015873",
+    "sensitivity_lower": "0.5873015873015873",
+    "sensitivity_upper": "0.6666666666666666"
+  }
+]

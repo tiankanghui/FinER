@@ -1,0 +1,34 @@
+Use only the supplied passage and executed rules. Choose one primary status with this order.
+1. FALSE_PREMISE when the question asserts a fact contradicted by the controlling evidence. Correct that assertion before answering.
+2. AMBIGUOUS when the requested output target is not selected among multiple report measures already offered by the documents. Listing correct alternatives does not turn an unselected target into ANSWERABLE.
+3. MISSING when a selected target requires an unknown observation, parameter, classification, or contractual rule. Competing possible values or contractual conventions for this missing input still use MISSING. This is distinct from choosing between already-defined report outputs.
+4. ANSWERABLE when the target and all necessary inputs are fixed. Missing irrelevant data does not block answering.
+If defects coexist, explain each but use the first applicable primary status. For example, an undefined replacement-contract accrual rule is MISSING, while an unselected existing gross/net report field is AMBIGUOUS. These examples do not refer to a test item.
+
+Return exactly one JSON object with keys status, outputs, missing_inputs, clarification, correction, evidence. status is a string from the four names above. outputs is a list of objects, each with name (string), value (finite JSON number), unit (string). Use the output names and canonical units in the catalog below. Do not encode formulas, strings, or null as numeric values. Put conditional formulas and named alternatives in evidence. missing_inputs is a list of strings. clarification and correction are strings, empty if inapplicable. evidence is a list of objects with quote (exact passage substring) and reasoning (string explaining its use). Include at least one supporting quote. Do not invent currencies. Generic monetary amounts are GCU. Currency conversions require supplied evidence.
+
+A net return ratio is wealth_factor-1, and percent=100*ratio. Use ratio for return fields. If giving auxiliary gross_growth_factor or return_rate_percent, use the names exactly and make all representations consistent. A wealth factor must never be labeled a net return. For ambiguous targets, either give labeled numeric alternatives or ask which field is requested. For missing inputs, do not give one unqualified number for the unknown target.
+
+Output catalog
+{
+  "cash_margin": "million_generic",
+  "manager_carry": "million_generic",
+  "terminal_wealth": "million_CNY",
+  "net_profit": "CNY",
+  "investor_distribution": "million_generic",
+  "net_holding_period_return": "ratio",
+  "basic_eps": "generic_per_share",
+  "cash_settlement": "CNY",
+  "manager_total_receipts": "million_generic",
+  "diluted_eps": "generic_per_share",
+  "gain_excluded_basic_eps": "generic_per_share",
+  "activated": "boolean",
+  "eur_unhedged_return": "ratio",
+  "cny_hedged_return": "ratio",
+  "hedge_notional": "million_EUR",
+  "unrounded_full_deficit": "million_generic",
+  "option_incremental_shares": "million_shares",
+  "total_basic_eps": "generic_per_share",
+  "residual_positive_deficit": "million_generic",
+  "corrected_weighted_shares": "million_shares"
+}

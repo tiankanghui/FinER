@@ -1,0 +1,34 @@
+{
+  "models": [
+    "Qwen3.5-4B",
+    "Qwen3.6-35B-A3B"
+  ],
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "seed": 20261124,
+    "thinking": false
+  },
+  "per_item_generated_token_ceiling": 32768,
+  "context_window_tokens": 131072,
+  "historical_client_concurrency": {
+    "Qwen3.5-4B": 128,
+    "Qwen3.6-35B-A3B": 64
+  },
+  "public_items_or_turns": 6386,
+  "course_full_items": 110,
+  "automatic_primary_items": 6433,
+  "financebench_semantic_review_items": 63,
+  "refinement_split_seed": 20261124,
+  "partition_selection_uses_answers_or_model_scores": false,
+  "public_evaluation_scope": "Fixed-partition diagnostic evaluation, not an independently unseen blind test",
+  "course_evaluation_scope": "Full 110-item suite including development, validation and holdout",
+  "convfinqa_count_unit": "Scored dialogue turns, not conversations",
+  "financebench_exclusion": "45 source-overlapping items retained for regression and excluded from holdout",
+  "financebench_review": "Project assistant semantic rubric; unresolved items are not counted as confirmed correct",
+  "tat_dqa_input": "Question-conditioned financial PDF pages rendered at 144 dpi; no OCR text",
+  "finchartread_real_input": "Authored chart PNG plus complete excerpt PDF text and CSV table",
+  "fintablereason_execution": "All 30 recorded final items use deterministic source parsing and calculation without LLM calls",
+  "portable_runtime": "Trusted frozen-code adapter; optional native tokenizer matches historical context estimates"
+}
