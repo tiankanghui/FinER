@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/title.svg" alt="FinER: Financial Reasoning Evaluation and Reliability Improvement through Structured Refinement" width="1280">
+  <img src="assets/title.svg" alt="FinER: Financial Reasoning Evaluation and Reliability Improvement through Structured Refinement" width="1120">
 </p>
 <p align="center">Fudan University · Fintech and Artificial Intelligence Course Project</p>
 
