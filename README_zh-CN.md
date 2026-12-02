@@ -55,9 +55,7 @@
 </p>
 
 <p align="center">
-  <a href="#results"><img src="assets/readme_result_4b.svg" alt="110 题完整评测集：Qwen3.5-4B 准确率从 18.18% 提升至 66.36%，增加 48.18 个百分点。" width="300"></a>
-  <a href="#results"><img src="assets/readme_result_35b.svg" alt="110 题完整评测集：Qwen3.6-35B-A3B 准确率从 39.09% 提升至 81.82%，增加 42.73 个百分点。" width="300"></a>
-  <a href="#results"><img src="assets/readme_result_tables.svg" alt="FinTableReason：两个模型均通过来源解析与计算答对全部 30 道题。" width="300"></a>
+  <a href="#results"><img src="assets/readme_results.svg" alt="110 题完整评测集：Qwen3.5-4B 从 18.18% 提升至 66.36%（增加 48.18 个百分点）；Qwen3.6-35B-A3B 从 39.09% 提升至 81.82%（增加 42.73 个百分点）；两个模型在 FinTableReason 均答对 30/30 题。" width="1200"></a>
 </p>
 
 以上准确率来自**完整的 110 题评测集**，包含开发、验证和留出题目。公开评测覆盖 **6,386 道问题或对话轮次**，分别使用各自的评测指标。数据划分与评分规则见[评测范围](#evaluation-scope)。

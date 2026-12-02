@@ -23,6 +23,17 @@ python3 -m http.server 8080 --directory docs
 
 GitHub Pages 对仓库可见性和账户套餐有要求。若设置页提示当前仓库不支持 Pages，需要先解决对应的账户或仓库条件。
 
+### `Get Pages site failed` / `HttpError: Not Found`
+
+这个错误出现在 `Configure GitHub Pages` 步骤，表示工作流无法读取仓库的 Pages 配置，部署尚未进入网站文件上传阶段。
+
+1. 使用具有仓库管理员或维护者权限的账户，打开 [Settings → Pages](https://github.com/tiankanghui/FinER/settings/pages)。
+2. 在 **Build and deployment → Source** 中选择 **GitHub Actions**。本仓库已有自定义发布工作流，选择后无需再添加其他模板。
+3. 回到失败的 **Publish data application page** 运行，选择 **Re-run all jobs**；也可以在工作流主页选择 **Run workflow → main**。
+4. 如果 Pages 设置中提示套餐或仓库可见性不满足要求，先解决该提示。若已有正确配置但仍报 404，请由管理员确认仓库 Pages 功能可访问，且工作流被授予 `pages: write` 权限；本仓库工作流已声明该权限。
+
+`configure-pages` 的 `enablement` 参数默认为 `false`。仅添加 `enablement: true` 不能替代首次设置：该参数要求提供具有相应权限的额外令牌，不能仅使用默认的 `GITHUB_TOKEN`。本项目采用在仓库设置中启用 Pages 的方式，无需额外创建令牌。
+
 ## 首次启用收件
 
 1. 在已发布的网站提交一份真实的测试申请。

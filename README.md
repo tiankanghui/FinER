@@ -56,9 +56,7 @@
 </p>
 
 <p align="center">
-  <a href="#results"><img src="assets/readme_result_4b.svg" alt="110-item benchmark suite: Qwen3.5-4B accuracy 18.18% to 66.36%, up 48.18 percentage points." width="300"></a>
-  <a href="#results"><img src="assets/readme_result_35b.svg" alt="110-item benchmark suite: Qwen3.6-35B-A3B accuracy 39.09% to 81.82%, up 42.73 percentage points." width="300"></a>
-  <a href="#results"><img src="assets/readme_result_tables.svg" alt="FinTableReason: 30/30 for both backbones using source parsing and calculation." width="300"></a>
+  <a href="#results"><img src="assets/readme_results.svg" alt="110-item benchmark suite: Qwen3.5-4B 18.18% to 66.36% (+48.18 percentage points); Qwen3.6-35B-A3B 39.09% to 81.82% (+42.73 percentage points); FinTableReason 30/30 for both backbones." width="1200"></a>
 </p>
 
 The accuracy cards describe the **complete 110-item benchmark suite**, including development, validation, and holdout items. Public comparisons cover **6,386 questions or dialogue turns**, using benchmark-specific metrics. See [evaluation scope](#evaluation-scope) for the partitions and scoring contracts.
