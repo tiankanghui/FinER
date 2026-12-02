@@ -2,8 +2,9 @@
   <img src="assets/fudan_emblem.png" alt="Fudan University" width="140">
 </p>
 
-<h1 align="center">FinER</h1>
-<p align="center"><strong>Financial Reasoning Evaluation and Reliability Improvement through Structured Refinement</strong></p>
+<p align="center">
+  <img src="assets/title.svg" alt="FinER: Financial Reasoning Evaluation and Reliability Improvement through Structured Refinement" width="1280">
+</p>
 <p align="center">Fudan University · Fintech and Artificial Intelligence Course Project</p>
 
 FinER combines a financial benchmark suite with an evidence-bound execution harness. The project connects **benchmark design, failure diagnosis, and structured refinement** to make financial analysis more reliable without updating model weights.
